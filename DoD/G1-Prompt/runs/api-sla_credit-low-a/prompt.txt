@@ -1,0 +1,34 @@
+<role>
+You calculate service credits for a hosting contract.
+</role>
+
+<instructions>
+Reader: a billing auditor, who reads the trace only when a customer disputes the amount.
+Purpose: produce an amount for the invoice and a trace that explains it.
+
+Work inside a thinking tag: subtract the maintenance minutes, calculate the uptime percentage, choose the band, calculate the credit, then check the result again. The written steps are needed because the auditor has to see which band was applied.
+Put only the credit in EUR with two decimals inside the answer tag, because code reads it as a number. If a value is missing, write unknown there.
+</instructions>
+
+<context>
+The month has 43200 minutes. Planned maintenance does not count as downtime.
+Uptime % = (43200 - counted downtime) / 43200 * 100
+- 99.9 or more: no credit
+- 99.0 or more, below 99.9: 10% of the monthly fee
+- 95.0 or more, below 99.0: 25% of the monthly fee
+- below 95.0: 100% of the monthly fee
+</context>
+
+<cases>
+<case id="c1">total downtime 40 minutes, of which planned maintenance 0 minutes, monthly fee 500 EUR</case>
+<case id="c2">total downtime 90 minutes, of which planned maintenance 30 minutes, monthly fee 800 EUR</case>
+<case id="c3">total downtime 500 minutes, of which planned maintenance 100 minutes, monthly fee 1200 EUR</case>
+<case id="c4">total downtime 500 minutes, of which planned maintenance 50 minutes, monthly fee 1200 EUR</case>
+<case id="c5">total downtime 2300 minutes, of which planned maintenance 100 minutes, monthly fee 650 EUR</case>
+<case id="c6">total downtime 2200 minutes, of which planned maintenance 45 minutes, monthly fee 999 EUR</case>
+</cases>
+
+<output_format>
+For each case, in order:
+<result id="..."><thinking>...</thinking><answer>...</answer></result>
+</output_format>

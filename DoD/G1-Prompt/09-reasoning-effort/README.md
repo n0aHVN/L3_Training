@@ -1,21 +1,48 @@
 # Mục 9 · Chọn effort theo route
 
-**Tự đánh giá: Một phần.** Mới chạy effort low, nên chưa có sweep để so sánh.
+**Tự đánh giá: Đạt.** Đã sweep 3 route × 3 effort × 2 lượt trên bộ đánh giá có sẵn và chọn effort cho từng route. Chênh lệch giữa các mức effort yếu, xem phần giới hạn.
 
-**Bằng chứng:** [sla_credit.v1.j2](../prompts/sla_credit.v1.j2), [kết quả](../runs/results.json)
+**Bằng chứng:** [sweep.py](sweep.py), [results.json](results.json), [log lượt gọi](calls.jsonl), prompt, output và response gốc trong [runs/](../runs) (các thư mục `api-*`), [sla_credit.v1.j2](../prompts/sla_credit.v1.j2)
 
-| Route | Low | Medium | High | Ngưỡng tự đặt | Chọn tạm |
-|---|---|---|---|---|---|
-| `triage` v2 | 91,7% và 100% | chưa đo | chưa đo | 90% | low |
-| `policy_qa` v2 | 91,7% | chưa đo | chưa đo | 90% | low |
-| `sla_credit` v1 | không có output | chưa đo | chưa đo | 100% | chưa chọn |
+Model: `upstage/solar-mini-4-5` qua OpenRouter, ngày 25/12/2026. Model này khai báo hỗ trợ các mức low, medium, high.
 
-Hai route đầu đã qua ngưỡng ở mức effort thấp nhất.
+## Kết quả
 
-Lượt `sla_credit` bị nhà cung cấp model chặn theo chính sách sử dụng. Không thử lại với câu chữ khác, theo quy tắc xử lý refusal trong roadmap. Độ chính xác của route này chưa được đo.
+Mỗi ô là 2 lượt. Token reasoning ghi theo từng lượt, các cột còn lại là trung bình.
+
+| Route | Effort | Độ chính xác | Token reasoning | Token ra | Thời gian | Chi phí |
+|---|---|---|---|---|---|---|
+| `triage` v2 | low | 100%, 100% | 4096 / 4096 | 4823 | 9,7 s | $0,00061 |
+| `triage` v2 | medium | 100%, 100% | 6390 / 1635 | 4662 | 10,4 s | $0,00057 |
+| `triage` v2 | high | 100%, 100% | 4852 / 5938 | 5967 | 15,2 s | $0,00073 |
+| `policy_qa` v2 | low | 100%, 100% | 4096 / 2166 | 3655 | 6,9 s | $0,00045 |
+| `policy_qa` v2 | medium | 100%, 100% | 3767 / 2092 | 3453 | 6,6 s | $0,00044 |
+| `policy_qa` v2 | high | 100%, 100% | 2185 / 3744 | 3489 | 6,4 s | $0,00044 |
+| `sla_credit` v1 | low | 100%, 100% | 2840 / 2089 | 3376 | 5,4 s | $0,00042 |
+| `sla_credit` v1 | medium | 100%, 100% | 2157 / 2500 | 3210 | 4,7 s | $0,00040 |
+| `sla_credit` v1 | high | 100%, 100% | 3036 / 3514 | 4353 | 6,4 s | $0,00053 |
+
+## Chọn effort
+
+| Route | Ngưỡng tự đặt | Chọn | Lý do |
+|---|---|---|---|
+| `triage` | 90% | low | Đạt 100%; high tốn thêm token và thời gian mà không tăng độ chính xác |
+| `policy_qa` | 90% | low | Đạt 100%; medium và high không tốt hơn |
+| `sla_credit` | 100% | low | Đạt 100% cả 2 lượt, có dấu vết ở 6/6 case |
 
 **Tagged reasoning:** chỉ `sla_credit` yêu cầu `<thinking>` và `<answer>`, vì kế toán cần dấu vết khi khách khiếu nại số tiền. `triage` và `policy_qa` không dùng. `parse_tagged` tách dấu vết khỏi đáp số để code chỉ dùng đáp số.
 
-**Để lên Đạt:** chạy cùng bộ dữ liệu ở medium và high, đo thêm token và độ trễ, và có kết quả cho `sla_credit`.
+## Giới hạn
 
-**Kiểm chứng:** `test_09_trace.py`.
+- **Mức effort khác nhau yếu:** trung bình token reasoning là low 3230, medium 3090, high 3878. Dao động giữa hai lượt cùng mức còn lớn hơn chênh lệch giữa các mức.
+- Ba lượt low dừng đúng ở 4096 token reasoning. Có vẻ low đặt trần ở đó, nhưng đây là suy đoán từ số đo, chưa thấy tài liệu nói vậy.
+- **Bộ đánh giá quá dễ cho model này:** mọi lượt đều 100%, nên không phân biệt được chất lượng giữa các mức.
+- Chưa đo trường hợp tắt reasoning, có thể còn rẻ hơn low.
+- Bộ dữ liệu nhỏ và mỗi ô chỉ 2 lượt.
+
+## Các lượt trước
+
+- Sweep đầu dùng `nvidia/nemotron-3.5-super-vl:free`, giữ ở [nemotron/](nemotron). Sweep dừng ở 17/18 lượt khi đổi model. Token reasoning không tăng theo effort.
+- Lượt `sla_credit` chạy bằng Claude trước đó bị nhà cung cấp chặn ([kết quả](../runs/results.json)) và được giữ nguyên là chưa đo. Sweep này dùng nhà cung cấp khác, câu chữ prompt không đổi.
+
+**Kiểm chứng:** `test_09_trace.py`, `test_09_sweep.py`. **Chạy lại:** `python 09-reasoning-effort/sweep.py` (response đã lưu được chấm lại, không gọi model).

@@ -10,9 +10,9 @@ Bằng chứng cho 10 mục DoD của module Prompting. Ba prompt dùng xuyên s
 | 4 | [04-schema-validation](04-schema-validation) | Đạt |
 | 5 | [05-stable-to-variable](05-stable-to-variable) | Đạt |
 | 6 | [06-clear-instructions](06-clear-instructions) | Đạt |
-| 7 | [07-structured-output](07-structured-output) | Một phần: request chưa được gửi tới API thật |
+| 7 | [07-structured-output](07-structured-output) | Đạt |
 | 8 | [08-reduce-hallucination](08-reduce-hallucination) | Đạt |
-| 9 | [09-reasoning-effort](09-reasoning-effort) | Một phần: mới đo effort low, chưa có sweep |
+| 9 | [09-reasoning-effort](09-reasoning-effort) | Đạt, chênh lệch giữa các mức effort yếu |
 | 10 | [10-versioned-templates](10-versioned-templates) | Đạt |
 
 ## Cách làm
@@ -24,6 +24,8 @@ Bài do AI agent trong Grok Build soạn và chạy theo yêu cầu của n0aHVN
 3. Render prompt bằng `g1/prepare.py`, lưu vào `runs/<tên>/prompt.txt` và ghi log.
 4. Mỗi lượt chạy là một subagent Claude Sonnet 5.6, effort low. Nó đọc `prompt.txt` và ghi `output.txt`. Transcript cho thấy không lượt nào mở file khác.
 5. Chấm bằng code với `g1/score.py`, kết quả ở [runs/results.json](runs/results.json).
+
+Mục 7 và 9 làm sau: AI agent Claude Code viết script và gọi model qua OpenRouter (`upstage/solar-mini-4-5`), theo yêu cầu của n0aHVN. Số của hai mục này không so trực tiếp với các lượt ở trên.
 
 ## Giới hạn của số đo
 
@@ -40,3 +42,5 @@ python -m g1.score
 ```
 
 `python -m g1.prepare` render lại prompt và ghi lại log từ đầu.
+
+`07-structured-output/send.py` và `09-reasoning-effort/sweep.py` chỉ gọi model khi thiếu response đã lưu. Khi đó cần `OPENROUTER_MODEL` và `OPENROUTER_API_KEY` trong biến môi trường hoặc file `.env` ở gốc repo (file này không được commit).

@@ -1,0 +1,3 @@
+{"time": "2026-12-25T16:48:56+00:00", "template_id": "triage", "version": 2, "template_sha": "201b542f9bd3", "prompt_sha": "32013c130ed7", "run": "structured_output", "model": "upstage/solar-mini-4-5", "effort": "default"}
+{"time": "2026-12-25T16:48:57+00:00", "template_id": "triage", "version": 2, "template_sha": "201b542f9bd3", "prompt_sha": "32013c130ed7", "run": "strict_tool", "model": "upstage/solar-mini-4-5", "effort": "default"}
+{"time": "2026-12-25T16:49:14+00:00", "template_id": "triage", "version": 2, "template_sha": "201b542f9bd3", "prompt_sha": "32013c130ed7", "run": "strict_tool", "model": "upstage/solar-mini-4-5", "effort": "default"}

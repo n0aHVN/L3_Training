@@ -29,8 +29,9 @@ def test_every_object_is_closed_and_all_fields_required():
 def test_escape_hatch_and_strict_flag():
     item = TRIAGE_SCHEMA["properties"]["results"]["items"]["properties"]
     assert "cannot_extract" in item["status"]["enum"]
-    assert request.strict_tool_request("p")["tools"][0]["strict"] is True
-    assert request.structured_output_request("p")["output_config"]["format"]["type"] == "json_schema"
+    assert request.strict_tool_request("p", "v/m")["tools"][0]["function"]["strict"] is True
+    format_ = request.structured_output_request("p", "v/m")["response_format"]
+    assert format_["type"] == "json_schema" and format_["json_schema"]["strict"] is True
 
 
 def test_code_still_checks_ranges_and_business_rules():

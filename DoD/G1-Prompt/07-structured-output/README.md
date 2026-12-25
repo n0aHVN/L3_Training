@@ -1,16 +1,28 @@
 # Mục 7 · Structured output và strict tool schema
 
-**Tự đánh giá: Một phần.** Request đã dựng xong nhưng chưa được gửi tới API thật, vì chưa có API key.
+**Tự đánh giá: Đạt.** Hai request đã gửi qua OpenRouter tới `upstage/solar-mini-4-5`, cả hai output đều đúng schema và qua luật nghiệp vụ.
 
-**Bằng chứng:** [request.py](request.py), [triage.schema.json](../data/triage.schema.json), [g1/validate.py](../g1/validate.py)
+**Bằng chứng:** [request.py](request.py), [send.py](send.py), [triage.schema.json](../data/triage.schema.json), [g1/validate.py](../g1/validate.py), [responses/](responses) (response gốc, [results.json](responses/results.json), [log lượt gọi](responses/calls.jsonl))
 
-- `structured_output_request` dùng `output_config.format` với JSON schema.
-- `strict_tool_request` dùng tool có `strict: true` với cùng schema.
+- `structured_output_request` dùng `response_format` kiểu `json_schema`, `strict: true`.
+- `strict_tool_request` dùng tool có `strict: true` với cùng schema và ép gọi đúng tool đó.
+- Cả hai đặt `provider.require_parameters` để không bị định tuyến tới nhà cung cấp bỏ qua tham số.
 - Schema đóng (`additionalProperties: false`), mọi trường bắt buộc, có lối thoát `cannot_extract`.
 - Code vẫn kiểm tra khoảng của `confidence`, trích dẫn có thật trong report, security không được là S3, và đẩy S1 hoặc độ tin cậy dưới 0,7 cho người duyệt.
 
-**Đã thấy trên output thật:** report h06 ("pls help it is broken again!!!") được trả `cannot_extract` ở các lượt triage. Các lượt đó lấy JSON theo chỉ dẫn trong prompt, không qua structured output của API.
+| Request | `finish_reason` | Record được nhận | `cannot_extract` | Chờ người duyệt | Token vào / ra | Thời gian |
+|---|---|---|---|---|---|---|
+| Structured output | `stop` | 12/12 | h06 | 5 | 1763 / 717 | 1,8 s |
+| Strict tool | `tool_calls` | 12/12 | h06 | 5 | 1943 / 789 | 1,8 s |
 
-**Để lên Đạt:** gửi request bằng API key, lưu response và chạy qua `validate_batch`.
+**Đã sửa sau khi xem output:** lượt strict tool đầu để `tool_choice: "auto"`, model trả JSON dạng chữ thay vì gọi tool nên code không nhận ([response](responses/strict_tool.auto.json)). Sau đó request được đổi sang ép gọi `record_triage` và gửi lại một lần. Log có ba dòng vì lý do này.
 
-**Kiểm chứng:** `test_07_structured.py`.
+**Giới hạn:**
+
+- Mỗi kiểu chỉ có một lượt được nhận.
+- Từ response không xác định được nhà cung cấp có ép schema khi sinh output hay chỉ coi là gợi ý. Vì vậy code vẫn kiểm tra lại schema.
+- "Đúng schema và luật nghiệp vụ" không có nghĩa là phân loại đúng so với đáp án.
+- Model này khác model của các lượt ở mục 1 đến 6 và 8, nên không so số giữa hai nhóm.
+- Lượt đầu với `nvidia/nemotron-3.5-super-vl:free` được giữ ở [nemotron/](nemotron).
+
+**Kiểm chứng:** `test_07_structured.py`, `test_07_send.py`. **Chạy lại:** `python 07-structured-output/send.py` (response đã lưu được chấm lại, xoá file để gửi lại).

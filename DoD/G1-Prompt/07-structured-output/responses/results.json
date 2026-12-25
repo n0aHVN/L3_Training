@@ -1,0 +1,64 @@
+{
+  "structured_output": {
+    "accepted": true,
+    "records": 12,
+    "cannot_extract": [
+      "h06"
+    ],
+    "needs_human": {
+      "h01": [
+        "S1 pages people"
+      ],
+      "h04": [
+        "S1 pages people"
+      ],
+      "h06": [
+        "cannot_extract"
+      ],
+      "h07": [
+        "S1 pages people"
+      ],
+      "h11": [
+        "S1 pages people"
+      ]
+    },
+    "input_tokens": 1763,
+    "output_tokens": 717,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.00013893,
+    "model": "upstage/solar-mini-4-5",
+    "provider": "Upstage",
+    "latency_s": 1.75
+  },
+  "strict_tool": {
+    "accepted": true,
+    "records": 12,
+    "cannot_extract": [
+      "h06"
+    ],
+    "needs_human": {
+      "h01": [
+        "S1 pages people"
+      ],
+      "h04": [
+        "S1 pages people"
+      ],
+      "h06": [
+        "cannot_extract"
+      ],
+      "h07": [
+        "S1 pages people"
+      ],
+      "h11": [
+        "S1 pages people"
+      ]
+    },
+    "input_tokens": 1943,
+    "output_tokens": 789,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.000104586,
+    "model": "upstage/solar-mini-4-5",
+    "provider": "Upstage",
+    "latency_s": 1.8
+  }
+}

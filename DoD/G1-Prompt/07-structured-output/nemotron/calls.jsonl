@@ -1,0 +1,2 @@
+{"time": "2026-12-25T16:29:45+00:00", "template_id": "triage", "version": 2, "template_sha": "201b542f9bd3", "prompt_sha": "32013c130ed7", "run": "structured_output", "model": "nvidia/nemotron-3.5-super-vl:free", "effort": "default"}
+{"time": "2026-12-25T16:31:08+00:00", "template_id": "triage", "version": 2, "template_sha": "201b542f9bd3", "prompt_sha": "32013c130ed7", "run": "strict_tool", "model": "nvidia/nemotron-3.5-super-vl:free", "effort": "default"}
