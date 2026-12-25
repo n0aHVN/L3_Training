@@ -2,7 +2,7 @@
 
 **Tự đánh giá: Một phần.** Đã sweep 3 route × 3 effort × 2 lượt trên bộ đánh giá có sẵn và chọn effort cho từng route. Còn thiếu: số đo chưa cho thấy các mức effort làm model suy nghĩ khác nhau rõ ràng. Để đạt cần so các mức cách xa nhau hơn (`none`, `max`) hoặc dùng bộ đánh giá khó hơn.
 
-**Bằng chứng:** [sweep.py](sweep.py), [results.json](results.json), [log lượt gọi](calls.jsonl), prompt, output và response gốc trong [runs/](../runs) (các thư mục `api-*`), [sla_credit.v1.j2](../prompts/sla_credit.v1.j2)
+**Bằng chứng:** [sweep.py](sweep.py), [results.json](results.json), [log lượt gọi](calls.jsonl), prompt, output và response gốc trong [runs/](runs) (các thư mục `api-*`), [prompts/](prompts), [bộ đánh giá](data), [code chấm](score.py)
 
 Model: `upstage/solar-mini-4-5` qua OpenRouter, ngày 25/12/2026. Model này khai báo hỗ trợ các mức low, medium, high.
 
@@ -43,6 +43,18 @@ Mỗi ô là 2 lượt. Token reasoning ghi theo từng lượt, các cột còn
 ## Các lượt trước
 
 - Sweep đầu dùng `nvidia/nemotron-3.5-super-vl:free`, giữ ở [nemotron/](nemotron). Sweep dừng ở 17/18 lượt khi đổi model. Token reasoning không tăng theo effort.
-- Lượt `sla_credit` chạy bằng Claude trước đó bị nhà cung cấp chặn ([kết quả](../runs/results.json)) và được giữ nguyên là chưa đo. Sweep này dùng nhà cung cấp khác, câu chữ prompt không đổi.
+- Lượt `sla_credit` chạy bằng Claude trước đó bị nhà cung cấp chặn ([prompt](runs/sla-v1/prompt.txt), không có output) và được giữ nguyên là chưa đo. Sweep này dùng nhà cung cấp khác, câu chữ prompt không đổi.
 
-**Kiểm chứng:** `test_09_trace.py`, `test_09_sweep.py`. **Chạy lại:** `python 09-reasoning-effort/sweep.py` (response đã lưu được chấm lại, không gọi model).
+**Kiểm chứng:** `test_09_trace.py`, `test_09_sweep.py`.
+
+## Chạy lại
+
+Trong thư mục này:
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python sweep.py
+```
+
+`sweep.py` chấm lại response đã lưu mà không gọi model. Gọi model mới cần `OPENROUTER_MODEL` và `OPENROUTER_API_KEY` trong biến môi trường hoặc file `.env` (không commit).

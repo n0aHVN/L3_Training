@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["results"],
+  "properties": {
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "status", "category", "severity", "component", "evidence_quote", "confidence"],
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"type": "string", "enum": ["ok", "cannot_extract"]},
+          "category": {"anyOf": [{"type": "string", "enum": ["functional", "ui", "performance", "security", "data"]}, {"type": "null"}]},
+          "severity": {"anyOf": [{"type": "string", "enum": ["S1", "S2", "S3"]}, {"type": "null"}]},
+          "component": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+          "evidence_quote": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+          "confidence": {"type": "number"}
+        }
+      }
+    }
+  }
+}

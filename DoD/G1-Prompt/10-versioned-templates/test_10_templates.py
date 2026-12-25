@@ -3,8 +3,8 @@ import json
 import pytest
 from jinja2 import UndefinedError
 
-from g1.prepare import RUNS_DIR, plan
-from g1.render import CALL_LOG, MAX_VAR_CHARS, log_call, render, sha12
+from prepare import RUNS_DIR, plan
+from render import CALL_LOG, MAX_VAR_CHARS, log_call, render, sha12
 
 
 def test_missing_variable_raises():

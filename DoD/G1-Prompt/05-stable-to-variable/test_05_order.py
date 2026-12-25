@@ -1,6 +1,6 @@
 import os
 
-from g1.render import render
+from render import render
 
 
 def positions(text, tags):

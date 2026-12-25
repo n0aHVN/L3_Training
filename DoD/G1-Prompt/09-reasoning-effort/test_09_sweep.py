@@ -3,8 +3,8 @@ import importlib.util
 import json
 from pathlib import Path
 
-from g1 import score
-from g1.prepare import load_jsonl
+import score
+from dataset import load_jsonl
 
 spec = importlib.util.spec_from_file_location("sweep_09", Path(__file__).with_name("sweep.py"))
 sweep = importlib.util.module_from_spec(spec)

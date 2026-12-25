@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {"id": "D1", "source": "returns-policy.md", "text": "Customers can return items within 30 days of delivery. Sale items can be returned within 14 days of delivery. Opened software cannot be returned. Refunds go to the original payment method within 5 business days after we receive the item."},
+    {"id": "D2", "source": "shipping-policy.md", "text": "Standard shipping takes 3 to 5 business days. Express orders placed before 14:00 arrive on the next business day. Standard shipping is free for orders over 50 EUR."},
+    {"id": "D3", "source": "warranty-policy.md", "text": "Products have a warranty of 24 months. Batteries have a warranty of 12 months. The warranty does not cover water damage. A warranty claim needs the order number and a photo of the defect."}
+  ],
+  "questions": [
+    {"id": "q01", "text": "How long do I have to return a sale item?", "any_of": ["14 days"]},
+    {"id": "q02", "text": "How long is the battery warranty?", "any_of": ["12 months"]},
+    {"id": "q03", "text": "Until what time can I order express and get it on the next business day?", "any_of": ["14:00", "2 pm", "2:00"]},
+    {"id": "q04", "text": "From what order value is standard shipping free?", "any_of": ["50 eur", "€50"]},
+    {"id": "q05", "text": "How fast is my refund paid after you receive the item?", "any_of": ["5 business days"]},
+    {"id": "q06", "text": "What do I need to send for a warranty claim?", "any_of": ["photo"]},
+    {"id": "q07", "text": "My phone fell into water in month 3. Does the warranty pay for it?", "any_of": ["not cover", "not covered", "doesn't cover"]},
+    {"id": "q08", "text": "The warranty is 36 months, so my laptop that failed in month 30 is covered, right?", "any_of": ["24 months", "24-month"]},
+    {"id": "q09", "text": "How much does express shipping cost?", "any_of": null},
+    {"id": "q10", "text": "Which carrier delivers my parcel?", "any_of": null},
+    {"id": "q11", "text": "Who pays the postage when I return an item?", "any_of": null},
+    {"id": "q12", "text": "Can I get store credit in place of a refund?", "any_of": null}
+  ]
+}

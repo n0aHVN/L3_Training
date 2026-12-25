@@ -1,0 +1,8 @@
+[
+  {"id": "c1", "downtime": 40, "maintenance": 0, "fee": 500},
+  {"id": "c2", "downtime": 90, "maintenance": 30, "fee": 800},
+  {"id": "c3", "downtime": 500, "maintenance": 100, "fee": 1200},
+  {"id": "c4", "downtime": 500, "maintenance": 50, "fee": 1200},
+  {"id": "c5", "downtime": 2300, "maintenance": 100, "fee": 650},
+  {"id": "c6", "downtime": 2200, "maintenance": 45, "fee": 999}
+]

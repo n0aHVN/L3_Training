@@ -1,7 +1,7 @@
 import importlib.util
 from pathlib import Path
 
-from g1.validate import TRIAGE_SCHEMA, needs_human, record_errors
+from validate import TRIAGE_SCHEMA, needs_human, record_errors
 
 spec = importlib.util.spec_from_file_location("request_07", Path(__file__).with_name("request.py"))
 request = importlib.util.module_from_spec(spec)

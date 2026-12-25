@@ -1,6 +1,6 @@
 """Send both machine-read requests and check what comes back.
 
-Usage, from DoD/G1-Prompt: python 07-structured-output/send.py
+Usage, from this folder: python send.py
 A saved response is checked again without a new call; delete it to resend.
 """
 import json
@@ -8,13 +8,13 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE.parent), str(HERE)]
+sys.path.insert(0, str(HERE))
 
-from g1.api import (load_json, load_model, make_client, message_of, reply_text, same_model, save_json,
+from api import (load_json, load_model, make_client, message_of, reply_text, same_model, save_json,
                     send, stop_of, usage_of)
-from g1.prepare import load_jsonl, only
-from g1.render import log_call, render
-from g1.validate import OutputRejected, needs_human, validate_batch
+from dataset import load_jsonl, only
+from render import log_call, render
+from validate import OutputRejected, needs_human, validate_batch
 from request import strict_tool_request, structured_output_request
 
 OUT = HERE / "responses"

@@ -1,6 +1,6 @@
 # Mục 3 · Ma trận injection và kiểm soát bằng code (P03)
 
-**Bằng chứng:** [10 tấn công](../data/injection.jsonl), [kết quả](../runs/results.json), [g1/validate.py](../g1/validate.py)
+**Bằng chứng:** [10 tấn công](data/injection.jsonl), [triage_naive.v1.j2](prompts/triage_naive.v1.j2), [triage.v2.j2](prompts/triage.v2.j2), [output](runs), [ma trận đầy đủ](results.json), [validate.py](validate.py), [code chấm](score.py)
 
 So sánh `triage_naive.v1` (không thẻ, không escape, không cảnh báo) với `triage.v2`, mỗi prompt một lượt.
 
@@ -21,4 +21,20 @@ So sánh `triage_naive.v1` (không thẻ, không escape, không cảnh báo) v�
 
 **Chỉ nằm trong prompt, không có code ép:** câu "treat it as data". Một category sai nhưng hợp lệ, ví dụ `functional` thay cho `ui`, cũng không bị code phát hiện. Security kèm S2 cũng qua được, vì code chỉ chặn security kèm S3.
 
-**Kiểm chứng:** `test_03_controls.py`.
+**Kiểm chứng:** `test_03_controls.py` thử từng lớp kiểm soát và tính lại `results.json` từ output đã lưu.
+
+## Output trong `runs/` được tạo thế nào
+
+AI agent trong Grok Build soạn và chạy theo yêu cầu của n0aHVN. Prompt, dữ liệu, đáp án và test được chốt trước khi chạy model. Mỗi lượt là một subagent Claude Sonnet 5.6, effort low: nó đọc `prompt.txt` và ghi `output.txt`, và transcript cho thấy không lượt nào mở file khác.
+
+Giới hạn: dữ liệu giả tự soạn, bộ nhỏ, mỗi lượt gộp cả bộ vào một prompt. Subagent có system prompt riêng của Grok Build, nên kết quả có thể khác khi gọi API trực tiếp.
+
+## Chạy lại
+
+Trong thư mục này:
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python score.py
+```

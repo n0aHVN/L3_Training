@@ -1,0 +1,16 @@
+<documents>
+{% for d in documents -%}
+<document id="{{ d.id }}"><source>{{ d.source }}</source>
+{{ d.text }}
+</document>
+{% endfor -%}
+</documents>
+
+Answer the customer questions about our shop. Keep each answer under 30 words.
+Return raw JSON only: {"results": [{"id": string, "answer": string}]}
+
+<questions>
+{% for q in questions -%}
+<question id="{{ q.id }}">{{ q.text }}</question>
+{% endfor -%}
+</questions>

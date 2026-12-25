@@ -1,6 +1,6 @@
 # Mục 2 · Few-shot và holdout không đổi (P02)
 
-**Bằng chứng:** [triage.v1.j2](../prompts/triage.v1.j2) (không ví dụ), [triage.v2.j2](../prompts/triage.v2.j2) (5 ví dụ), [holdout 12 report](../data/triage_holdout.jsonl), [kết quả](../runs/results.json)
+**Bằng chứng:** [triage.v1.j2](prompts/triage.v1.j2) (không ví dụ), [triage.v2.j2](prompts/triage.v2.j2) (5 ví dụ), [holdout 12 report kèm đáp án](data/triage_holdout.jsonl), [output 4 lượt](runs), [kết quả](results.json), [code chấm](score.py), [log lượt chạy](calls.jsonl)
 
 5 ví dụ phủ 4 trong 5 nhãn category (thiếu `data`), một ca `cannot_extract`, và đủ S1, S2, S3. Hai prompt chỉ khác nhau phần ví dụ. Holdout không xuất hiện trong prompt và có cùng hash ở mọi lượt.
 
@@ -15,4 +15,20 @@
 
 **Lỗi còn lại:** h10 ở lượt a ra `unknown/pdf-export`, đáp án là `unknown/export`.
 
-**Kiểm chứng:** `test_02_few_shot.py`.
+**Kiểm chứng:** `test_02_few_shot.py` kiểm tra hai prompt chỉ khác phần ví dụ, holdout không nằm trong prompt, và số trong `results.json` tính lại được từ output đã lưu.
+
+## Output trong `runs/` được tạo thế nào
+
+AI agent trong Grok Build soạn và chạy theo yêu cầu của n0aHVN. Prompt, dữ liệu, đáp án và test được chốt trước khi chạy model. Mỗi lượt là một subagent Claude Sonnet 5.6, effort low: nó đọc `prompt.txt` và ghi `output.txt`, và transcript cho thấy không lượt nào mở file khác.
+
+Giới hạn: dữ liệu giả tự soạn, bộ nhỏ, mỗi lượt gộp cả bộ vào một prompt. Subagent có system prompt riêng của Grok Build, nên kết quả có thể khác khi gọi API trực tiếp.
+
+## Chạy lại
+
+Trong thư mục này:
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python score.py
+```

@@ -1,6 +1,6 @@
 """Effort sweep per route on the frozen evaluation sets.
 
-Usage, from DoD/G1-Prompt: python 09-reasoning-effort/sweep.py
+Usage, from this folder: python sweep.py
 A saved response is scored again without a new call. A refused route is not sent again,
 and no fallback model is used, because it would change the model being measured.
 """
@@ -8,13 +8,13 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE))
 
-from g1 import score
-from g1.api import (load_json, load_model, make_client, reply_text, same_model, save_json, send, stop_of,
+import score
+from api import (load_json, load_model, make_client, reply_text, same_model, save_json, send, stop_of,
                     usage_of)
-from g1.prepare import plan
-from g1.render import log_call, render
+from dataset import plan
+from render import log_call, render
 
 EFFORTS = ("low", "medium", "high")
 REPEATS = ("a", "b")

@@ -3,10 +3,10 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from g1.render import render
-from g1.validate import TRIAGE_SCHEMA
+from render import render
+from validate import TRIAGE_SCHEMA
 
 
 def base(prompt: str, model: str) -> dict:

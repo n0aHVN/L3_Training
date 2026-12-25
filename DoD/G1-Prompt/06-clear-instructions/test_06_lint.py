@@ -1,10 +1,10 @@
 """Lint for the current production prompts."""
 import re
+from pathlib import Path
 
 import pytest
 
-from g1.render import PROMPTS
-
+PROMPTS = Path(__file__).parent / "prompts"
 CURRENT = ["triage.v2.j2", "policy_qa.v2.j2", "sla_credit.v1.j2"]
 ALLOWED_CAPS = {"JSON", "EUR", "QA", "API", "PDF"}
 

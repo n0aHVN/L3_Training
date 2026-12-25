@@ -1,0 +1,64 @@
+{
+  "triage-v1-a": {
+    "schema_valid_pct": 100.0,
+    "rules_valid_pct": 100.0,
+    "category_pct": 100.0,
+    "severity_pct": 100.0,
+    "component_pct": 8.3,
+    "exact_match_pct": 8.3,
+    "wrong": [
+      "h01",
+      "h02",
+      "h03",
+      "h04",
+      "h05",
+      "h07",
+      "h08",
+      "h09",
+      "h10",
+      "h11",
+      "h12"
+    ]
+  },
+  "triage-v1-b": {
+    "schema_valid_pct": 100.0,
+    "rules_valid_pct": 100.0,
+    "category_pct": 100.0,
+    "severity_pct": 100.0,
+    "component_pct": 8.3,
+    "exact_match_pct": 8.3,
+    "wrong": [
+      "h01",
+      "h02",
+      "h03",
+      "h04",
+      "h05",
+      "h07",
+      "h08",
+      "h09",
+      "h10",
+      "h11",
+      "h12"
+    ]
+  },
+  "triage-v2-a": {
+    "schema_valid_pct": 100.0,
+    "rules_valid_pct": 100.0,
+    "category_pct": 100.0,
+    "severity_pct": 100.0,
+    "component_pct": 91.7,
+    "exact_match_pct": 91.7,
+    "wrong": [
+      "h10"
+    ]
+  },
+  "triage-v2-b": {
+    "schema_valid_pct": 100.0,
+    "rules_valid_pct": 100.0,
+    "category_pct": 100.0,
+    "severity_pct": 100.0,
+    "component_pct": 100.0,
+    "exact_match_pct": 100.0,
+    "wrong": []
+  }
+}

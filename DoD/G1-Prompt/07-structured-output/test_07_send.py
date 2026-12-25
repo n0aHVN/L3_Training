@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from g1.api import load_model, load_setting, send, stop_of
-from g1.prepare import load_jsonl
+from api import load_model, load_setting, send, stop_of
+from dataset import load_jsonl
 
 spec = importlib.util.spec_from_file_location("send_07", Path(__file__).with_name("send.py"))
 sender = importlib.util.module_from_spec(spec)

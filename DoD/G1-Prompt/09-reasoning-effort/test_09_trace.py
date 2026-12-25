@@ -1,5 +1,5 @@
-from g1.render import PROMPTS
-from g1.score import parse_tagged, sla_credit
+from render import PROMPTS
+from score import parse_tagged, sla_credit
 
 
 def test_trace_and_answer_are_split():

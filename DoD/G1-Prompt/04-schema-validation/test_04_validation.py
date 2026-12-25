@@ -2,7 +2,8 @@ import json
 
 import pytest
 
-from g1.validate import OutputRejected, generate_validated
+from dataset import RUNS_DIR, load_jsonl
+from validate import OutputRejected, generate_validated, validate_batch
 
 REPORTS = {"r1": "Web cart: the icon is off centre."}
 GOOD = json.dumps({"results": [{"id": "r1", "status": "ok", "category": "ui", "severity": "S3",
@@ -46,3 +47,10 @@ def test_truncated_json_is_rejected():
 def test_missing_report_is_rejected():
     with pytest.raises(OutputRejected, match="ids do not match"):
         generate_validated(FakeModel(*['{"results": []}'] * 3), "P", REPORTS)
+
+
+@pytest.mark.parametrize("run", ["triage-v1-a", "triage-v1-b", "triage-v2-a", "triage-v2-b"])
+def test_real_model_outputs_pass_all_three_layers(run):
+    reports = {c["id"]: c["text"] for c in load_jsonl("triage_holdout.jsonl")}
+    raw = (RUNS_DIR / run / "output.txt").read_text(encoding="utf-8")
+    assert len(validate_batch(raw, reports)) == len(reports)
