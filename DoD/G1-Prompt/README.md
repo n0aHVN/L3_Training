@@ -12,7 +12,7 @@ Bằng chứng cho 10 mục DoD của module Prompting. Ba prompt dùng xuyên s
 | 6 | [06-clear-instructions](06-clear-instructions) | Đạt |
 | 7 | [07-structured-output](07-structured-output) | Đạt |
 | 8 | [08-reduce-hallucination](08-reduce-hallucination) | Đạt |
-| 9 | [09-reasoning-effort](09-reasoning-effort) | Một phần: đã sweep, nhưng các mức effort chưa khác nhau rõ |
+| 9 | [09-reasoning-effort](09-reasoning-effort) | Đạt |
 | 10 | [10-versioned-templates](10-versioned-templates) | Đạt |
 
 ## Mỗi thư mục là một bài nộp độc lập

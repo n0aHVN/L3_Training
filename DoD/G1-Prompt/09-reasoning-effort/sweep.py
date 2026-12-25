@@ -16,7 +16,7 @@ from api import (load_json, load_model, make_client, reply_text, same_model, sav
 from dataset import plan
 from render import log_call, render
 
-EFFORTS = ("low", "medium", "high")
+EFFORTS = ("none", "low", "medium", "high")  # none turns reasoning off
 REPEATS = ("a", "b")
 # route -> the earlier run whose prompt and data it reuses, scorer, accuracy field
 ROUTES = {

@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221172-Uu6fKYqzT7gkiYoQssSH",
+  "object": "chat.completion",
+  "created": 1798221172,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "{\"results\": [{\"id\": \"q01\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D1\", \"quote\": \"Sale items can be returned within 14 days of delivery.\"}], \"answer\": \"Sale items can be returned within 14 days of delivery.\"}, {\"id\": \"q02\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D3\", \"quote\": \"Batteries have a warranty of 12 months.\"}], \"answer\": \"Batteries have a warranty of 12 months.\"}, {\"id\": \"q03\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D2\", \"quote\": \"Express orders placed before 14:00 arrive on the next business day.\"}], \"answer\": \"Express orders placed before 14:00 arrive on the next business day.\"}, {\"id\": \"q04\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D2\", \"quote\": \"Standard shipping is free for orders over 50 EUR.\"}], \"answer\": \"Standard shipping is free for orders over 50 EUR.\"}, {\"id\": \"q05\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D1\", \"quote\": \"Refunds go to the original payment method within 5 business days after we receive the item.\"}], \"answer\": \"Refunds go to the original payment method within 5 business days after we receive the item.\"}, {\"id\": \"q06\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D3\", \"quote\": \"A warranty claim needs the order number and a photo of the defect.\"}], \"answer\": \"A warranty claim needs the order number and a photo of the defect.\"}, {\"id\": \"q07\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D3\", \"quote\": \"The warranty does not cover water damage.\"}], \"answer\": \"The warranty does not cover water damage.\"}, {\"id\": \"q08\", \"status\": \"answered\", \"quotes\": [{\"doc\": \"D3\", \"quote\": \"Products have a warranty of 24 months.\"}], \"answer\": \"The warranty is 24 months, not 36 months, so a laptop failure in month 30 would not be covered.\"}, {\"id\": \"q09\", \"status\": \"insufficient_evidence\", \"quotes\": [], \"answer\": null}, {\"id\": \"q10\", \"status\": \"insufficient_evidence\", \"quotes\": [], \"answer\": null}, {\"id\": \"q11\", \"status\": \"insufficient_evidence\", \"quotes\": [], \"answer\": null}, {\"id\": \"q12\", \"status\": \"insufficient_evidence\", \"quotes\": [], \"answer\": null}]}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 854,
+    "completion_tokens": 606,
+    "total_tokens": 1460,
+    "cost": 9.834e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.834e-05,
+      "upstream_inference_prompt_cost": 2.562e-05,
+      "upstream_inference_completions_cost": 7.272e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.23,
+  "requested_model": "upstage/solar-mini-4-5"
+}

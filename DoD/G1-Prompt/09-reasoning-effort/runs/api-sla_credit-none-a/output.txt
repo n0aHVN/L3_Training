@@ -1,0 +1,15 @@
+<thinking>
+For each case, subtract planned maintenance from total downtime to get counted downtime, compute uptime over 43200 minutes, select the credit band, then calculate the credit and verify.
+</thinking>
+
+<result id="c1"><thinking>Total downtime 40 min; planned maintenance 0 min, so counted downtime = 40 - 0 = 40 min. Uptime % = (43200 - 40) / 43200 * 100 = 43160 / 43200 * 100 = 99.9074...%. This is at or above 99.9, so the credit is 0. Verification: 40 minutes is only 0.0926% downtime, consistent with no credit.</thinking><answer>0.00</answer></result>
+
+<result id="c2"><thinking>Total downtime 90 min; planned maintenance 30 min, so counted downtime = 90 - 30 = 60 min. Uptime % = (43200 - 60) / 43200 * 100 = 43140 / 43200 * 100 = 99.8611...%. This is at or above 99.0 but below 99.9, so the credit is 10% of the monthly fee. Monthly fee is 800 EUR, so credit = 0.10 * 800 = 80.00 EUR. Verification: 60 minutes downtime is about 0.1389%, giving 99.8611% uptime, which falls in the 10% band.</thinking><answer>80.00</answer></result>
+
+<result id="c3"><thinking>Total downtime 500 min; planned maintenance 100 min, so counted downtime = 500 - 100 = 400 min. Uptime % = (43200 - 400) / 43200 * 100 = 42800 / 43200 * 100 = 99.0740...%. This is at or above 99.0 but below 99.9, so the credit is 10% of the monthly fee. Monthly fee is 1200 EUR, so credit = 0.10 * 1200 = 120.00 EUR. Verification: 400 minutes downtime is about 0.9259%, giving 99.0741% uptime, which falls in the 10% band.</thinking><answer>120.00</answer></result>
+
+<result id="c4"><thinking>Total downtime 500 min; planned maintenance 50 min, so counted downtime = 500 - 50 = 450 min. Uptime % = (43200 - 450) / 43200 * 100 = 42750 / 43200 * 100 = 98.9583...%. This is at or above 95.0 but below 99.0, so the credit is 25% of the monthly fee. Monthly fee is 1200 EUR, so credit = 0.25 * 1200 = 300.00 EUR. Verification: 450 minutes downtime is about 1.0417%, giving 98.9583% uptime, which falls in the 25% band.</thinking><answer>300.00</answer></result>
+
+<result id="c5"><thinking>Total downtime 2300 min; planned maintenance 100 min, so counted downtime = 2300 - 100 = 2200 min. Uptime % = (43200 - 2200) / 43200 * 100 = 41000 / 43200 * 100 = 94.9074...%. This is below 95.0, so the credit is 100% of the monthly fee. Monthly fee is 650 EUR, so credit = 1.00 * 650 = 650.00 EUR. Verification: 2200 minutes downtime is about 5.0926%, giving 94.9074% uptime, which is just below the 95.0 threshold and therefore the 100% band.</thinking><answer>650.00</answer></result>
+
+<result id="c6"><thinking>Total downtime 2200 min; planned maintenance 45 min, so counted downtime = 2200 - 45 = 2155 min. Uptime % = (43200 - 2155) / 43200 * 100 = 41045 / 43200 * 100 = 94.9653...%. This is below 95.0, so the credit is 100% of the monthly fee. Monthly fee is 999 EUR, so credit = 1.00 * 999 = 999.00 EUR. Verification: 2155 minutes downtime is about 4.9926%, giving 95.0074% uptime, which is above 95.0. Wait — recheck: 41045 / 43200 = 0.949652777..., so uptime is 94.9653%, below 95.0. Therefore the 100% band applies.</thinking><answer>999.00</answer></result>

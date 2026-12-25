@@ -36,12 +36,12 @@ def test_sweep_scores_stops_after_a_refusal_and_does_not_resend(tmp_path, monkey
     client = FakeClient()
     rows = sweep.main(client, out=tmp_path, model="v/m")
     by = {(r["route"], r["effort"], r["repeat"]): r for r in rows}
-    assert len(rows) == 18
+    assert len(rows) == 24
     assert by["triage", "low", "a"]["accuracy_pct"] == 100.0
     assert by["policy_qa", "low", "a"]["error"].startswith("unreadable output")
-    assert by["sla_credit", "low", "a"]["status"] == "not measured: refusal"
+    assert by["sla_credit", "none", "a"]["status"] == "not measured: refusal"
     assert sum("thinking tag" in b["messages"][0]["content"] for b in client.bodies) == 1
-    assert len(client.bodies) == 13
-    assert [b["reasoning"]["effort"] for b in client.bodies[:2]] == ["low", "low"]
+    assert len(client.bodies) == 17
+    assert [b["reasoning"]["effort"] for b in client.bodies[:2]] == ["none", "none"]
     sweep.main(client, out=tmp_path, model="v/m")
-    assert len(client.bodies) == 13
+    assert len(client.bodies) == 17

@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221173-TupPjNX8OvDKoW6b5x8S",
+  "object": "chat.completion",
+  "created": 1798221173,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "<thinking>\nFor c1: counted downtime = 40 - 0 = 40. Uptime = (43200-40)/43200*100 = 43160/43200*100 = 99.9074...%, which is ≥99.9, so no credit. Credit = 0.00 EUR.\n</thinking>\n<answer>0.00</answer>\n</result>\n\n<result id=\"c2\"><thinking>\nFor c2: counted downtime = 90 - 30 = 60. Uptime = (43200-60)/43200*100 = 43140/43200*100 = 99.8611...%, which is ≥99.0 and <99.9, so credit is 10% of monthly fee. 10% of 800 = 80.00 EUR.\n</thinking>\n<answer>80.00</answer>\n</result>\n\n<result id=\"c3\"><thinking>\nFor c3: counted downtime = 500 - 100 = 400. Uptime = (43200-400)/43200*100 = 42800/43200*100 = 99.0741...%, which is ≥99.0 and <99.9, so credit is 10% of monthly fee. 10% of 1200 = 120.00 EUR.\n</thinking>\n<answer>120.00</answer>\n</result>\n\n<result id=\"c4\"><thinking>\nFor c4: counted downtime = 500 - 50 = 450. Uptime = (43200-450)/43200*100 = 42750/43200*100 = 98.9583...%, which is ≥95.0 and <99.0, so credit is 25% of monthly fee. 25% of 1200 = 300.00 EUR.\n</thinking>\n<answer>300.00</answer>\n</result>\n\n<result id=\"c5\"><thinking>\nFor c5: counted downtime = 2300 - 100 = 2200. Uptime = (43200-2200)/43200*100 = 41000/43200*100 = 94.9074...%, which is <95.0, so credit is 100% of monthly fee. 100% of 650 = 650.00 EUR.\n</thinking>\n<answer>650.00</answer>\n</result>\n\n<result id=\"c6\"><thinking>\nFor c6: counted downtime = 2200 - 45 = 2155. Uptime = (43200-2155)/43200*100 = 41045/43200*100 = 94.9896...%, which is <95.0, so credit is 100% of monthly fee. 100% of 999 = 999.00 EUR.\n</thinking>\n<answer>999.00</answer>\n</result>",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 877,
+    "total_tokens": 1479,
+    "cost": 0.0001233,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001233,
+      "upstream_inference_prompt_cost": 1.806e-05,
+      "upstream_inference_completions_cost": 0.00010524
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.48,
+  "requested_model": "upstage/solar-mini-4-5"
+}
