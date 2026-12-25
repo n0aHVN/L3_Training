@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221513-gOiTiHQriGloQImXqN8w",
+  "object": "chat.completion",
+  "created": 1798221513,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Load testing is a type of performance testing that simulates the expected real-world load on a system—many users, requests, or transactions at once—to see how it behaves under that pressure.\n\nThe goal isn't just to check whether the system crashes, but to understand how it scales and where its limits are. Typical things load testing reveals:\n\n- **Throughput** – how many requests or transactions the system can handle per unit of time\n- **Response time / latency** – how long users wait as concurrency increases\n- **Resource usage** – CPU, memory, disk, and network consumption as load rises\n- **Bottlenecks** – which component (database, application server, network, external service) degrades first\n- **Stability** – whether errors, memory leaks, or slowdowns appear over a sustained period\n- **Breaking point** – the load level at which the system starts failing or dropping requests\n\nA typical approach: define realistic user scenarios and traffic patterns (e.g., what percentage of users browse, search, checkout), then use a load-testing tool to generate that traffic against a test environment and measure the results against targets.\n\nIt's usually distinguished from related techniques:\n\n- **Stress testing** – pushing beyond expected load to find the failure point\n- **Spike testing** – sudden, sharp increases in load\n- **Soak/endurance testing** – sustained load over a long time to catch leaks or degradation\n\nCommon uses include preparing for a product launch, a sale or peak season, a migration, or validating that scaling and infrastructure changes are sufficient. The main caveat is that results are only as good as the test environment and workload model—if the simulated load or data doesn't resemble production, the findings can be misleading.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 763,
+    "completion_tokens": 352,
+    "total_tokens": 1115,
+    "cost": 6.513e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.513e-05,
+      "upstream_inference_prompt_cost": 2.289e-05,
+      "upstream_inference_completions_cost": 4.224e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.29,
+  "requested_model": "upstage/solar-mini-4-5"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221533-k6nmNjqUS20PoRDD6tqz",
+  "object": "chat.completion",
+  "created": 1798221533,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I don't have access to your repository or any changelog file, so I can't read the last release's changelog directly. I also don't have a skill that covers this task.\n\nTo help you, you could:\n- Paste the changelog text or point me to the file (e.g., `CHANGELOG.md`) and I'll summarise it.\n- Tell me the release tags/versions and what you want highlighted (breaking changes, new features, fixes, etc.).\n\nAlternatively, if you want a bug report from this sorted or a customer issue triaged, let me know and I can use the appropriate skill.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 767,
+    "completion_tokens": 129,
+    "total_tokens": 896,
+    "cost": 2.4666e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.4666e-05,
+      "upstream_inference_prompt_cost": 9.186e-06,
+      "upstream_inference_completions_cost": 1.548e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.02,
+  "requested_model": "upstage/solar-mini-4-5"
+}

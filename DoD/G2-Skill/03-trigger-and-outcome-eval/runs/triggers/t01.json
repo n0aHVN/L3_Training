@@ -1,0 +1,59 @@
+{
+  "id": "gen-1798221498-dAtXGHAAYEMvnAQ4rIb3",
+  "object": "chat.completion",
+  "created": 1798221498,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "I'll start by loading the bug-report triage skill, since this matches it.",
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call_abe5a5ccd2e34cc284157aa3",
+            "function": {
+              "name": "load_skill",
+              "arguments": "{\"name\": \"bug-report-triage\"}"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 766,
+    "completion_tokens": 42,
+    "total_tokens": 808,
+    "cost": 2.802e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.802e-05,
+      "upstream_inference_prompt_cost": 2.298e-05,
+      "upstream_inference_completions_cost": 5.04e-06
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.16,
+  "requested_model": "upstage/solar-mini-4-5"
+}

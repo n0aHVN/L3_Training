@@ -1,0 +1,98 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "thresholds": {
+    "precision": 0.9,
+    "recall": 0.9
+  },
+  "triggers": {
+    "prompts": 24,
+    "precision": 1.0,
+    "recall": 0.917,
+    "passed": true,
+    "wrong": [
+      "t05"
+    ]
+  },
+  "outcome": {
+    "baseline-a": {
+      "category_pct": 100.0,
+      "severity_pct": 100.0,
+      "component_pct": 8.3,
+      "exact_pct": 8.3,
+      "wrong": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h12"
+      ],
+      "model": "upstage/solar-mini-4-5",
+      "loaded": [],
+      "turns": 1,
+      "validator_runs": 0,
+      "cost_credits": 0.000121
+    },
+    "baseline-b": {
+      "category_pct": 100.0,
+      "severity_pct": 100.0,
+      "component_pct": 8.3,
+      "exact_pct": 8.3,
+      "wrong": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h12"
+      ],
+      "model": "upstage/solar-mini-4-5",
+      "loaded": [],
+      "turns": 1,
+      "validator_runs": 0,
+      "cost_credits": 0.000107
+    },
+    "with_skill-a": {
+      "category_pct": 100.0,
+      "severity_pct": 100.0,
+      "component_pct": 100.0,
+      "exact_pct": 100.0,
+      "wrong": [],
+      "model": "upstage/solar-mini-4-5",
+      "loaded": [
+        "bug-report-triage"
+      ],
+      "turns": 4,
+      "validator_runs": 1,
+      "cost_credits": 0.00035
+    },
+    "with_skill-b": {
+      "category_pct": 100.0,
+      "severity_pct": 100.0,
+      "component_pct": 100.0,
+      "exact_pct": 100.0,
+      "wrong": [],
+      "model": "upstage/solar-mini-4-5",
+      "loaded": [
+        "bug-report-triage"
+      ],
+      "turns": 4,
+      "validator_runs": 1,
+      "cost_credits": 0.000303
+    }
+  },
+  "mean_exact_pct": {
+    "baseline": 8.3,
+    "with_skill": 100.0
+  }
+}

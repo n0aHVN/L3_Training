@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221517-NgLx5MVQGkiXn8W2cqrJ",
+  "object": "chat.completion",
+  "created": 1798221517,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I don't have a skill that covers general incident-severity definitions (the bug-report-triage skill is for specific customer bug reports about an online shop, not for general severity frameworks), so I'll answer directly.\n\n## General background: incident severity levels\n\nSeverity levels exist to answer two questions quickly: **how bad is it** and **how fast should we respond?** Most teams use a small scale (typically 3–5 levels) with explicit, testable definitions rather than gut feel.\n\n### Common approaches\n\n**1. Impact-based (most common)**\nClassify by the blast radius and business consequence at a point in time, e.g.:\n- **Critical / Sev 1** — total outage, no workaround, major revenue or safety impact, many or all users affected.\n- **High / Sev 2** — a major function is broken for a significant group, or a severe degradation with limited workaround.\n- **Medium / Sev 3** — partial or minor impact, workaround available, affects a subset of users.\n- **Low / Sev 4** — cosmetic, isolated, or minimal user impact; can be handled in normal flow.\n\n**2. Customer-visible vs. internal**\nSome frameworks separate *customer impact* from *internal operational impact*. A page that's down for everyone is usually higher severity than a backend warning that no user has noticed, even if the internal risk is similar.\n\n**3. Urgency / response-time framing**\nSeverity sometimes encodes *response urgency* rather than damage — e.g., \"page now,\" \"within the hour,\" \"next business day.\" Useful for on-call routing, but it can drift from actual impact, so keep the two aligned explicitly.\n\n**4. Service-level / SLA framing**\nSeverity can be tied to contractual or SLA commitments (e.g., availability targets, support response windows). This is common in B2B settings where severity determines credits or escalation obligations.\n\n### Dimensions worth capturing per level\nA workable definition usually specifies, for each level:\n- **Scope**: who/what is affected (all users, one region, one feature, internal only).\n- **Functionality**: fully down vs. degraded vs. partial.\n- **Workaround**: none / difficult / easy / not applicable.\n- **Data & security**: any data loss, corruption, exposure, or integrity risk (often escalates severity automatically).\n- **Revenue/business**: transactions failing, blocked revenue, compliance or legal exposure.\n- **Duration/likelihood**: how long it's expected to last; whether it's spreading.\n- **Customer traction**: number of reports, social/media signals, key accounts affected.\n\n### Practical guidance\n- **Define with examples, not adjectives.** \"Sev 1: checkout fails for all users in a region, no workaround\" beats \"very bad.\" Real examples and counterexamples do most of the work.\n- **Make it judgement-based but anchored.** Give a decision order (e.g., data loss/security first, then full outage, then degradation) so people land in the same place.\n- **Separate severity from priority.** Severity = impact/urgency; priority = sequencing of work. A low-severity bug can be high priority for a strategic customer, and vice versa. Conflating them causes arguments.\n- **Distinguish incident severity from defect severity.** A \"bug severity\" (how badly the defect misbehaves) and an \"incident severity\" (current operational impact) can differ; the same bug can be Sev 1 at 2am and Sev 3 on a Tuesday.\n- **Allow reassessment.** Severity should be revisable as impact becomes clear; early reports are often underestimates. Add a rule for who can raise/lower it.\n- **Define triggers and escalations explicitly**, including who is paged, communication cadence, and when to declare a major incident.\n- **Keep the scale small.** Too many levels blur together; 3–4 is usually enough, with optional sub-labels.\n- **Tie to response and comms.** Each level should imply expected response time, owner, and customer/stakeholder communication.\n- **Review periodically.** Use post-incident data to check whether levels predict actual effort/impact, and adjust examples rather than the whole scale.\n\n### Typical pitfalls\n- Defining by *cause* or *component* instead of *impact* (a database issue isn't automatically Sev 1).\n- Using severity to encode urgency of the reporter or seniority of the person reporting.\n- No workaround column, so \"degraded but usable\" gets over- or under-rated.\n- Never lowering severity, so the scale loses meaning over time.\n- Security/data issues handled as a separate track rather than an automatic severity escalator.\n\nIf you tell me the context — e.g., a web shop, a SaaS product, an on-call setup, or whether you need customer-facing impact thresholds — I can sketch a concrete 4-level scheme with example criteria.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 772,
+    "completion_tokens": 997,
+    "total_tokens": 1769,
+    "cost": 0.000128976,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000128976,
+      "upstream_inference_prompt_cost": 9.336e-06,
+      "upstream_inference_completions_cost": 0.00011964
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 12.6,
+  "requested_model": "upstage/solar-mini-4-5"
+}

@@ -1,0 +1,33 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "task": "Explain in two sentences what load testing is.",
+  "answer": "Load testing is the practice of simulating expected or peak traffic and usage patterns on a system to measure how it behaves under that demand. It helps identify bottlenecks, failures, and performance limits before real users hit them.",
+  "loaded": [],
+  "turns": 1,
+  "trace": [
+    {
+      "turn": 0,
+      "tier": 1,
+      "what": "name and description of 4 skills",
+      "chars": 1182
+    }
+  ],
+  "usage": [
+    {
+      "input_tokens": 766,
+      "output_tokens": 43,
+      "reasoning_tokens": 0,
+      "cost_credits": 2.814e-05
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an assistant with skills. A skill is a set of instructions for one kind of task.\nIf a skill below matches the task, call load_skill with its name before doing anything else, then follow it.\nIf none matches, answer directly without loading a skill.\n\nSkills:\n- bug-report-triage: Turns raw customer bug reports for an online shop into validated triage records (category, severity, component, evidence quote) that the bug tracker can import. Use when asked to triage, classify, prioritise or file bug reports or customer complaints about something broken, to sort a QA queue, or when asked in Vietnamese to \"phân loại lỗi\" or \"triage bug\". Not for fixing code, reviewing pull requests, writing test cases, or answering refund and policy questions.\n- code-review: Reviews a diff or pull request for bugs, security problems and missing tests. Use when asked to review code, a pull request or a change before merge. Not for triaging customer bug reports.\n- support-policy-answers: Answers customer questions about refunds, returns, warranty, shipping and billing from the shop's policy documents. Use when asked what the policy says or whether a customer is entitled to something. Not for reports that something in the product is broken.\n- test-case-writer: Writes test cases with steps and expected results from a requirement or user story. Use when asked to write, draft or list test cases or a test plan. Not for sorting incoming bug reports."
+    },
+    {
+      "role": "user",
+      "content": "Explain in two sentences what load testing is."
+    }
+  ]
+}

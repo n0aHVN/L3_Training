@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221530-zGj2pIPPOCYn7mBTfJMz",
+  "object": "chat.completion",
+  "created": 1798221530,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I'll help with that, but I need a couple of details first — and I should flag which tool would apply here.\n\nThere's no SQL file or query in our conversation yet, so I can't see what you'd like optimised. Could you share:\n\n1. **The query itself** (the SQL, plus the table/column names if relevant).\n2. **The database engine** (PostgreSQL, MySQL, SQL Server, SQLite, etc.) — index and optimisation advice differs.\n3. **Context**: table sizes, whether you have indexes on the filter/join columns, and what the query is actually doing for the \"monthly reports page\" (e.g. aggregating per month over a date range).\n\nAlso, to be clear on scope: my available skills cover bug-report triage, code review, support-policy answers, and test-case writing. Optimising a SQL query isn't one of them, so I'll answer directly rather than loading a skill — just send the query and I'll look at it.\n\nOne note in case it's relevant: if what you actually have is a *customer report* of something being broken (e.g. \"the monthly reports page shows wrong numbers\"), that's bug-report triage territory rather than query optimisation, and I'd use a different skill for it.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 261,
+    "total_tokens": 1029,
+    "cost": 5.436e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.436e-05,
+      "upstream_inference_prompt_cost": 2.304e-05,
+      "upstream_inference_completions_cost": 3.132e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.3,
+  "requested_model": "upstage/solar-mini-4-5"
+}

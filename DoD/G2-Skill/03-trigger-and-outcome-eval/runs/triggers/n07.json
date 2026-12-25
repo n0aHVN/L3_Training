@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798221515-t2EehxOPwMJws6UvSyfy",
+  "object": "chat.completion",
+  "created": 1798221515,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I can't diagnose your specific git push rejection without more detail — the error message from the push tells us almost everything. Could you paste the full error output (the lines starting with `! ` or `error:`)?\n\nIn the meantime, here are the usual causes:\n\n- **Non-fast-forward / diverged history** — the remote has commits you don't have locally. Fix by `git pull --rebase` (then resolve any conflicts and `git push`) or `git pull` if you want merge commits.\n- **Protected branch** — pushing directly to `main`/`master` is blocked by branch protection; you need a feature branch and a pull/merge request.\n- **Stale branch or wrong remote** — you may be pushing to a different remote/branch than the one you expect; check with `git remote -v` and `git status`.\n- **Large files or file-size limits** — some hosts reject pushes exceeding size limits (e.g. GitHub's ~100 MB per-file limit, or LFS not configured).\n- **Authentication/authorization failure** — usually shown as `Permission denied` or `403` rather than a rejection; check credentials/SSH key or token scope.\n- **Pre-receive hooks** — server-side hooks (secret scanning, commit message rules, CI checks) reject the push; the message usually names the hook or rule.\n- **Non-FF push with force restrictions** — you can't `push --force` to a protected branch; force-pushing elsewhere may also be blocked.\n\nIf you share the error text, plus the output of `git status` and `git log --oneline -5` (and whether the remote is GitHub/GitLab/etc.), I can tell you exactly what to run.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 765,
+    "completion_tokens": 364,
+    "total_tokens": 1129,
+    "cost": 5.2806e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.2806e-05,
+      "upstream_inference_prompt_cost": 9.126e-06,
+      "upstream_inference_completions_cost": 4.368e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.42,
+  "requested_model": "upstage/solar-mini-4-5"
+}

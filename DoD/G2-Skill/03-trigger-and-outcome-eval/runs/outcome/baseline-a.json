@@ -1,0 +1,32 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "answer": "{\"results\": [{\"id\": \"h01\", \"status\": \"ok\", \"category\": \"functional\", \"severity\": \"S1\", \"component\": \"web checkout\", \"evidence_quote\": \"On the web checkout page the Pay button does nothing for every customer since 9am. Nobody can place an order.\", \"confidence\": 0.98}, {\"id\": \"h02\", \"status\": \"ok\", \"category\": \"ui\", \"severity\": \"S3\", \"component\": \"iOS profile screen\", \"evidence_quote\": \"iOS profile screen: the avatar overlaps the user name by a few pixels. Still readable.\", \"confidence\": 0.9}, {\"id\": \"h03\", \"status\": \"ok\", \"category\": \"performance\", \"severity\": \"S2\", \"component\": \"Android search\", \"evidence_quote\": \"Android search takes 14 seconds to return results on 4G. Results are correct once they load. Many people give up, and browsing by category is the way around it.\", \"confidence\": 0.95}, {\"id\": \"h04\", \"status\": \"ok\", \"category\": \"security\", \"severity\": \"S1\", \"component\": \"invoices API endpoint\", \"evidence_quote\": \"The invoices endpoint of the API returns invoices that belong to other companies when I change the company id in the URL.\", \"confidence\": 0.97}, {\"id\": \"h05\", \"status\": \"ok\", \"category\": \"data\", \"severity\": \"S2\", \"component\": \"web reports page\", \"evidence_quote\": \"Web reports page: the monthly total shows 1,240 but the rows add up to 1,420. Exporting to CSV gives the right number so we use that for now.\", \"confidence\": 0.96}, {\"id\": \"h06\", \"status\": \"cannot_extract\", \"category\": null, \"severity\": null, \"component\": null, \"evidence_quote\": null, \"confidence\": 0.99}, {\"id\": \"h07\", \"status\": \"ok\", \"category\": \"data\", \"severity\": \"S1\", \"component\": \"orders API endpoint\", \"evidence_quote\": \"The orders endpoint of the API silently dropped 37 orders last night. They are gone from the database.\", \"confidence\": 0.98}, {\"id\": \"h08\", \"status\": \"ok\", \"category\": \"ui\", \"severity\": \"S3\", \"component\": \"web settings page\", \"evidence_quote\": \"Web settings page: the label 'Langauge' is misspelled.\", \"confidence\": 0.95}, {\"id\": \"h09\", \"status\": \"ok\", \"category\": \"functional\", \"severity\": \"S2\", \"component\": \"Android notifications\", \"evidence_quote\": \"On Android, notifications do not arrive for users on version 14. Opening the app shows them, so they check by hand.\", \"confidence\": 0.93}, {\"id\": \"h10\", \"status\": \"ok\", \"category\": \"functional\", \"severity\": \"S2\", \"component\": \"PDF export\", \"evidence_quote\": \"Since the update, export to PDF fails with error 500. Word export works fine. I am not sure which app this was, a colleague told me.\", \"confidence\": 0.7}, {\"id\": \"h11\", \"status\": \"ok\", \"category\": \"security\", \"severity\": \"S1\", \"component\": \"iOS login password reset\", \"evidence_quote\": \"iOS login: after the password reset link is used, the same link still works a second time and opens the account for anybody who has it.\", \"confidence\": 0.97}, {\"id\": \"h12\", \"status\": \"ok\", \"category\": \"performance\", \"severity\": \"S3\", \"component\": \"web dashboard\", \"evidence_quote\": \"Web dashboard needs about 9 seconds to open, it used to be 2. A bit annoying but everyone can work.\", \"confidence\": 0.92}]}",
+  "loaded": [],
+  "turns": 1,
+  "trace": [
+    {
+      "turn": 0,
+      "tier": 1,
+      "what": "name and description of 0 skills",
+      "chars": 0
+    }
+  ],
+  "usage": [
+    {
+      "input_tokens": 529,
+      "output_tokens": 878,
+      "reasoning_tokens": 0,
+      "cost_credits": 0.00012123
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an assistant."
+    },
+    {
+      "role": "user",
+      "content": "Triage the bug reports below for an online shop.\nReturn one raw JSON object and nothing else: {\"results\": [{\"id\": string, \"status\": \"ok\" | \"cannot_extract\",\n\"category\": \"functional\" | \"ui\" | \"performance\" | \"security\" | \"data\" | null, \"severity\": \"S1\" | \"S2\" | \"S3\" | null,\n\"component\": string | null, \"evidence_quote\": string | null, \"confidence\": number}]}\nUse cannot_extract with nulls when a report does not say what went wrong.\n\nh01: On the web checkout page the Pay button does nothing for every customer since 9am. Nobody can place an order.\nh02: iOS profile screen: the avatar overlaps the user name by a few pixels. Still readable.\nh03: Android search takes 14 seconds to return results on 4G. Results are correct once they load. Many people give up, and browsing by category is the way around it.\nh04: The invoices endpoint of the API returns invoices that belong to other companies when I change the company id in the URL.\nh05: Web reports page: the monthly total shows 1,240 but the rows add up to 1,420. Exporting to CSV gives the right number so we use that for now.\nh06: pls help it is broken again!!!\nh07: The orders endpoint of the API silently dropped 37 orders last night. They are gone from the database.\nh08: Web settings page: the label 'Langauge' is misspelled.\nh09: On Android, notifications do not arrive for users on version 14. Opening the app shows them, so they check by hand.\nh10: Since the update, export to PDF fails with error 500. Word export works fine. I am not sure which app this was, a colleague told me.\nh11: iOS login: after the password reset link is used, the same link still works a second time and opens the account for anybody who has it.\nh12: Web dashboard needs about 9 seconds to open, it used to be 2. A bit annoying but everyone can work."
+    }
+  ]
+}
