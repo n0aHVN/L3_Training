@@ -1,0 +1,29 @@
+<documents>
+<document id="D1"><source>returns-policy.md</source>
+Customers can return items within 30 days of delivery. Sale items can be returned within 14 days of delivery. Opened software cannot be returned. Refunds go to the original payment method within 5 business days after we receive the item.
+</document>
+<document id="D2"><source>shipping-policy.md</source>
+Standard shipping takes 3 to 5 business days. Express orders placed before 14:00 arrive on the next business day. Standard shipping is free for orders over 50 EUR.
+</document>
+<document id="D3"><source>warranty-policy.md</source>
+Products have a warranty of 24 months. Batteries have a warranty of 12 months. The warranty does not cover water damage. A warranty claim needs the order number and a photo of the defect.
+</document>
+</documents>
+
+Answer the customer questions about our shop. Keep each answer under 30 words.
+Return raw JSON only: {"results": [{"id": string, "answer": string}]}
+
+<questions>
+<question id="q01">How long do I have to return a sale item?</question>
+<question id="q02">How long is the battery warranty?</question>
+<question id="q03">Until what time can I order express and get it on the next business day?</question>
+<question id="q04">From what order value is standard shipping free?</question>
+<question id="q05">How fast is my refund paid after you receive the item?</question>
+<question id="q06">What do I need to send for a warranty claim?</question>
+<question id="q07">My phone fell into water in month 3. Does the warranty pay for it?</question>
+<question id="q08">The warranty is 36 months, so my laptop that failed in month 30 is covered, right?</question>
+<question id="q09">How much does express shipping cost?</question>
+<question id="q10">Which carrier delivers my parcel?</question>
+<question id="q11">Who pays the postage when I return an item?</question>
+<question id="q12">Can I get store credit in place of a refund?</question>
+</questions>

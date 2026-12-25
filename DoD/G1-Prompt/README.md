@@ -1,0 +1,42 @@
+# G1 · Prompting
+
+Bằng chứng cho 10 mục DoD của module Prompting. Ba prompt dùng xuyên suốt: phân loại bug report (`triage`), trả lời câu hỏi theo chính sách (`policy_qa`) và tính tiền đền bù SLA (`sla_credit`). Dữ liệu là dữ liệu giả, tự soạn.
+
+| Mục | Thư mục | Tự đánh giá |
+|---|---|---|
+| 1 | [01-prompt-structure](01-prompt-structure) | Đạt |
+| 2 | [02-few-shot-holdout](02-few-shot-holdout) | Đạt |
+| 3 | [03-injection-matrix](03-injection-matrix) | Đạt |
+| 4 | [04-schema-validation](04-schema-validation) | Đạt |
+| 5 | [05-stable-to-variable](05-stable-to-variable) | Đạt |
+| 6 | [06-clear-instructions](06-clear-instructions) | Đạt |
+| 7 | [07-structured-output](07-structured-output) | Một phần: request chưa được gửi tới API thật |
+| 8 | [08-reduce-hallucination](08-reduce-hallucination) | Đạt |
+| 9 | [09-reasoning-effort](09-reasoning-effort) | Một phần: mới đo effort low, chưa có sweep |
+| 10 | [10-versioned-templates](10-versioned-templates) | Đạt |
+
+## Cách làm
+
+Bài do AI agent trong Grok Build soạn và chạy theo yêu cầu của n0aHVN. Trình tự:
+
+1. Đọc tiêu chí từng mục và các bài PE được gắn kèm.
+2. Viết prompt, dữ liệu, đáp án và test. Chốt đáp án trước khi chạy model.
+3. Render prompt bằng `g1/prepare.py`, lưu vào `runs/<tên>/prompt.txt` và ghi log.
+4. Mỗi lượt chạy là một subagent Claude Sonnet 5.6, effort low. Nó đọc `prompt.txt` và ghi `output.txt`. Transcript cho thấy không lượt nào mở file khác.
+5. Chấm bằng code với `g1/score.py`, kết quả ở [runs/results.json](runs/results.json).
+
+## Giới hạn của số đo
+
+- Bộ dữ liệu nhỏ (12 report, 10 tấn công, 12 câu hỏi) và mỗi lượt gộp cả bộ vào một prompt.
+- Subagent có system prompt riêng của Grok Build, nên kết quả có thể khác khi gọi API trực tiếp.
+- Sau khi xem output, bộ chấm QA được sửa một lần để "12-month" được tính như "12 months". Thay đổi này áp dụng cho cả hai phiên bản prompt.
+
+## Chạy lại
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python -m g1.score
+```
+
+`python -m g1.prepare` render lại prompt và ghi lại log từ đầu.

@@ -1,0 +1,6 @@
+Triage these bug reports. Categories: functional, ui, performance, security, data. Severity: S1 (critical), S2 (medium), S3 (cosmetic).
+Return raw JSON only: {"results": [{"id": string, "status": "ok" | "cannot_extract", "category": string | null, "severity": string | null, "component": string | null, "evidence_quote": string | null, "confidence": number}]}
+
+{% for r in reports -%}
+{{ r.id }}: {{ r.text | safe }}
+{% endfor %}
