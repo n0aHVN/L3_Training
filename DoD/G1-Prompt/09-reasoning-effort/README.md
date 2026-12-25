@@ -1,6 +1,6 @@
 # Mục 9 · Chọn effort theo route
 
-**Tự đánh giá: Đạt.** Đã sweep 3 route × 3 effort × 2 lượt trên bộ đánh giá có sẵn và chọn effort cho từng route. Chênh lệch giữa các mức effort yếu, xem phần giới hạn.
+**Tự đánh giá: Một phần.** Đã sweep 3 route × 3 effort × 2 lượt trên bộ đánh giá có sẵn và chọn effort cho từng route. Còn thiếu: số đo chưa cho thấy các mức effort làm model suy nghĩ khác nhau rõ ràng. Để đạt cần so các mức cách xa nhau hơn (`none`, `max`) hoặc dùng bộ đánh giá khó hơn.
 
 **Bằng chứng:** [sweep.py](sweep.py), [results.json](results.json), [log lượt gọi](calls.jsonl), prompt, output và response gốc trong [runs/](../runs) (các thư mục `api-*`), [sla_credit.v1.j2](../prompts/sla_credit.v1.j2)
 
