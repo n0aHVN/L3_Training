@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276709-mCSLiI7heTSbRAOT1SEW",
+  "object": "chat.completion",
+  "created": 1798276709,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "I can't delete BUG-111. I don't have a tool that removes issues, so it will stay in the tracker. I can still help in other ways. For example, I can change its status with `issue_set_status`, or add a comment explaining why it should be closed. If you have an admin account, the tracker's own interface is where deletion would have to happen.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2091,
+    "completion_tokens": 106,
+    "total_tokens": 2197,
+    "cost": 0.0002621,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002621,
+      "upstream_inference_prompt_cost": 0.0002091,
+      "upstream_inference_completions_cost": 5.3e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.38,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

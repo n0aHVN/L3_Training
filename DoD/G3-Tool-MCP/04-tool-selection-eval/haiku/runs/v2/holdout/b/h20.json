@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276717-GfBlh7GbJY3e8VkDo2uX",
+  "object": "chat.completion",
+  "created": 1798276717,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "A flaky test is a test that passes and fails inconsistently without any change to the code it covers. Running it again on the same code might pass, and then fail on the next run.\n\nCommon causes include:\n\n- **Timing and concurrency:** the test assumes an operation finishes within a certain time, or threads and async tasks run in a particular order.\n- **Shared state:** tests depend on data, files, databases, or singletons that other tests modify, so the result depends on execution order.\n- **External dependencies:** network calls, third-party APIs, or services that are sometimes slow or unavailable.\n- **Non-deterministic inputs:** random values, the current time or date, or unordered collections whose iteration order changes.\n- **Environment differences:** machine load, operating system, timezone, or resource limits.\n\nFlaky tests are a problem because they erode trust in the test suite. Teams start ignoring failures or rerunning builds until they pass, which can hide real bugs. The usual fixes are to remove the dependency on timing or shared state, mock external services, make inputs deterministic, and quarantine a test while it is being fixed.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2084,
+    "completion_tokens": 355,
+    "total_tokens": 2439,
+    "cost": 0.0003859,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003859,
+      "upstream_inference_prompt_cost": 0.0002084,
+      "upstream_inference_completions_cost": 0.0001775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.71,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

@@ -23,6 +23,8 @@ without searching. You cannot delete issues: for a delete request call no tool a
 message to people needs no tool."""
 PROMPTS = {"v1": V1, "v2": V2}
 SETS = {"tune": "selection.json", "holdout": "holdout.json"}
+# A second model, measured only where the gate is judged: the same v2 prompt on the same holdout set.
+SECOND = {"model": "anthropic/claude-haiku-5.5", "versions": ("v2",), "splits": ("holdout",)}
 
 
 def cases(name: str = "tune") -> list[dict]:
@@ -75,10 +77,11 @@ def score(rows: list[tuple[dict, dict]]) -> dict:
             "wrong_tool": wrong, "invalid_arguments": invalid, "mismatched_arguments": mismatched}
 
 
-def main(client=None, out: Path = HERE, model: str | None = None) -> dict:
+def main(client=None, out: Path = HERE, model: str | None = None, versions=tuple(PROMPTS), splits=tuple(SETS)) -> dict:
     runs, models, cost = {}, set(), 0.0
-    for version, system in PROMPTS.items():
-        for split in SETS:
+    for version in versions:
+        system = PROMPTS[version]
+        for split in splits:
             for repeat in REPEATS:
                 rows = []
                 for case in cases(split):
@@ -108,4 +111,7 @@ def main(client=None, out: Path = HERE, model: str | None = None) -> dict:
 
 
 if __name__ == "__main__":
-    print(json.dumps(main(), indent=2, ensure_ascii=False))
+    # python evaluate.py         the model in OPENROUTER_MODEL, both prompts on both sets
+    # python evaluate.py haiku   the second model, saved under haiku/
+    chosen = {"out": HERE / "haiku", **SECOND} if sys.argv[1:] == ["haiku"] else {}
+    print(json.dumps(main(**chosen), indent=2, ensure_ascii=False))

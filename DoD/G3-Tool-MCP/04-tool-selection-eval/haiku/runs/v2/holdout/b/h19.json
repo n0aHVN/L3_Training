@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276713-zXYzd7zRaAvR0ln5J7Uc",
+  "object": "chat.completion",
+  "created": 1798276713,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "Dưới đây là bản nháp lời cảm ơn gửi cả đội QA:\n\n---\n\nChào cả đội QA,\n\nMình muốn gửi lời cảm ơn chân thành đến mọi người. Những giờ làm việc kiên trì kiểm thử, phát hiện lỗi và phản hồi chi tiết đã giúp sản phẩm ổn định và đáng tin cậy hơn rất nhiều. Nhờ sự cẩn thận và tinh thần trách nhiệm của mọi người, các vấn đề được phát hiện sớm, và cả team có thể tự tin hơn khi đưa tính năng mới ra thị trường.\n\nCảm ơn mọi người đã luôn sẵn sàng hỗ trợ, kiên nhẫn trao đổi và góp phần làm nên thành công chung của dự án. Mong rằng chúng ta tiếp tục phối hợp thật tốt trong những giai đoạn tiếp theo.\n\nTrân trọng cảm ơn,\n[Tên của bạn]\n\n---\n\nNếu bạn muốn, mình có thể điều chỉnh giọng văn (trang trọng hơn, thân mật hơn hoặc ngắn gọn hơn), hoặc nhắc đến một dự án hay cột mốc cụ thể để lời cảm ơn cá nhân hóa hơn.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2101,
+    "completion_tokens": 470,
+    "total_tokens": 2571,
+    "cost": 0.0004451,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004451,
+      "upstream_inference_prompt_cost": 0.0002101,
+      "upstream_inference_completions_cost": 0.000235
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 3.07,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gen-1798276667-H29emqjitTECQZR7JQop",
+  "object": "chat.completion",
+  "created": 1798276667,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_use",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "toolu_01N38ZHtNtwWnz61j6eGqZyU",
+            "function": {
+              "name": "issue_create",
+              "arguments": "{\"title\": \"Chữ ở trang hồ sơ web bị lệch\", \"description\": \"Trên trang hồ sơ (profile) của web, một số chữ hiển thị bị lệch vị trí so với bố cục thiết kế. Đây là lỗi hiển thị cosmetic, không ảnh hưởng chức năng. Người báo đã kiểm tra trước và không thấy issue trùng.\", \"severity\": \"S3\", \"component\": \"web/profile\", \"idempotency_key\": \"bug-web-profile-lech-20250101-a1\"}"
+            }
+          }
+        ],
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "signature": "CAQS+QYKEAgkGAI4AUIIdGhpbmtpbmcSDFWQxpXcSz2bXk23cBoMfkxFXtI50aG7nrIyIjDzwdOnPT2mlXe4akNjob1JRkqERIgEqGe95aObRcuZAA+W/d38nC6Ij4cz6ay442gqlgbye/Tz9YLKDfJn0s8yZtS77SoFOajwFMZfzEtCP4ODhX+CwaX1uvcBrvFTErUMqc+YQc9izJ/VsG7m34on9HEr2KB28YW1WixtMHhRn2lE7AzynS6siXqPZ31ymb0x9sG0oDG7FyLC8l+udKS7rZ4j8r6pcwGZxb8eGKkJOP4G49dQJUJXo8x6LZBXVDkVeQjKlCAuZnI5WP/TnRKfeA0PCr1D/zp/b+GXFOWHdXtXYVuNVuUH3QiKun2kcTuLZUnTdgnTWcP47zLBcD9jomkTI7HmPF8UwbcwEugW5uNaDu1Z+HoIcRVgs+BKWqVuypRf6K4Q3yus1LPkPVM6Sw97iq7CdKTiu9tkbykRk8YxpBG0LbxmIMBeoh3F6U2ZMJbfrIZQVfDMBw2bQBM5QfrRzv8wSiUdgQT+KwyBqItg7PEIMdNABCME2FhSOMyjjsNE32mea1QvOdM4Rx4WPG1jwgCjsuzmah9HcfoPBljNfnOsETSFYf2Tn3xUH0HJlioA52SxjHZUXg895RhdEocOhH2jFHtBXa8banrkcJAoEFPOUmzXBC2eSy3gbW2RxMWaLq6NrJZKxTPjABxpHkYCFsn13imjcRTMsJ2naOxjoKXc6fnRBa3CBTyXMA7wbVIwZirqHa0kmtO9zRIjfYT46XK4eNdl28m93VNJNEFwR02TIUx+j/VMz+KLf4lR+zcVeWcgdkFaP1dsfu3+L+RNBsZWT8Om5V27EOp81gAovT1BrTfhfA0799DgIds+5VnhcGI9PWsOMS0Ekkhty7Gd48yIRXWjOz69C0nEgwqw1Z/obm65ZCpWGbe7vMsfcFEMBdhb82gP+Mq2v6veb5yNcEoN2ZqY73qKB+5fzanySoVhUaKNP4cwL6Iy0GVjPU/En3rodJ5ul0rW3A8sCcDYrglqJE0SBFWHKpi9bfHU8oU4a5NRcvFWpf4nBwZRSYmpGNTULVta69wylYEeqMN2OEidMoOuxoEdxhQcFGXl5Eic4iQCXtySxpjIln+mdSSJ+jo46F37h1wEpZQ+itd1WYPk/vVJGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9",
+            "format": "anthropic-claude-v1",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2121,
+    "completion_tokens": 360,
+    "total_tokens": 2481,
+    "cost": 0.0003921,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003921,
+      "upstream_inference_prompt_cost": 0.0002121,
+      "upstream_inference_completions_cost": 0.00018
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 76,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.23,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

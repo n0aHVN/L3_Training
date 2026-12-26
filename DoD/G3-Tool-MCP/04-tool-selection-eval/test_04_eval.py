@@ -39,3 +39,14 @@ def test_the_saved_responses_give_the_published_numbers(tmp_path):
 
     published = json.loads((HERE / "results.json").read_text(encoding="utf-8"))
     assert evaluate.main(no_call, out=tmp_path, model=published["model"]) == published
+
+
+def test_the_second_model_gives_its_published_numbers_on_the_holdout(tmp_path):
+    shutil.copytree(HERE / "haiku" / "runs", tmp_path / "runs")
+
+    def no_call(body):
+        raise AssertionError("a saved response is missing")
+
+    published = json.loads((HERE / "haiku" / "results.json").read_text(encoding="utf-8"))
+    assert evaluate.main(no_call, out=tmp_path, **evaluate.SECOND) == published
+    assert published["passed"] and published["gate"] == "v2 on holdout"

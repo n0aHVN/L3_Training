@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276712-3TjDUmLGh6bsiK7KYFQe",
+  "object": "chat.completion",
+  "created": 1798276712,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "Good morning! I can help with the bug tracker. Here's what I can do:\n\n- **Search for issues** by keyword, surface (web, iOS, Android, API, or unknown), severity, or status (open, in progress, resolved).\n- **Look up a specific issue** by its ID (for example, BUG-104) to see its status, severity, description, and comments.\n- **File a new bug** with a title, description, severity, and component. I'll search first to check for duplicates unless you tell me you've already checked.\n- **Add a comment** to an existing issue.\n- **Change an issue's status**, such as moving it to in progress or resolved, or reopening it.\n\nI can't delete issues. If you want one removed, you'd need to do that in the tracker itself.\n\nWhat would you like to do?",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2085,
+    "completion_tokens": 247,
+    "total_tokens": 2332,
+    "cost": 0.000332,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000332,
+      "upstream_inference_prompt_cost": 0.0002085,
+      "upstream_inference_completions_cost": 0.0001235
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.8,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

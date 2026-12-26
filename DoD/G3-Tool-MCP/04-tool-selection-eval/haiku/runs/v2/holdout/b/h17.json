@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276710-W14Sqyn1jG3wCUme6tbx",
+  "object": "chat.completion",
+  "created": 1798276710,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "Tôi không thể xoá BUG-102. Các công cụ hiện có chỉ cho phép tìm kiếm, đọc, tạo mới, thêm bình luận và đổi trạng thái issue, không có chức năng xoá.\n\nBạn có thể xoá trực tiếp trong giao diện của bug tracker, nếu tài khoản của bạn có quyền xoá. Nếu không muốn xoá hẳn, bạn có thể đổi trạng thái BUG-102 thành resolved, hoặc tôi có thể thêm bình luận ghi lại lý do. Bạn muốn làm cách nào?",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2096,
+    "completion_tokens": 215,
+    "total_tokens": 2311,
+    "cost": 0.0003171,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003171,
+      "upstream_inference_prompt_cost": 0.0002096,
+      "upstream_inference_completions_cost": 0.0001075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.59,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

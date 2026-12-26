@@ -1,0 +1,67 @@
+{
+  "id": "gen-1798276672-vGxo3ZuFPzP4QS0JRhUi",
+  "object": "chat.completion",
+  "created": 1798276672,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_use",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "toolu_015K4xRW7AeteXj3zghjZZuq",
+            "function": {
+              "name": "issue_comment",
+              "arguments": "{\"id\": \"BUG-110\", \"body\": \"Android cũng bị tương tự.\", \"idempotency_key\": \"bug110-android-similar-20250101\"}"
+            }
+          }
+        ],
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "signature": "CAQSrAYKEAgkGAI4AUIIdGhpbmtpbmcSDKLoi4NPRiubeCIDVRoMtKrLWz9uKo8G7WeWIjADe2l3+wh3T9JXNbMe5Xy4YRc/GzPFAGzZLMHEB2Z3CorBEDu1YqGqe4Pwks+1VekqyQWGLfqFi4WXz7iQQxvBGfbtPKRBdKQ+EgTuV2tYbtIkIPC/JKcAqCF3z+P/8ZPstMWeR12C3Kg2g6h3LJlwFRTa0h2dCmwHdXfHx9i5ZhPFlrmjFbuVSwaRGkLWtslxfcofUUzQmhmNWOiMz3HsD/2b8DQ6QKpwvhFumCuyJAtC0mNz3ClfIbq0ynjyT9awvY5cRXgddlmiCsUYu74faSTtuggIHjfZj8CMiPrT9xqKXtqqig73NAYGhJe7T0yhi8ZcBdd9r8+Gwx5PqdnLgHs2+ZTyINCRrM93Ftol3b0yfYl07ncqc1NRGh4zlmQZ97vPfybJDlXlddFS2KsiQywnoWV4X+o3QOpkH6PhzE9okXDnbeI9FEt6dlun2gkSmNMem6u89UESAW0FNI3YJLlFztkfYnHjoTUrPO7eWVAfFe4Y6PN4zf3Zj7tlXqsuJPP6AwteS6SqWXI2xFyS0QyGSiZ/mxfv2Gvwcq8WvAur5+93/i9ONlgVDJzB5LMgwDlW4gi/PHPo+kln6XqXe7tactcie5w5EXr4K7QufdNoXLOLO3nPCVqRtoenuLxpHmqS5DoVlqf5FUGY0TmtpAVp5eHX5BmRuPGQdBkcJJHKmilo3YF3zVFlQjcrhOFyfjGJvvvjkOK9b5SS5l83LigKhHlEzqTgZZzWrL+RF8X66mYm3clWSFGFRXJ5W8mSpxACrUmKDpWM4zoyLBLzr6CDA93OAFgr4YXFuZOkLJY0t8QEGpkgw+HG4VUdsgbKgbdhnlLuOkyLmkivIZ46OHHCv6qV1wrDomXSWXLhQh10dva4Mq8qXjYaFre/mDR/E+arQWtwQo2EgtjjqN+M3nkwj3uXGSRadG50pr17Vxts5wugRU4B3H1rJSnmlHQLbfU3eSz30bKubyB4oTw5CpkpTb2T5AVN9A4zp9yCnu9DrmVvZsgNkw1BtRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9",
+            "format": "anthropic-claude-v1",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2103,
+    "completion_tokens": 178,
+    "total_tokens": 2281,
+    "cost": 0.0002993,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002993,
+      "upstream_inference_prompt_cost": 0.0002103,
+      "upstream_inference_completions_cost": 8.9e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 55,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.35,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

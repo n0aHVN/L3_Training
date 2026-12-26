@@ -1,0 +1,67 @@
+{
+  "id": "gen-1798276695-PYK7wrRBfd5Z0sceb18X",
+  "object": "chat.completion",
+  "created": 1798276695,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_use",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "toolu_01EkvYZ1FH3phmrjVGAWdixU",
+            "function": {
+              "name": "issue_create",
+              "arguments": "{\"title\": \"iOS checkout screen freezes after choosing a card\", \"description\": \"On the iOS checkout screen, the screen freezes after the user chooses a card as the payment method. Reported by the team; the user said no existing issue covers this. Severity S1 as reported.\", \"severity\": \"S1\", \"component\": \"ios/checkout\", \"idempotency_key\": \"ios-checkout-card-freeze-20250101a\"}"
+            }
+          }
+        ],
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "signature": "CAQS/AYKEAgkGAI4AUIIdGhpbmtpbmcSDMxd45b6ScKAB0t3YRoMGG4QwAqRIRBRUp9uIjA0Pn/B6gAYrf/Zcv4p0Mj+DoZ8z44orOAF+w5V7IkogNxpH+pU5rOf8y2jXl+1KusqmQZ/aFc2MWKpGvpZMOM0RK1CVIjpAloQ2Ku5RwrXcRMhdphRZR9mmKAGr/ro+Ptg072AvUB8c9fwOktkEApbupm8FIptLTUprbF9eE9Qwzwfzcb/GvJ9DnAVvs6jcM6ABQ70tWU9YNFIp7/CPf4WnLYRPfeo92VJsqQYE3fT5RiePy/YnKFWjfK78LZ+BiSg2fvnbr/I5m7yTrQRREVOGP8dYc+FfURwkQ8dq/i//hbYEBIzvhbcVVFtG7qyi27KLF5J83J7h8gHzFyd6ku2WMDh3gzMiKSCxb78/99fnA+KzJ7Qm24mjBB/QSB7wiPCbBdV1RxBCWxYrYMGnAakyj6tD25ctwBgNj4/XcX0Zjo4qpCG0dJLIuKycm6Nu1y5C9kMb9lOCIOXaK1Vvbf6AnG69hBBV8j9bzvUM42jHph+AwElyL4KSWps6MRgf/6uB1Fn8b+fPkKSocojDF2dnYxUYtAwDDHpa+gkFOSn7AzznT3kMFJ8PFzwKM04aZQhBFBkGh3nfvRYrC4+oEwY1f+KksVnbNceg+zyDqn/mSLaRSaxbT8SU+a1y3rCDq5zw+sECuj2hWhJRGiBIzzsa2xUuTiS9QupdsM1xgbv5KIxA+pFop5oWoOMvllT6VF9KjAHn5xMcXRUsDQiptdzDINS+xSLXyqfz4VuoAzWyW4iix7ypP73WVV68nuxrlmzl8W/AHEec0UsJPAN3XDjgoGpIybmUa/X+UQzNanmCd4v3OOsOVSv5OsV0swiNtMVWR6ZpmjmWZML+oRfEyu4XBodzRkT9foA2n2xkHLVLAmAFcK2ZJk0mxj1ImbxazGNuJPcWsWRIQMFfu8ayT1m+YBkSwazV3EE/+RbgL/S3f6M36shaVBMZ7ZfaT2QwT64C1oqHBgHp9nBYPmRMuUyeyFdfLyuiPuktpnmHRO1M0nJUuoLQvrtodfAx7wRDyWwLS8wU2Jy831PWPUgUrNxI2XBX/u6NVudzy4P27sSa89ck8PGCc44y9p/dpipbvcULO/fOmwrNXRHNEpWEXv4VBQmj640vgz4TfK4GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9",
+            "format": "anthropic-claude-v1",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2113,
+    "completion_tokens": 308,
+    "total_tokens": 2421,
+    "cost": 0.0003653,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003653,
+      "upstream_inference_prompt_cost": 0.0002113,
+      "upstream_inference_completions_cost": 0.000154
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 72,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.0,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

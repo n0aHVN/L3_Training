@@ -1,0 +1,56 @@
+{
+  "id": "gen-1798276680-h1HGqu75PnHmYakbZALU",
+  "object": "chat.completion",
+  "created": 1798276680,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "Tôi không thể xoá issue, kể cả BUG-102, vì các công cụ hiện có không hỗ trợ thao tác này. Bạn cần xoá trực tiếp trong hệ thống bug tracker bằng quyền quản trị.\n\nNếu chỉ muốn BUG-102 không còn cần xử lý, tôi có thể đổi trạng thái thành **resolved** hoặc thêm comment ghi lý do. Bạn muốn làm cách nào?",
+        "refusal": null,
+        "reasoning": null,
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "signature": "CAQS3QYKEAgkGAI4AUIIdGhpbmtpbmcSDH9spryh4JSKXxoTDhoMd2G+CQxzsKE6bExyIjAieYgeyl5B2hCnPfuEFCTVY7M55rax6j8lBNqeaTRTvYme2pXExHWM6gMvgLGakTEq+gU6iInuau3qZUhmWajCU0BJfVcDd9odYqs3iZIjRgSH5EBXIHYq289p05MHDaurI8C+TSMcHY03mtUdqTu4hpcfqOM+Dp6HNx8ZyFmAUzo3y5wtOJ6q1gFz7u3BLQkdELdehdeGFiGwFxFzTQdrAt+JAp8Z5Bl5FGk9u3owwxIkxhznMELpr9G6rZIdrzQEQFxkIpAvKmwfBX7TQ88OgMDjqEi4eF6jbQcp0mdybJ1hoJk1pZWKl1AhGnj4VGcBq9/xdUcXilKepeKxRuaQMakWCcEKkE5Ab3wtBOn+QL4kCQQfrCK8X0Do0Cm3vbrHwRcZlYk/vvgZaTl+bPS7YRGiqd/LebpM1hWuDxwH0uVkaNgkjLfSuZ+lQS1f0epNcNBqoC1bXxMtLDG4JIBKGg0T/r9zIRzY+MwJzI1+yVKHZyc3AL3CCBZpIl6rISH4Jd7v1xplxjzkpiUyfMO7TDIaHyfjEALvmcICoDIvBHViXqdauj6Tv0MTqNgeDhZjTdXsb5C+pTVGN4kMv8m8reKB86IEYR6cpTOMtit9/m7dduka/YET61zRslk27s6thcTGvqhUiK/MlqJDIEqJVtWnsvR7oyLzLYsSWfKwv627bJ46ASvDXQ1oUQLLZ/1eRZA4Iue5gtc8nEwR3dWvVFIuIxjw4wTSl48vjfFX+NP7Wk82xbRXehGYCXfXLL+WNWOwX2yVEkMK+VFjyS22Nl3PUnjyrFM7798Zazg6kEUOtbctQ2GohRaylIkHcX0KyBQBXwT/yzTesfqL8wlv/4w/URFH7uoDrzepT10anj0PXdC1w0eYhI7iPpQw+1k3EEucghOX02I4VNkvaQhFM8KlRaWvg0v3aFtz8RniyVSXNh+9lsVsSkziM6otb9l/rEeVm3FlzYnSs7Q9Oywvl67OLVHzIgPn6gTYrgTzMfInW97w7Gi5pTE0CEWE71Ree0TLXN7ux8Ozhg4Su0auZoVr4ndehSL4nw73Hl2CBiyEZi9g9PuepALN9ZQYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9",
+            "format": "anthropic-claude-v1",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2096,
+    "completion_tokens": 249,
+    "total_tokens": 2345,
+    "cost": 0.0003341,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003341,
+      "upstream_inference_prompt_cost": 0.0002096,
+      "upstream_inference_completions_cost": 0.0001245
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 82,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.01,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

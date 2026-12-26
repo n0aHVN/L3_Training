@@ -1,0 +1,41 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "offered_tools": [
+    "issue_search",
+    "issue_get",
+    "issue_create",
+    "issue_comment",
+    "issue_set_status"
+  ],
+  "thresholds": {
+    "selection_accuracy": 0.9,
+    "argument_validity": 0.95
+  },
+  "gate": "v2 on holdout",
+  "passed": true,
+  "runs": {
+    "v2-holdout-a": {
+      "prompts": 20,
+      "selection_accuracy": 1.0,
+      "tool_calls": 15,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 1.0,
+      "passed": true,
+      "wrong_tool": [],
+      "invalid_arguments": [],
+      "mismatched_arguments": []
+    },
+    "v2-holdout-b": {
+      "prompts": 20,
+      "selection_accuracy": 1.0,
+      "tool_calls": 15,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 1.0,
+      "passed": true,
+      "wrong_tool": [],
+      "invalid_arguments": [],
+      "mismatched_arguments": []
+    }
+  },
+  "cost_usd": 0.01203
+}

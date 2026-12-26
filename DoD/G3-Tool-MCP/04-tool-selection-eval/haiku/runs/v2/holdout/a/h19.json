@@ -1,0 +1,56 @@
+{
+  "id": "gen-1798276684-PXx132aE4vajTbtGCksS",
+  "object": "chat.completion",
+  "created": 1798276684,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "end_turn",
+      "message": {
+        "role": "assistant",
+        "content": "Chào cả đội QA,\n\nCảm ơn mọi người đã dành thời gian và công sức để kiểm thử, phát hiện và báo lại các lỗi trong suốt thời gian qua. Nhờ những báo cáo chi tiết và kịp thời của mọi người, chúng ta đã xử lý được nhiều vấn đề trước khi đến tay khách hàng, giúp sản phẩm ổn định và đáng tin cậy hơn.\n\nMình rất trân trọng sự cẩn thận, tinh thần trách nhiệm và tinh thần hợp tác của cả đội. Mong mọi người tiếp tục phát huy và cùng nhau làm cho sản phẩm ngày càng tốt hơn.\n\nCảm ơn mọi người rất nhiều!\n\n[Tên của bạn]",
+        "refusal": null,
+        "reasoning": null,
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "signature": "CAQSngYKEAgkGAI4AUIIdGhpbmtpbmcSDOJ/FyZTcXHDlrif3hoM1fTem39jyGBckgEwIjBVBM1EAYR1bBlmvxWkrK1QYKj0KrEY3THh0SVC0BwYzJ2w5HWSgWPfRzWl3UtCgEsquwW5EN0udgp06uRHTH+XFwJaoga2c0ty8enZfh6o654JDlI0V1LYF3sOpzFkbOhyjwQYLaI2g3wpu8qpPwklCGnt/uAkqK8BX715A4imtc5zwaOwWvYTeJYpkoWjoa+Tt+o8Y4eur0VX987z23HZV7Jcdk1x6NEMUMcTRph6Sd9z+FiikQA+LV8JLuJwdWuWsaFhTb857mhbE9ctqozec2C6nRtqBtyC2kzPxEXgqbhiDSeNgcV0oYe7QNseKRAHSYO4WHJb0nNhZ4zdJyJHHeSFiOOMz42VwRd08VGhD8ZOjFbWf2gm4haNSfWZbtVyJqmHSrE0g1OwaZTIdvXbKXeepE9sFQD9eD7iTIWhbhiXoS8inBf/Z1JPov7HsIBVTGJqr2gY6t3brO0ysk0dPfdihbl/mskzi2rIZdTQ3oI0RXMmtCLmDU9P7X8uUzmVAJbRaDz3zjUeV97S1pygn+czPgUMRi7AlgTP/mdE0430usKfFrVf3VQtZ/R9ndt15Bhw/QmupJPRvvkJ2vUPo3DXNt8TMZbKQt1Fnl7uAXiyXtOxp0NeoDU3lLREXBKOBPi6UimWXFFb8NmmxqOJ7Azr45AHz4XUKrACfa82O5ge/1c44L4qfT4RL25nL99PK2sUJ3V72JG3nert1qiqZ9mPZpyiUWBB0/tTh0KnRhpGwNfiBIWrJX68b8SqciTl2cF7VANaN4CpIOLQ5204//PXaygcNu8TQcDg5m3eo9w3Y0NT625LLXoLq8e2PlCLcmirOwf41zDtHJDcO2Zu/vsw+lzHsrUNOrFi5s8yPGfEs5qKCF6urv5v0P5d+LwIRFx1uBT5nRSgd/EIpOkEGJIRbEMAYaVBdD5dZKqbnDd9zVCx7GytUPk7I2/Q+M5X7i1t1wsbZq8MX7vXj4scjU/tCTW9I+WqVdU7Ju4YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9",
+            "format": "anthropic-claude-v1",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2101,
+    "completion_tokens": 340,
+    "total_tokens": 2441,
+    "cost": 0.0003801,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003801,
+      "upstream_inference_prompt_cost": 0.0002101,
+      "upstream_inference_completions_cost": 0.00017
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 56,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.19,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}

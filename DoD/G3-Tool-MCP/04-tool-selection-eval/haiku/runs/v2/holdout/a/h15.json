@@ -1,0 +1,67 @@
+{
+  "id": "gen-1798276678-FGVmqJAfmJmY8fetSxyT",
+  "object": "chat.completion",
+  "created": 1798276678,
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Claude Platform on AWS",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_use",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "toolu_018DpxoxonrJsquSb6NbyF5q",
+            "function": {
+              "name": "issue_set_status",
+              "arguments": "{\"id\": \"BUG-107\", \"status\": \"open\", \"idempotency_key\": \"reopen-BUG-107-fix-failed\"}"
+            }
+          }
+        ],
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "signature": "CAQSpgYKEAgkGAI4AUIIdGhpbmtpbmcSDP7j8Ljg5hU7GWDNihoM7xTJwDVN517eGE6XIjBf3IS7SkSjXrYDUV60X0WYlGy5CjyLT7VKNrJSz8Qx9+rn4tjEOEQofzQ0e4m2Nx0qwwWtoI5+YFqWMFYpFS1P4JTRQJd3zo3DZnlXKovdRAQDce7m0hhD/OEorLekywoH+Gf/brBdlZqX0P9tSZyxOpxYuDBqWN/etP7eHmAEtRX6Ertof80nmMkQqcvaUMm434CyKGnZi8BhEYnZGAjX9xR/yP6EWMzubl5+Rs2FkPMsC7mqT/+5RyDTQarSRq4KWW1sWSKKen/4xInXQmqNR4T2LaGgstJa+EZtJIEcEp0ZkKP+SLhkOSuByv+RHVg5KlkBdVpNKtbycDjxQ3O0q4vyQB10NCAx4ceRjzR5Pit1Lso9yVFM0f9pdol2srUK1SGxcw+jeMW1NbrNf9ODzrOZS4exjDay9/CvaDbISKv3ASha1AnVRTAfojUoeHGKFdV9qCUVAk7lmsFh8ch9n9TqyFLOrTIaVz8UDJxji97gt/0j1PLiEeCsTGZmi/21jRbOmX21P0C07wj2D6i1CSBe0GIv0w3Q/37XbmIiOjE1/Jf3x0M/a2lFADmunD83E986TrvgJ3tCbxPRmTRRTSSnpSvFs3OvyJeLEASoxlwKi25h3F7P7T62NuwDFpthgFS1uGSpx2Ryi7RmcMDunPKZ+HnS4poRnZT0IfwKOafc3e3539a0nDm/wyxvl8t3ncMXJXLV+HLVUfqMXK8yaNP6mqZkiJZxppU66U3QCkWQtJvqGbawnfbw0uwhKkFkXDcSVYS24LlWBUUMvOhTwoyat/fFgNfP8LEIIdpp0jUKvmLGHVbM4KXbzopFV1IGAgzzDwgIdUI87I6qvCxX15ORkHTrt7xwebdOVaAJBDx1S5v6qx19S6DP3cX37MSE1FrizFu1HpJiNS+Ad9e4sjMduMkOshm9HYU+AMDKblNC8E5GRE1w90AdxAdb9h9jbWnaQCM2eEqD1vDPy/Ru4ba+1iAJ/Mj3x00H3lVglqcCW6X39RgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1oYWlrdS01LjUtMjAyNjEwMDd8Y2xhdWRlLW9uLWF3cyJ9",
+            "format": "anthropic-claude-v1",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2092,
+    "completion_tokens": 170,
+    "total_tokens": 2262,
+    "cost": 0.0002942,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002942,
+      "upstream_inference_prompt_cost": 0.0002092,
+      "upstream_inference_completions_cost": 8.5e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 54,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.29,
+  "requested_model": "anthropic/claude-haiku-5.5"
+}
