@@ -1,0 +1,14 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "description": "Adds one labelled case to the fixed evaluation set (evaluation/cases/email.json, route.json, question.json) - drafts the JSON, checks it against the loader rules and appends it with a script. Use when the user wants to add or write an eval case, a test email, a routing example or a question with its expected label, in English or Vietnamese (thêm ca đánh giá, thêm case kiểm thử có nhãn), or hands over a draft case to add. Not for unit or integration tests, running the evaluation, changing Java code or Jira tickets.",
+  "loaded": [
+    "add-eval-case"
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 968,
+    "output_tokens": 91,
+    "reasoning_tokens": 37,
+    "cost_credits": 0.0001423
+  }
+}

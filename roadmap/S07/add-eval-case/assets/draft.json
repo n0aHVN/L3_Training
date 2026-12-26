@@ -1,0 +1,12 @@
+{
+  "task": "email | route | question",
+  "case": {
+    "id": "<task>-<short-slug>",
+    "split": "tuning",
+    "tags": [],
+    "answerable": true,
+    "note": "what this case checks, in one line",
+    "input": {},
+    "expected": {}
+  }
+}

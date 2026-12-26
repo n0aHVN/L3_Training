@@ -1,0 +1,15 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "description": "Add a labelled case to the evaluation set.",
+  "loaded": [
+    "backend-dev",
+    "jira"
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 795,
+    "output_tokens": 264,
+    "reasoning_tokens": 165,
+    "cost_credits": 0.0002115
+  }
+}

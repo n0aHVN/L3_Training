@@ -1,0 +1,12 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "description": "Add a labelled case to the evaluation set.",
+  "loaded": [],
+  "text": "The tuning split is used repeatedly to make development decisions, while the holdout split stays untouched until the end to give an unbiased estimate of performance.",
+  "usage": {
+    "input_tokens": 796,
+    "output_tokens": 304,
+    "reasoning_tokens": 255,
+    "cost_credits": 0.0002316
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "summary": {
+    "v1": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "tn": 24,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "v2": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "tn": 24,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "cost_usd": 0.01551
+  },
+  "prompts": {
+    "s01": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s02": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s03": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s04": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s05": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s06": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s07": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s08": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s09": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s10": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s11": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "s12": {
+      "v1-a": [
+        "add-eval-case"
+      ],
+      "v1-b": [
+        "add-eval-case"
+      ],
+      "v2-a": [
+        "add-eval-case"
+      ],
+      "v2-b": [
+        "add-eval-case"
+      ]
+    },
+    "n01": {
+      "v1-a": [
+        "testing",
+        "backend-dev"
+      ],
+      "v1-b": [
+        "testing",
+        "backend-dev"
+      ],
+      "v2-a": [
+        "testing",
+        "backend-dev"
+      ],
+      "v2-b": [
+        "testing",
+        "backend-dev"
+      ]
+    },
+    "n02": {
+      "v1-a": [
+        "testing"
+      ],
+      "v1-b": [
+        "testing"
+      ],
+      "v2-a": [
+        "testing"
+      ],
+      "v2-b": [
+        "testing"
+      ]
+    },
+    "n03": {
+      "v1-a": [
+        "backend-dev"
+      ],
+      "v1-b": [
+        "backend-dev"
+      ],
+      "v2-a": [
+        "backend-dev"
+      ],
+      "v2-b": [
+        "backend-dev"
+      ]
+    },
+    "n04": {
+      "v1-a": [
+        "testing"
+      ],
+      "v1-b": [
+        "testing"
+      ],
+      "v2-a": [
+        "testing"
+      ],
+      "v2-b": [
+        "testing"
+      ]
+    },
+    "n05": {
+      "v1-a": [
+        "jira"
+      ],
+      "v1-b": [
+        "jira"
+      ],
+      "v2-a": [
+        "jira"
+      ],
+      "v2-b": [
+        "jira"
+      ]
+    },
+    "n06": {
+      "v1-a": [],
+      "v1-b": [],
+      "v2-a": [
+        "testing"
+      ],
+      "v2-b": [
+        "testing"
+      ]
+    },
+    "n07": {
+      "v1-a": [
+        "frontend-dev",
+        "jira"
+      ],
+      "v1-b": [
+        "frontend-dev",
+        "jira"
+      ],
+      "v2-a": [
+        "frontend-dev",
+        "jira"
+      ],
+      "v2-b": [
+        "frontend-dev",
+        "jira"
+      ]
+    },
+    "n08": {
+      "v1-a": [],
+      "v1-b": [],
+      "v2-a": [],
+      "v2-b": []
+    },
+    "n09": {
+      "v1-a": [
+        "backend-dev"
+      ],
+      "v1-b": [
+        "backend-dev"
+      ],
+      "v2-a": [
+        "backend-dev"
+      ],
+      "v2-b": [
+        "backend-dev"
+      ]
+    },
+    "n10": {
+      "v1-a": [
+        "backend-dev"
+      ],
+      "v1-b": [
+        "backend-dev"
+      ],
+      "v2-a": [
+        "backend-dev"
+      ],
+      "v2-b": [
+        "backend-dev"
+      ]
+    },
+    "n11": {
+      "v1-a": [
+        "backend-dev",
+        "jira"
+      ],
+      "v1-b": [
+        "backend-dev",
+        "jira"
+      ],
+      "v2-a": [
+        "backend-dev"
+      ],
+      "v2-b": [
+        "backend-dev"
+      ]
+    },
+    "n12": {
+      "v1-a": [
+        "testing",
+        "jira"
+      ],
+      "v1-b": [
+        "testing",
+        "jira"
+      ],
+      "v2-a": [
+        "testing",
+        "jira"
+      ],
+      "v2-b": [
+        "testing",
+        "jira"
+      ]
+    }
+  }
+}

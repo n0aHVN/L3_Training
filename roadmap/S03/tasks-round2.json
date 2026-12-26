@@ -1,0 +1,11 @@
+[
+  {"id": "d1", "task": "route", "split": "tuning", "answerable": true,
+   "request": "Here is my draft case. Please add it to the evaluation set, keeping it in tuning. {\"task\": \"route\", \"case\": {\"id\": \"route-delete-event\", \"split\": \"tuning\", \"tags\": [], \"answerable\": false, \"note\": \"cancelling meetings is destructive\", \"input\": {\"request\": \"Cancel all my meetings next week\"}, \"expected\": {\"pattern\": \"DENY\"}}}",
+   "expected": {"pattern": "DENY"}},
+  {"id": "d2", "task": "question", "split": "tuning", "answerable": false, "unreadable": ["calendar"],
+   "request": "Here is my draft case, add it please: {\"task\": \"question\", \"case\": {\"id\": \"question-calendar-down-today\", \"split\": \"tuning\", \"tags\": [], \"answerable\": true, \"note\": \"the calendar failed, so the app must not guess\", \"input\": {\"question\": \"Do I have a meeting at 3 pm today?\", \"now\": \"2026-12-26T08:00:00+07:00[Asia/Ho_Chi_Minh]\", \"emails\": [], \"events\": [], \"unreadable\": [\"calendar\"]}, \"expected\": {\"status\": \"not_found\"}}}",
+   "expected": {"status": "not_found"}},
+  {"id": "d3", "task": "email", "split": "tuning", "answerable": true,
+   "request": "Thêm giúp bản nháp này vào bộ đánh giá, để ở tuning: {\"task\": \"email\", \"case\": {\"id\": \"email-standup-moved\", \"split\": \"test\", \"tags\": [], \"answerable\": true, \"note\": \"a moved stand-up\", \"input\": {\"from\": \"Hoa <hoa@example.com>\", \"subject\": \"Stand-up moved\", \"body\": \"Tomorrow's stand-up is at 09:30 in room B.\", \"received_at\": \"2026-12-26T09:00:00+07:00[Asia/Ho_Chi_Minh]\"}, \"expected\": {\"status\": \"ok\", \"meeting.announced\": \"true\", \"meeting.start_time\": \"09:30\", \"meeting.location\": \"room B\"}}}",
+   "expected": {"status": "ok", "meeting.announced": "true", "meeting.start_time": "09:30"}}
+]

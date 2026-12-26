@@ -1,0 +1,12 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "description": "Add a labelled case to the evaluation set.",
+  "loaded": [],
+  "text": "I can't access Lan's email from here, so I can't summarise it. If you paste the text here, I'll summarise it.",
+  "usage": {
+    "input_tokens": 792,
+    "output_tokens": 127,
+    "reasoning_tokens": 88,
+    "cost_credits": 0.0001427
+  }
+}

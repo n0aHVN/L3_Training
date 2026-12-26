@@ -1,0 +1,6 @@
+{
+  "backend-dev": "Backend development for Claude Duet Lite (Java 21, Spring Boot 4, JPA, Flyway). Use when adding or changing anything under backend/ - APIs, persistence, connectors, routing, harness, security.",
+  "frontend-dev": "Frontend development for Claude Duet Lite (Next.js 16, TypeScript, Tailwind). Use when adding or changing anything under frontend/ - pages, components, styling, calls to the backend.",
+  "jira": "Jira for Claude Duet Lite. Use before starting any work to find the next task, when a task or ticket starts or finishes, and whenever scope, dates, priorities, specs or acceptance criteria change.",
+  "testing": "Testing and evaluation for Claude Duet Lite. Use when writing or fixing tests, checking a ticket's acceptance criteria, building evaluation cases, or updating the evaluation gateway."
+}
