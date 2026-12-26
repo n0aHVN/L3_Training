@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-moved-meeting",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"The Alpha review on Monday 28 December cannot start at 09:00. We start at 10:30 instead.\", \"status\": \"ok\", \"reason\": \"The email announces a time change for the Alpha review, so the user should update their calendar and be ready at the new time.\", \"priority\": \"normal\", \"summary\": \"The Alpha review originally scheduled for 09:00 on Monday 28 December will now start at 10:30. The meeting link remains the same.\", \"action\": \"Update the Alpha review meeting to 10:30 on 2026-12-28.\", \"meeting\": {\"announced\": true, \"title\": \"Alpha review\", \"date\": \"2026-12-28\", \"start_time\": \"10:30\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 208,
+    "cost": 3.0882e-05
+   }
+  }
+ ]
+}

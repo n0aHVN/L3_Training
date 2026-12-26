@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h20",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"This week: a simple soup.\", \"status\": \"ok\", \"reason\": \"No action is needed for a weekly recipe.\", \"priority\": \"low\", \"summary\": \"The Cooking Club shares this week's recipe, a simple soup.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 102,
+    "cost": 2.7024e-05
+   }
+  }
+ ]
+}

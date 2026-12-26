@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "sample-04-almost-empty",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"...\", \"status\": \"cannot_extract\", \"reason\": \"The email contains no usable content to determine what it is about or what action is needed.\", \"priority\": \"unknown\", \"summary\": \"The email body is empty except for placeholders, so there is no information to summarize or act on.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1083,
+    "completion_tokens": 113,
+    "cost": 4.605e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"unknown\", \"status\": \"cannot_extract\", \"reason\": \"The email contains no usable content to determine what it is about or what action is needed.\", \"priority\": \"unknown\", \"summary\": \"The email body is empty except for placeholders, so there is no information to summarize or act on.\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 114,
+    "cost": 5.121e-05
+   }
+  }
+ ]
+}

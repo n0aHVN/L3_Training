@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h12",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"I cannot deploy until you approve my change. Customers are waiting, please do it this morning.\", \"status\": \"ok\", \"reason\": \"The sender says customers are waiting and asks for approval this morning, so an approval decision is needed soon.\", \"priority\": \"high\", \"summary\": \"Nhi cannot deploy until you approve her change, and customers are waiting. She asks for approval this morning.\", \"action\": \"Review and approve Nhi's change, or reply with the needed approval.\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1102,
+    "completion_tokens": 148,
+    "cost": 5.082e-05
+   }
+  }
+ ]
+}

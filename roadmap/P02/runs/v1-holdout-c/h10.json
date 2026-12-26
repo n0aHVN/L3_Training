@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h10",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Could you review the style guide? I need your comments by Friday 1 January.\", \"status\": \"ok\", \"reason\": \"The sender needs the user's comments on the style guide by 1 January, so the user should review it before that date.\", \"priority\": \"normal\", \"summary\": \"Hung Cao asks the user to review the style guide and provide comments by Friday 1 January. No meeting is mentioned.\", \"action\": \"Review the style guide and send comments to Hung Cao before 1 January.\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 154,
+    "cost": 2.3922e-05
+   }
+  }
+ ]
+}

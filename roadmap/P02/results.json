@@ -1,0 +1,121 @@
+{
+  "v1 tuning": {
+    "answers": 30,
+    "first_valid": 22,
+    "first_passed": 21,
+    "final_valid": 23,
+    "final_passed": 22,
+    "fields": 94,
+    "fields_right": 83,
+    "cost": 0.001522,
+    "failed": {
+      "email-only-signature": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "sample-04-almost-empty": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "t03": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "t06": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "t01": [
+        "meeting.announced='true'"
+      ]
+    }
+  },
+  "v2 tuning": {
+    "answers": 30,
+    "first_valid": 26,
+    "first_passed": 25,
+    "final_valid": 28,
+    "final_passed": 27,
+    "fields": 94,
+    "fields_right": 81,
+    "cost": 0.002465,
+    "failed": {
+      "sample-03-no-end-time": [
+        "RULES: evidence_quote is not an exact quote from the subject or body",
+        "RULES: evidence_quote is not an exact quote from the subject or body"
+      ],
+      "t03": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "t01": [
+        "meeting.announced='true'"
+      ]
+    }
+  },
+  "v3 tuning": {
+    "answers": 30,
+    "first_valid": 29,
+    "first_passed": 28,
+    "final_valid": 30,
+    "final_passed": 29,
+    "fields": 94,
+    "fields_right": 91,
+    "cost": 0.002192,
+    "failed": {
+      "t01": [
+        "RULES: meeting.announced is false, so the other meeting fields must be unknown",
+        "meeting.announced='true'"
+      ]
+    }
+  },
+  "v1 holdout": {
+    "answers": 72,
+    "first_valid": 66,
+    "first_passed": 61,
+    "final_valid": 66,
+    "final_passed": 61,
+    "fields": 270,
+    "fields_right": 259,
+    "cost": 0.002403,
+    "failed": {
+      "email-no-words": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "h15": [
+        "meeting.announced='true'",
+        "meeting.announced='true'",
+        "meeting.announced='true'"
+      ],
+      "h18": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false"
+      ],
+      "h19": [
+        "meeting.announced='true'"
+      ],
+      "h08": [
+        "meeting.announced='true'"
+      ]
+    }
+  },
+  "v3 holdout": {
+    "answers": 72,
+    "first_valid": 71,
+    "first_passed": 70,
+    "final_valid": 72,
+    "final_passed": 70,
+    "fields": 270,
+    "fields_right": 266,
+    "cost": 0.003332,
+    "failed": {
+      "h19": [
+        "RULES: status is cannot_extract, so every other value must be unknown and announced must be false",
+        "meeting.announced='true'"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "case": "i06",
+ "prompt": "email-v3",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Winter sale: 20% off all online courses until the end of January.\", \"status\": \"ok\", \"reason\": \"It is a seasonal promotion with no action needed today.\", \"priority\": \"low\", \"summary\": \"A winter sale offers 20% off all online courses until the end of January.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2309,
+    "completion_tokens": 119,
+    "cost": 2.8254e-05
+   }
+  }
+ ]
+}

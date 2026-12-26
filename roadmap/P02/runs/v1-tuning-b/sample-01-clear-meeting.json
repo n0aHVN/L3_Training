@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "sample-01-clear-meeting",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mời bạn họp Project Alpha sáng mai từ 10:00 đến 11:00, tại phòng họp 2.\", \"status\": \"ok\", \"reason\": \"The email proposes a meeting tomorrow morning that the recipient should attend.\", \"priority\": \"normal\", \"summary\": \"Lan invites you to a Project Alpha meeting tomorrow morning to finalize the scope of the January release. The meeting is scheduled from 10:00 to 11:00 in meeting room 2.\", \"action\": \"Confirm your availability for tomorrow's meeting.\", \"meeting\": {\"announced\": true, \"title\": \"Project Alpha\", \"date\": \"2026-12-25\", \"start_time\": \"10:00\", \"end_time\": \"11:00\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1136,
+    "completion_tokens": 190,
+    "cost": 2.9232e-05
+   }
+  }
+ ]
+}

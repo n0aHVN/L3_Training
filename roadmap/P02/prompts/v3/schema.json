@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["evidence_quote", "status", "reason", "priority", "summary", "action", "meeting"],
+  "properties": {
+    "evidence_quote": { "type": "string", "description": "Exact text from the subject or body, or unknown" },
+    "status": { "type": "string", "enum": ["ok", "cannot_extract"] },
+    "reason": { "type": "string", "description": "One short sentence that explains the priority" },
+    "priority": { "type": "string", "enum": ["high", "normal", "low", "unknown"] },
+    "summary": { "type": "string", "description": "At most two sentences" },
+    "action": { "type": "string", "description": "Next step for the user, or none" },
+    "meeting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["announced", "title", "date", "start_time", "end_time", "time_zone"],
+      "properties": {
+        "announced": { "type": "boolean" },
+        "title": { "type": "string" },
+        "date": { "type": "string", "description": "YYYY-MM-DD or unknown" },
+        "start_time": { "type": "string", "description": "HH:MM or unknown" },
+        "end_time": { "type": "string", "description": "HH:MM or unknown" },
+        "time_zone": { "type": "string", "description": "IANA time zone or unknown" }
+      }
+    }
+  }
+}

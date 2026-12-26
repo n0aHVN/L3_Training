@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "email-newsletter",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Read them whenever you like.\", \"status\": \"ok\", \"reason\": \"The newsletter content is optional and no specific action is needed.\", \"priority\": \"low\", \"summary\": \"A weekly newsletter shares testing tips, a new release, and three interviews for optional reading.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2310,
+    "completion_tokens": 109,
+    "cost": 8.238e-05
+   }
+  }
+ ]
+}

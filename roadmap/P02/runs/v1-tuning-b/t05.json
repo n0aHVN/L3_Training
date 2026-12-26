@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "t05",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"I cannot release the fix until you approve change 418. The release window is this morning. Can you look now?\", \"status\": \"ok\", \"reason\": \"The sender is blocked from releasing a fix and needs approval now, so the user must act today.\", \"priority\": \"high\", \"summary\": \"Khoa cannot release the fix until you approve change 418, and the release window is this morning. They ask you to look now.\", \"action\": \"Approve change 418 as soon as possible so the fix can be released within this morning's window.\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 171,
+    "cost": 5.394e-05
+   }
+  }
+ ]
+}

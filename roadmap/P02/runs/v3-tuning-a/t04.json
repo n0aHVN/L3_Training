@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "t04",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"The onboarding guide was updated. This is an automatic notice, you do not need to do anything.\", \"status\": \"ok\", \"reason\": \"The email is an automatic notice with no action required.\", \"priority\": \"low\", \"summary\": \"The onboarding guide was updated. This is an automatic notice, so no action is needed.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2306,
+    "completion_tokens": 122,
+    "cost": 4.2348e-05
+   }
+  }
+ ]
+}

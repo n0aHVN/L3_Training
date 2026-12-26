@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-no-words",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Fwd:\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a forward subject with no body content, so there is nothing to analyse.\", \"priority\": \"unknown\", \"summary\": \"The email is empty apart from a forward subject, so it does not describe any request or meeting.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1084,
+    "completion_tokens": 115,
+    "cost": 1.8672e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Fwd:\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a forward subject with no body content, so there is nothing to analyse.\", \"priority\": \"unknown\", \"summary\": \"unknown\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1254,
+    "completion_tokens": 97,
+    "cost": 2.1612e-05
+   }
+  }
+ ]
+}

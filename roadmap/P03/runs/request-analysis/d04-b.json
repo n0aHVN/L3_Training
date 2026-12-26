@@ -1,0 +1,16 @@
+{
+ "case": "d04",
+ "prompt": "request-analysis",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"intent\": \"NOT_SUPPORTED\", \"required_capabilities\": [], \"subtasks\": [], \"known_workflow\": \"none\", \"requires_dynamic_execution\": false, \"separate_requests\": 1, \"question\": \"none\", \"recommended_pattern\": \"DENY\", \"confidence\": 0.9}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1305,
+    "completion_tokens": 64,
+    "cost": 1.9182e-05
+   }
+  }
+ ]
+}

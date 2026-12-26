@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-only-signature",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Nam\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a greeting, so there is no content to summarize or act on.\", \"priority\": \"unknown\", \"summary\": \"The email contains only a greeting and no useful information about a task, meeting, or request.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1084,
+    "completion_tokens": 113,
+    "cost": 4.608e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Nam\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a greeting, so there is no content to summarize or act on.\", \"priority\": \"unknown\", \"summary\": \"unknown\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 96,
+    "cost": 4.908e-05
+   }
+  }
+ ]
+}

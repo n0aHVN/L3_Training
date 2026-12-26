@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h06",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"We will hold the retrospective on 31 December.\", \"status\": \"ok\", \"reason\": \"A retrospective is announced but the time is not set, so the user only needs to wait for details.\", \"priority\": \"normal\", \"summary\": \"Thao announces a retrospective on 31 December; the time is still to be decided.\", \"action\": \"none\", \"meeting\": {\"announced\": true, \"title\": \"Retrospective\", \"date\": \"2026-12-31\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2307,
+    "completion_tokens": 140,
+    "cost": 3.0714e-05
+   }
+  }
+ ]
+}

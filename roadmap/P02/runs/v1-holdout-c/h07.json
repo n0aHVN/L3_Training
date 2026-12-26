@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h07",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Chiều mai 2 giờ mình gặp nhau trao đổi về bản thiết kế nhé.\", \"status\": \"ok\", \"reason\": \"The sender proposes a specific meeting to discuss the design, so the user should confirm or prepare for it.\", \"priority\": \"normal\", \"summary\": \"Phuc proposes meeting tomorrow at 2 PM to discuss the design. No further details such as location or duration are provided.\", \"action\": \"Confirm the meeting or suggest a time if 2 PM does not work.\", \"meeting\": {\"announced\": true, \"title\": \"trao đổi về bản thiết kế\", \"date\": \"2026-12-25\", \"start_time\": \"14:00\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1105,
+    "completion_tokens": 176,
+    "cost": 2.6622e-05
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-newsletter",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Read them whenever you like.\", \"status\": \"ok\", \"reason\": \"The email is a news digest with no deadline or task, so no action is required.\", \"priority\": \"low\", \"summary\": \"This is a news update containing five articles on testing tips, a new release, and three interviews. The sender says the reader can read them whenever they like.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1106,
+    "completion_tokens": 129,
+    "cost": 4.866e-05
+   }
+  }
+ ]
+}

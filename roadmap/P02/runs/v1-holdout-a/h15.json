@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h15",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Attached are the minutes of last Tuesday's meeting, for your information. No action is needed.\", \"status\": \"ok\", \"reason\": \"The email is informational and explicitly states that no action is needed.\", \"priority\": \"low\", \"summary\": \"The sender shares the minutes from last Tuesday's meeting for your information. No action is required.\", \"action\": \"none\", \"meeting\": {\"announced\": true, \"title\": \"Tuesday's meeting\", \"date\": \"2026-12-22\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1100,
+    "completion_tokens": 141,
+    "cost": 2.2272e-05
+   }
+  }
+ ]
+}

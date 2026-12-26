@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "sample-04-almost-empty",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"unknown\", \"status\": \"cannot_extract\", \"reason\": \"unknown\", \"priority\": \"unknown\", \"summary\": \"unknown\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2287,
+    "completion_tokens": 80,
+    "cost": 3.6738e-05
+   }
+  }
+ ]
+}

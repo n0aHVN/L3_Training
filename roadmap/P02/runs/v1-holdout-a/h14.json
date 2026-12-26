@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h14",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Tuần này có bài về kiểm thử, bảo mật và ba câu chuyện nghề. Đọc khi nào rảnh cũng được.\", \"status\": \"ok\", \"reason\": \"The email is a newsletter recommendation with no action required, so it is low priority.\", \"priority\": \"low\", \"summary\": \"The email is a weekly reading list with articles on testing, security, and three career stories. It says you can read them whenever you have time.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1116,
+    "completion_tokens": 149,
+    "cost": 2.3712e-05
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h18",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Sent from my phone\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a signature line, so there is no content to summarize or act on.\", \"priority\": \"unknown\", \"summary\": \"The email has no subject and only contains the phrase 'Sent from my phone', so there is no information about what it is regarding.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1086,
+    "completion_tokens": 125,
+    "cost": 4.758e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"unknown\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a signature line, so there is no content to summarize or act on.\", \"priority\": \"unknown\", \"summary\": \"The email has no subject and only contains the phrase 'Sent from my phone', so there is no information about what it is regarding.\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1266,
+    "completion_tokens": 122,
+    "cost": 2.4972e-05
+   }
+  }
+ ]
+}

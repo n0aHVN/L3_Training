@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h03",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"The vendor call is on 29 December from 10:00 to 10:30, Asia/Tokyo time.\", \"status\": \"ok\", \"reason\": \"The email announces a vendor call, so the user should be aware of it and prepare or attend.\", \"priority\": \"normal\", \"summary\": \"Ken Sato announces a vendor call on 29 December from 10:00 to 10:30 Asia/Tokyo time. The email does not mention any specific action needed beyond being aware of the meeting.\", \"action\": \"none\", \"meeting\": {\"announced\": true, \"title\": \"Vendor call\", \"date\": \"2026-12-29\", \"start_time\": \"10:00\", \"end_time\": \"10:30\", \"time_zone\": \"Asia/Tokyo\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1110,
+    "completion_tokens": 188,
+    "cost": 2.8212e-05
+   }
+  }
+ ]
+}

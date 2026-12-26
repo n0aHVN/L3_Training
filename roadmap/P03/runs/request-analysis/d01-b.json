@@ -1,0 +1,16 @@
+{
+ "case": "d01",
+ "prompt": "request-analysis",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"intent\": \"LOOKUP\", \"required_capabilities\": [\"calendar\"], \"subtasks\": [{\"name\": \"Find the next upcoming meeting\", \"capability\": \"calendar\", \"independent\": true}], \"known_workflow\": \"none\", \"requires_dynamic_execution\": false, \"separate_requests\": 1, \"question\": \"none\", \"recommended_pattern\": \"DIRECT_TOOL\", \"confidence\": 0.95}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1309,
+    "completion_tokens": 86,
+    "cost": 4.959e-05
+   }
+  }
+ ]
+}

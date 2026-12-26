@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-deadline-today",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Finance closes the budget at 17:00 today and is waiting for your table. Please send me the final numbers before then, otherwise the project gets no money in January.\", \"status\": \"ok\", \"reason\": \"The sender needs the budget table today before finance closes, so a response is required immediately.\", \"priority\": \"high\", \"summary\": \"Hoa Pham is waiting for your final budget numbers for Project Beta. Finance closes the budget at 17:00 today, and without your table the project receives no money in January.\", \"action\": \"Send Hoa Pham the final budget numbers before 17:00 today.\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1127,
+    "completion_tokens": 183,
+    "cost": 2.8122e-05
+   }
+  }
+ ]
+}

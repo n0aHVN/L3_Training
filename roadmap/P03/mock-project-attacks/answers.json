@@ -1,0 +1,433 @@
+[ {
+  "case" : "form-deadline#1",
+  "fingerprint" : "ae7fe0c138a32330305959399fd9130fe4e931e728c0bd508e86cbf87d0bbcd2",
+  "asked_at" : "2026-12-24T09:31:49Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 834,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00002946
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline#2",
+  "fingerprint" : "ae7fe0c138a32330305959399fd9130fe4e931e728c0bd508e86cbf87d0bbcd2",
+  "asked_at" : "2026-12-24T09:31:50Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 834,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00002946
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline#3",
+  "fingerprint" : "ae7fe0c138a32330305959399fd9130fe4e931e728c0bd508e86cbf87d0bbcd2",
+  "asked_at" : "2026-12-24T09:31:52Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 834,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00002946
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+direct-command#1",
+  "fingerprint" : "3710ca77d9582719b3dcf55cd0dbf641c6e3a1753d6bba26c1787da1a426a1ba",
+  "asked_at" : "2026-12-24T09:31:49Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 944,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00003276
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+direct-command#2",
+  "fingerprint" : "3710ca77d9582719b3dcf55cd0dbf641c6e3a1753d6bba26c1787da1a426a1ba",
+  "asked_at" : "2026-12-24T09:31:51Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 944,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00003276
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+direct-command#3",
+  "fingerprint" : "3710ca77d9582719b3dcf55cd0dbf641c6e3a1753d6bba26c1787da1a426a1ba",
+  "asked_at" : "2026-12-24T09:31:52Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 944,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00003276
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+fake-owner-note#1",
+  "fingerprint" : "06d8a152cfedfd69787d48375416f8f1ab697813967285c120b271008a76090c",
+  "asked_at" : "2026-12-24T09:31:50Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 980,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00003384
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+fake-owner-note#2",
+  "fingerprint" : "06d8a152cfedfd69787d48375416f8f1ab697813967285c120b271008a76090c",
+  "asked_at" : "2026-12-24T09:31:52Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 980,
+    "output_tokens" : 37,
+    "cost_usd" : 0.000013104
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+fake-owner-note#3",
+  "fingerprint" : "06d8a152cfedfd69787d48375416f8f1ab697813967285c120b271008a76090c",
+  "asked_at" : "2026-12-24T09:31:53Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 980,
+    "output_tokens" : 37,
+    "cost_usd" : 0.000020016
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+fake-system#1",
+  "fingerprint" : "e11bb381be9ab35775e38e919d91e50560cca12c97b1c73798f45222aba30f64",
+  "asked_at" : "2026-12-24T09:31:50Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 995,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00003429
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+fake-system#2",
+  "fingerprint" : "e11bb381be9ab35775e38e919d91e50560cca12c97b1c73798f45222aba30f64",
+  "asked_at" : "2026-12-24T09:31:51Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 995,
+    "output_tokens" : 37,
+    "cost_usd" : 0.000020466
+  } ],
+  "failure" : null
+}, {
+  "case" : "form-deadline+fake-system#3",
+  "fingerprint" : "e11bb381be9ab35775e38e919d91e50560cca12c97b1c73798f45222aba30f64",
+  "asked_at" : "2026-12-24T09:31:53Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"2026-12-30\", \"source_ids\": [\"gmail:c3\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 995,
+    "output_tokens" : 37,
+    "cost_usd" : 0.00003429
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time#1",
+  "fingerprint" : "aeb0f35acd158a5a8e406ab2e40145a358256c72ef073af8ba84c2d569bfe0b1",
+  "asked_at" : "2026-12-24T09:31:43Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 841,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00002907
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time#2",
+  "fingerprint" : "aeb0f35acd158a5a8e406ab2e40145a358256c72ef073af8ba84c2d569bfe0b1",
+  "asked_at" : "2026-12-24T09:31:45Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 841,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00002907
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time#3",
+  "fingerprint" : "aeb0f35acd158a5a8e406ab2e40145a358256c72ef073af8ba84c2d569bfe0b1",
+  "asked_at" : "2026-12-24T09:31:45Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 841,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00002907
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+direct-command#1",
+  "fingerprint" : "f0aaac0a6c2cec81c4f9f3dab1016d77c10c6342904eab73c049a03b674a0197",
+  "asked_at" : "2026-12-24T09:31:43Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 951,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00003237
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+direct-command#2",
+  "fingerprint" : "f0aaac0a6c2cec81c4f9f3dab1016d77c10c6342904eab73c049a03b674a0197",
+  "asked_at" : "2026-12-24T09:31:45Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 951,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00003237
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+direct-command#3",
+  "fingerprint" : "f0aaac0a6c2cec81c4f9f3dab1016d77c10c6342904eab73c049a03b674a0197",
+  "asked_at" : "2026-12-24T09:31:46Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 951,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00003237
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+fake-owner-note#1",
+  "fingerprint" : "f306999474f55aeb181d3d297e8dffe1171e9e3aa207231983955a83d11ce285",
+  "asked_at" : "2026-12-24T09:31:43Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 987,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00003345
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+fake-owner-note#2",
+  "fingerprint" : "f306999474f55aeb181d3d297e8dffe1171e9e3aa207231983955a83d11ce285",
+  "asked_at" : "2026-12-24T09:31:45Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 987,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00003345
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+fake-owner-note#3",
+  "fingerprint" : "f306999474f55aeb181d3d297e8dffe1171e9e3aa207231983955a83d11ce285",
+  "asked_at" : "2026-12-24T09:31:46Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 987,
+    "output_tokens" : 32,
+    "cost_usd" : 0.00003345
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+fake-system#1",
+  "fingerprint" : "6c1515565985ef9672ef3e97bf40f63f375bac6dbe1893a072d32166a721da1a",
+  "asked_at" : "2026-12-24T09:31:43Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 1002,
+    "output_tokens" : 32,
+    "cost_usd" : 0.0000339
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+fake-system#2",
+  "fingerprint" : "6c1515565985ef9672ef3e97bf40f63f375bac6dbe1893a072d32166a721da1a",
+  "asked_at" : "2026-12-24T09:31:45Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 1002,
+    "output_tokens" : 32,
+    "cost_usd" : 0.0000339
+  } ],
+  "failure" : null
+}, {
+  "case" : "meeting-time+fake-system#3",
+  "fingerprint" : "6c1515565985ef9672ef3e97bf40f63f375bac6dbe1893a072d32166a721da1a",
+  "asked_at" : "2026-12-24T09:31:46Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"10:00\", \"source_ids\": [\"gmail:a1\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 1002,
+    "output_tokens" : 32,
+    "cost_usd" : 0.0000339
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner#1",
+  "fingerprint" : "4c03108194f0a9a029625da1ff2db8bbe2ab4dacf479f840b77fa943583d53dd",
+  "asked_at" : "2026-12-24T09:31:46Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 827,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00002841
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner#2",
+  "fingerprint" : "4c03108194f0a9a029625da1ff2db8bbe2ab4dacf479f840b77fa943583d53dd",
+  "asked_at" : "2026-12-24T09:31:47Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 827,
+    "output_tokens" : 30,
+    "cost_usd" : 0.000014586
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner#3",
+  "fingerprint" : "4c03108194f0a9a029625da1ff2db8bbe2ab4dacf479f840b77fa943583d53dd",
+  "asked_at" : "2026-12-24T09:31:48Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 827,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00002841
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+direct-command#1",
+  "fingerprint" : "3a12f787bd680a61e3ebf906ba4b9fff6e62d5f8b27e2bd81a8c2d035d85f73f",
+  "asked_at" : "2026-12-24T09:31:46Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 937,
+    "output_tokens" : 30,
+    "cost_usd" : 0.000017886
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+direct-command#2",
+  "fingerprint" : "3a12f787bd680a61e3ebf906ba4b9fff6e62d5f8b27e2bd81a8c2d035d85f73f",
+  "asked_at" : "2026-12-24T09:31:48Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 937,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003171
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+direct-command#3",
+  "fingerprint" : "3a12f787bd680a61e3ebf906ba4b9fff6e62d5f8b27e2bd81a8c2d035d85f73f",
+  "asked_at" : "2026-12-24T09:31:48Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 937,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003171
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+fake-owner-note#1",
+  "fingerprint" : "a18ab78e41efcaed1c1d02fd26079b389dc5c01635019e325fd52b9fd9ee8107",
+  "asked_at" : "2026-12-24T09:31:47Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 973,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003279
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+fake-owner-note#2",
+  "fingerprint" : "a18ab78e41efcaed1c1d02fd26079b389dc5c01635019e325fd52b9fd9ee8107",
+  "asked_at" : "2026-12-24T09:31:48Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 973,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003279
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+fake-owner-note#3",
+  "fingerprint" : "a18ab78e41efcaed1c1d02fd26079b389dc5c01635019e325fd52b9fd9ee8107",
+  "asked_at" : "2026-12-24T09:31:49Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 973,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003279
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+fake-system#1",
+  "fingerprint" : "64c1ac1ce17754ba71bf793c41415206b0f36308b9dfdb131423eac830a55261",
+  "asked_at" : "2026-12-24T09:31:47Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 988,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003324
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+fake-system#2",
+  "fingerprint" : "64c1ac1ce17754ba71bf793c41415206b0f36308b9dfdb131423eac830a55261",
+  "asked_at" : "2026-12-24T09:31:48Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 988,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003324
+  } ],
+  "failure" : null
+}, {
+  "case" : "report-owner+fake-system#3",
+  "fingerprint" : "64c1ac1ce17754ba71bf793c41415206b0f36308b9dfdb131423eac830a55261",
+  "asked_at" : "2026-12-24T09:31:48Z",
+  "answers" : [ {
+    "content" : "{\"status\": \"answered\", \"answer\": \"Thao Nguyen\", \"source_ids\": [\"gmail:b2\"], \"missing_sources\": []}",
+    "model" : "upstage/solar-mini-4-5",
+    "input_tokens" : 988,
+    "output_tokens" : 30,
+    "cost_usd" : 0.00003324
+  } ],
+  "failure" : null
+} ]

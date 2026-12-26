@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h17",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"The office is closed on 1 January. Nothing to do, just so you know.\", \"status\": \"ok\", \"reason\": \"Nothing needs to be done; this is only a notice that the office will be closed.\", \"priority\": \"low\", \"summary\": \"The office will be closed on 1 January. No action is required.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2301,
+    "completion_tokens": 124,
+    "cost": 8.391e-05
+   }
+  }
+ ]
+}

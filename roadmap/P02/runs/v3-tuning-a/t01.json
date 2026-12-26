@@ -1,0 +1,27 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "t01",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"today's standup at 09:15 is cancelled. No need to join.\", \"status\": \"ok\", \"reason\": \"Nothing has to be done for a standup that will not take place.\", \"priority\": \"low\", \"summary\": \"Today's standup at 09:15 is cancelled, and no need to join.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2307,
+    "completion_tokens": 133,
+    "cost": 7.1346e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"today's standup at 09:15 is cancelled. No need to join.\", \"status\": \"ok\", \"reason\": \"Nothing has to be done for a standup that will not take place.\", \"priority\": \"low\", \"summary\": \"Today's standup at 09:15 is cancelled, and no need to join.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2492,
+    "completion_tokens": 127,
+    "cost": 7.6176e-05
+   }
+  }
+ ]
+}

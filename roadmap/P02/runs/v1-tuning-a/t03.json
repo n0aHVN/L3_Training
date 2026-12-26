@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "t03",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"ok\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only the word 'ok' with no substantive content.\", \"priority\": \"low\", \"summary\": \"The email only contains the word 'ok' and provides no information about any task or meeting.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1082,
+    "completion_tokens": 109,
+    "cost": 1.7892e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"ok\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only the word 'ok' and gives no usable content.\", \"priority\": \"unknown\", \"summary\": \"unknown\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1246,
+    "completion_tokens": 93,
+    "cost": 4.854e-05
+   }
+  }
+ ]
+}

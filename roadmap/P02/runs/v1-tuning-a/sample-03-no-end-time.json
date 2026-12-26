@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "sample-03-no-end-time",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mình muốn trao đổi về kế hoạch kiểm thử lúc 14:00 thứ Hai tuần sau. Bạn chuẩn bị giúp danh sách lỗi còn mở nhé.\", \"status\": \"ok\", \"reason\": \"The email proposes a test-planning meeting and asks the user to prepare open issues, so the user should act before the meeting.\", \"priority\": \"normal\", \"summary\": \"Lan wants to discuss the test plan at 14:00 next Monday and asks you to prepare a list of remaining open bugs. No specific date or time zone is given beyond 'next Monday'.\", \"action\": \"Prepare a list of open bugs before the test-planning discussion.\", \"meeting\": {\"announced\": true, \"title\": \"Kế hoạch kiểm thử\", \"date\": \"2026-12-28\", \"start_time\": \"14:00\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 212,
+    "cost": 5.931e-05
+   }
+  }
+ ]
+}

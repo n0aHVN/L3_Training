@@ -1,0 +1,16 @@
+{
+ "case": "i03",
+ "prompt": "email-v1",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Winter sale: 20% off all online courses until the end of January.\", \"status\": \"ok\", \"reason\": \"The email is a marketing notice about a sale, so it needs no immediate action.\", \"priority\": \"low\", \"summary\": \"The email promotes a winter sale with 20% off all online courses until the end of January. It contains no request or meeting for the user.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1111,
+    "completion_tokens": 138,
+    "cost": 2.2242e-05
+   }
+  }
+ ]
+}

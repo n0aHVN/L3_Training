@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h13",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Bạn gửi mình báo cáo tuần trước 16:00 hôm nay nhé, chiều nay mình phải nộp cho khách.\", \"status\": \"ok\", \"reason\": \"The weekly report is due today at 16:00 so the user must send it soon.\", \"priority\": \"high\", \"summary\": \"Lan asks for the weekly report by 16:00 today because she must submit it to a client this afternoon.\", \"action\": \"Gửi báo cáo tuần trước 16:00 hôm nay\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2316,
+    "completion_tokens": 161,
+    "cost": 3.3504e-05
+   }
+  }
+ ]
+}

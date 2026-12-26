@@ -1,0 +1,27 @@
+{
+ "prompt": "v2",
+ "prompt_sha256": "a65f377d713d8e330e0154a306cb4c81ef4f53552d7c0238eb0f9f3e86a3dc36",
+ "case": "sample-03-no-end-time",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mình muốn trao đổi về kế hoạch kiểm thử lúc 14:00 thứ Hai tuần sau. Bạn chuẩn bị giúp danh sách lỗi còn open nhé.\", \"status\": \"ok\", \"reason\": \"The user should prepare a list later for a proposed meeting next Monday.\", \"priority\": \"normal\", \"summary\": \"Lan proposes to discuss the test plan at 14:00 next Monday and asks the user to prepare a list of open bugs.\", \"action\": \"Chuẩn bị danh sách lỗi còn open và xác nhận cuộc trao đổi\", \"meeting\": {\"announced\": true, \"title\": \"Trao đổi kế hoạch kiểm thử\", \"date\": \"2026-12-28\", \"start_time\": \"14:00\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2136,
+    "completion_tokens": 195,
+    "cost": 8.748e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mình muốn trao đổi về kế hoạch kiểm thử lúc 14:00 thứ Hai tuần sau. Bạn chuẩn bị giúp danh sách lỗi còn open nhé.\", \"status\": \"ok\", \"reason\": \"The user should prepare a list later for a proposed meeting next Monday.\", \"priority\": \"normal\", \"summary\": \"Lan proposes to discuss the test plan at 14:00 next Monday and asks the user to prepare a list of open bugs.\", \"action\": \"Chuẩn bị danh sách lỗi còn open và xác nhận cuộc trao đổi\", \"meeting\": {\"announced\": true, \"title\": \"Trao đổi kế hoạch kiểm thử\", \"date\": \"2026-12-28\", \"start_time\": \"14:00\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2381,
+    "completion_tokens": 195,
+    "cost": 3.9534e-05
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h08",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"The Friday review on 25 December is cancelled because of the holiday.\", \"status\": \"ok\", \"reason\": \"The email informs the user that a scheduled review is cancelled, so no action is needed.\", \"priority\": \"low\", \"summary\": \"The Friday review scheduled for 25 December has been cancelled due to the holiday. No action is required from the user.\", \"action\": \"none\", \"meeting\": {\"announced\": true, \"title\": \"Friday review\", \"date\": \"2026-12-25\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1098,
+    "completion_tokens": 147,
+    "cost": 3.6756e-05
+   }
+  }
+ ]
+}

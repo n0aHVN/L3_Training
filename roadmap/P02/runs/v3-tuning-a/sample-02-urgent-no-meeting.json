@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "sample-02-urgent-no-meeting",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Bạn xác nhận giúp mình con số cuối cùng trước 15:00 hôm nay nhé, vì sau giờ đó mình không gửi kịp.\", \"status\": \"ok\", \"reason\": \"The customer is waiting and the final quote must be confirmed before 15:00 today, so the user must act today.\", \"priority\": \"high\", \"summary\": \"Minh asks the user to confirm the final quote for Project Beta before 15:00 today because the customer is waiting and he cannot send it after that time.\", \"action\": \"Xác nhận con số cuối cùng của báo giá Project Beta trước 15:00 hôm nay\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2350,
+    "completion_tokens": 188,
+    "cost": 7.9236e-05
+   }
+  }
+ ]
+}

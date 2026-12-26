@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["intent", "required_capabilities", "subtasks", "known_workflow", "requires_dynamic_execution", "separate_requests", "question", "recommended_pattern", "confidence"],
+  "properties": {
+    "intent": { "type": "string", "enum": ["DAILY_BRIEF", "MEETING_INVESTIGATION", "MULTI_SOURCE_REVIEW", "LOOKUP", "NOT_SUPPORTED", "UNCLEAR"] },
+    "required_capabilities": { "type": "array", "items": { "type": "string", "enum": ["gmail", "calendar"] } },
+    "subtasks": {
+      "type": "array",
+      "description": "0 to 5 steps",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "capability", "independent"],
+        "properties": {
+          "name": { "type": "string" },
+          "capability": { "type": "string", "enum": ["gmail", "calendar"] },
+          "independent": { "type": "boolean" }
+        }
+      }
+    },
+    "known_workflow": { "type": "string", "enum": ["daily-brief", "none"] },
+    "requires_dynamic_execution": { "type": "boolean" },
+    "separate_requests": { "type": "integer", "description": "1 or more" },
+    "question": { "type": "string", "description": "One question for the user, or none" },
+    "recommended_pattern": { "type": "string", "enum": ["WORKFLOW", "SINGLE_AGENT", "MULTI_AGENT", "DIRECT_TOOL", "CLARIFY", "DENY"] },
+    "confidence": { "type": "number", "description": "From 0 to 1" }
+  }
+}

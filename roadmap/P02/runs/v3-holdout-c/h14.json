@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h14",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Đọc khi nào rảnh cũng được.\", \"status\": \"ok\", \"reason\": \"This is a newsletter reading list with no action needed.\", \"priority\": \"low\", \"summary\": \"The newsletter lists five articles this week on testing, security, and three career stories, and says to read them whenever free.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2320,
+    "completion_tokens": 118,
+    "cost": 2.8464e-05
+   }
+  }
+ ]
+}

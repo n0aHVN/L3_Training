@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "t02",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Let's meet on 29 December from 2 pm to 2:45 pm to walk through the new screens.\", \"status\": \"ok\", \"reason\": \"A meeting is proposed, so the user may need to accept it, but nothing blocks the user today.\", \"priority\": \"normal\", \"summary\": \"Quynh proposes meeting on 29 December from 2 pm to 2:45 pm to walk through the new screens.\", \"action\": \"Confirm or accept the meeting\", \"meeting\": {\"announced\": true, \"title\": \"Design sync\", \"date\": \"2026-12-29\", \"start_time\": \"14:00\", \"end_time\": \"14:45\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2317,
+    "completion_tokens": 176,
+    "cost": 9.063e-05
+   }
+  }
+ ]
+}

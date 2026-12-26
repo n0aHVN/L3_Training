@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h11",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Please update your profile in the staff portal before 15 January.\", \"status\": \"ok\", \"reason\": \"The user should update the profile before 15 January, but it is not urgent today.\", \"priority\": \"normal\", \"summary\": \"The People Team asks the user to update their profile in the staff portal before 15 January.\", \"action\": \"Update your profile in the staff portal before 15 January\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 137,
+    "cost": 7.1556e-05
+   }
+  }
+ ]
+}

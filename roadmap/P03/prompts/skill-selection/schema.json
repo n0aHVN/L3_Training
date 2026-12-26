@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["skill"],
+  "properties": {
+    "skill": { "type": "string", "description": "Name of a listed skill, or none" }
+  }
+}

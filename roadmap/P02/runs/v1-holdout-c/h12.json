@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h12",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"I cannot deploy until you approve my change. Customers are waiting, please do it this morning.\", \"status\": \"ok\", \"reason\": \"The developer is blocked and customers are waiting, so approval is needed this morning.\", \"priority\": \"high\", \"summary\": \"Nhi cannot deploy until their change is approved, and customers are waiting. They ask for approval this morning.\", \"action\": \"Approve Nhi's change today so the deployment can proceed.\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1102,
+    "completion_tokens": 141,
+    "cost": 2.2332e-05
+   }
+  }
+ ]
+}

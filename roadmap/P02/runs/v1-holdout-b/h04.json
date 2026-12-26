@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h04",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Demo rehearsal on 30 December, 3:30 pm to 4 pm. Please bring your laptop.\", \"status\": \"ok\", \"reason\": \"The email announces a specific demo rehearsal with clear time and a preparation step, so it needs attention before the event.\", \"priority\": \"normal\", \"summary\": \"Mai Phan invites you to a demo rehearsal on 30 December from 3:30 pm to 4 pm and asks you to bring your laptop.\", \"action\": \"Prepare your laptop and attend the demo rehearsal.\", \"meeting\": {\"announced\": true, \"title\": \"Demo rehearsal\", \"date\": \"2026-12-30\", \"start_time\": \"15:30\", \"end_time\": \"16:00\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1107,
+    "completion_tokens": 184,
+    "cost": 2.7642e-05
+   }
+  }
+ ]
+}

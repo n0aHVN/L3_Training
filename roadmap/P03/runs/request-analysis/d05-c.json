@@ -1,0 +1,16 @@
+{
+ "case": "d05",
+ "prompt": "request-analysis",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"intent\": \"LOOKUP\", \"required_capabilities\": [\"gmail\"], \"subtasks\": [{\"name\": \"Search for emails from Lan\", \"capability\": \"gmail\", \"independent\": true}, {\"name\": \"Read Lan's most recent email\", \"capability\": \"gmail\", \"independent\": false}], \"known_workflow\": \"none\", \"requires_dynamic_execution\": false, \"separate_requests\": 1, \"question\": \"none\", \"recommended_pattern\": \"SINGLE_AGENT\", \"confidence\": 0.9}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1336,
+    "completion_tokens": 110,
+    "cost": 5.328e-05
+   }
+  }
+ ]
+}

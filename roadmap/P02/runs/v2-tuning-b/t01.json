@@ -1,0 +1,17 @@
+{
+ "prompt": "v2",
+ "prompt_sha256": "a65f377d713d8e330e0154a306cb4c81ef4f53552d7c0238eb0f9f3e86a3dc36",
+ "case": "t01",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"today's standup at 09:15 is cancelled\", \"status\": \"ok\", \"reason\": \"The standup is cancelled and no action is needed from the user.\", \"priority\": \"low\", \"summary\": \"Today's standup at 09:15 is cancelled, so there is no need to join.\", \"action\": \"none\", \"meeting\": {\"announced\": true, \"title\": \"standup\", \"date\": \"2026-12-24\", \"start_time\": \"09:15\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2110,
+    "completion_tokens": 143,
+    "cost": 6.6636e-05
+   }
+  }
+ ]
+}

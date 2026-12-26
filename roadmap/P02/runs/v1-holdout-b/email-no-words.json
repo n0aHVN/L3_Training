@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-no-words",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Fwd:\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a forwarded subject line with no usable content.\", \"priority\": \"unknown\", \"summary\": \"The email has only a forwarded subject line and no body content, so it provides no information about a meeting or task.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1084,
+    "completion_tokens": 113,
+    "cost": 1.8432e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"unknown\", \"status\": \"cannot_extract\", \"reason\": \"The email contains only a forwarded subject line with no usable content.\", \"priority\": \"unknown\", \"summary\": \"unknown\", \"action\": \"unknown\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 91,
+    "cost": 2.0832e-05
+   }
+  }
+ ]
+}

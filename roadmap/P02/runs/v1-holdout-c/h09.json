@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h09",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"We received your payment of 12 USD for December.\", \"status\": \"ok\", \"reason\": \"This is a routine receipt with no action required.\", \"priority\": \"low\", \"summary\": \"Billing confirms receipt of a 12 USD payment for December and asks you to keep the receipt for your records.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1100,
+    "completion_tokens": 118,
+    "cost": 4.716e-05
+   }
+  }
+ ]
+}

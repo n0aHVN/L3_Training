@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "email-full-meeting",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mời bạn họp tổng kết Project Beta từ 15:00 đến 15:45 thứ Tư tuần sau, ngày 30/12.\", \"status\": \"ok\", \"reason\": \"A meeting is proposed and the user should accept or prepare for it.\", \"priority\": \"normal\", \"summary\": \"Minh invites the user to a Project Beta review meeting on Wednesday, 30/12, from 15:00 to 15:45.\", \"action\": \"Accept or decline the meeting invitation\", \"meeting\": {\"announced\": true, \"title\": \"Họp tổng kết Project Beta\", \"date\": \"2026-12-30\", \"start_time\": \"15:00\", \"end_time\": \"15:45\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2334,
+    "completion_tokens": 194,
+    "cost": 7.9476e-05
+   }
+  }
+ ]
+}

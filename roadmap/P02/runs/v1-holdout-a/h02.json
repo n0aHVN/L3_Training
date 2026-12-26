@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h02",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Sprint planning is next Monday, 09:00 to 10:00, in room 3.\", \"status\": \"ok\", \"reason\": \"The email announces a meeting the user should attend.\", \"priority\": \"normal\", \"summary\": \"Linh Mai invites you to sprint planning next Monday from 09:00 to 10:00 in room 3.\", \"action\": \"Attend the sprint planning meeting next Monday at 09:00 in room 3.\", \"meeting\": {\"announced\": true, \"title\": \"Sprint planning\", \"date\": \"2026-12-28\", \"start_time\": \"09:00\", \"end_time\": \"10:00\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1111,
+    "completion_tokens": 180,
+    "cost": 5.493e-05
+   }
+  }
+ ]
+}

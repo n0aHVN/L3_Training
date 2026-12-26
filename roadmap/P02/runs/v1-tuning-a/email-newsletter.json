@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "email-newsletter",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"This week: testing tips, a new release and three interviews. Read them whenever you like.\", \"status\": \"ok\", \"reason\": \"It is a newsletter with no deadline and no action needed from the user.\", \"priority\": \"low\", \"summary\": \"A weekly digest mentioning testing tips, a new release, and three interviews. It says to read the articles whenever you like, so there is no deadline.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1106,
+    "completion_tokens": 138,
+    "cost": 4.974e-05
+   }
+  }
+ ]
+}

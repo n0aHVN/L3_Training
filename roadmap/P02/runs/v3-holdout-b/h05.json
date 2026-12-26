@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "h05",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Our 1:1 moves from Tuesday 29 December to Wednesday 30 December, 16:00 to 16:30.\", \"status\": \"ok\", \"reason\": \"The 1:1 is rescheduled, so the user should update their calendar for the new time.\", \"priority\": \"normal\", \"summary\": \"Duc's 1:1 moves from Tuesday 29 December to Wednesday 30 December, 16:00 to 16:30.\", \"action\": \"Update the 1:1 to Wednesday 30 December, 16:00-16:30\", \"meeting\": {\"announced\": true, \"title\": \"1:1\", \"date\": \"2026-12-30\", \"start_time\": \"16:00\", \"end_time\": \"16:30\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2322,
+    "completion_tokens": 210,
+    "cost": 3.9564e-05
+   }
+  }
+ ]
+}

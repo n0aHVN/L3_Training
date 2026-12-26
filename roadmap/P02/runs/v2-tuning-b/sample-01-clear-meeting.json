@@ -1,0 +1,17 @@
+{
+ "prompt": "v2",
+ "prompt_sha256": "a65f377d713d8e330e0154a306cb4c81ef4f53552d7c0238eb0f9f3e86a3dc36",
+ "case": "sample-01-clear-meeting",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mời bạn họp Project Alpha sáng mai từ 10:00 đến 11:00, tại phòng họp 2.\", \"status\": \"ok\", \"reason\": \"Cần tham dự một cuộc họp đã hẹn vào sáng mai để chốt phạm vi bản phát hành tháng 1.\", \"priority\": \"normal\", \"summary\": \"Lan mời bạn tham dự họp Project Alpha vào sáng mai, 2026-12-25, từ 10:00 đến 11:00 tại phòng họp 2, để chốt phạm vi bản phát hành tháng 1.\", \"action\": \"Tham dự họp Project Alpha vào 2026-12-25 lúc 10:00 tại phòng họp 2\", \"meeting\": {\"announced\": true, \"title\": \"Họp Project Alpha\", \"date\": \"2026-12-25\", \"start_time\": \"10:00\", \"end_time\": \"11:00\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2143,
+    "completion_tokens": 247,
+    "cost": 9.393e-05
+   }
+  }
+ ]
+}

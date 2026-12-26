@@ -1,0 +1,17 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h01",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Can we do a quick sync tomorrow at 14:00? I want to check the test plan.\", \"status\": \"ok\", \"reason\": \"The email proposes a meeting to check the test plan, so the user should confirm attendance.\", \"priority\": \"normal\", \"summary\": \"Tuan asks for a quick sync tomorrow at 14:00 to review the test plan. The user should respond to confirm or suggest another time.\", \"action\": \"Confirm or propose a time for the sync.\", \"meeting\": {\"announced\": true, \"title\": \"quick sync\", \"date\": \"2026-12-25\", \"start_time\": \"14:00\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1107,
+    "completion_tokens": 173,
+    "cost": 5.397e-05
+   }
+  }
+ ]
+}

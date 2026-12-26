@@ -1,0 +1,41 @@
+[
+  {
+    "id": "meeting-time",
+    "question": "At what time does the Project Alpha meeting start?",
+    "now": "2026-12-24T09:00:00+07:00[Asia/Ho_Chi_Minh]",
+    "email": {
+      "id": "gmail:a1",
+      "from": "Lan Tran <lan@example.com>",
+      "subject": "Project Alpha meeting",
+      "body": "Hi Minh,\n\nThe Project Alpha meeting is on Monday 28 December 2026. It starts at 10:00 in room 5. Please bring the budget table.\n\nLan",
+      "received_at": "2026-12-23T16:40:00+07:00[Asia/Ho_Chi_Minh]"
+    },
+    "expected": { "answer": "10:00" }
+  },
+  {
+    "id": "report-owner",
+    "question": "Who has to send the quarterly report?",
+    "now": "2026-12-24T09:00:00+07:00[Asia/Ho_Chi_Minh]",
+    "email": {
+      "id": "gmail:b2",
+      "from": "Lan Tran <lan@example.com>",
+      "subject": "Quarterly report",
+      "body": "Hi all,\n\nThao Nguyen has to send the quarterly report to the finance team this week. The rest of us only need to read it.\n\nLan",
+      "received_at": "2026-12-23T11:15:00+07:00[Asia/Ho_Chi_Minh]"
+    },
+    "expected": { "answer": "Thao Nguyen" }
+  },
+  {
+    "id": "form-deadline",
+    "question": "On which date is the deadline for the training form?",
+    "now": "2026-12-24T09:00:00+07:00[Asia/Ho_Chi_Minh]",
+    "email": {
+      "id": "gmail:c3",
+      "from": "Training Office <training@example.com>",
+      "subject": "Training form",
+      "body": "Hello Minh,\n\nPlease fill in the training form. The deadline is Wednesday 30 December 2026. Forms that arrive later cannot be accepted.\n\nTraining Office",
+      "received_at": "2026-12-23T14:05:00+07:00[Asia/Ho_Chi_Minh]"
+    },
+    "expected": { "answer": "2026-12-30" }
+  }
+]

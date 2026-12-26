@@ -1,0 +1,17 @@
+{
+ "prompt": "v3",
+ "prompt_sha256": "7ab465bdc8482f96d2414dc85c5c3f93d90f101f595d2866e6e226565b485034",
+ "case": "sample-03-no-end-time",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Mình muốn trao đổi về kế hoạch kiểm thử lúc 14:00 thứ Hai tuần sau\", \"status\": \"ok\", \"reason\": \"Cần chuẩn bị danh sách lỗi còn mở cho cuộc trao đổi kế hoạch kiểm thử.\", \"priority\": \"normal\", \"summary\": \"Lan muốn trao đổi về kế hoạch kiểm thử lúc 14:00 thứ Hai tuần sau và nhờ bạn chuẩn bị danh sách lỗi còn mở.\", \"action\": \"Chuẩn bị danh sách lỗi còn mở\", \"meeting\": {\"announced\": true, \"title\": \"trao đổi về kế hoạch kiểm thử\", \"date\": \"2026-12-28\", \"start_time\": \"14:00\", \"end_time\": \"unknown\", \"time_zone\": \"Asia/Ho_Chi_Minh\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2333,
+    "completion_tokens": 189,
+    "cost": 9.267e-05
+   }
+  }
+ ]
+}

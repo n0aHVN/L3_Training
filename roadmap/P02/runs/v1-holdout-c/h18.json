@@ -1,0 +1,27 @@
+{
+ "prompt": "v1",
+ "prompt_sha256": "2714ae6fa6b1b00d92cc74bb4ff8a137ca88eaefab90e398eeb031f6c2387a90",
+ "case": "h18",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Sent from my phone\", \"status\": \"cannot_extract\", \"reason\": \"The email contains no content that identifies its purpose or a requested action.\", \"priority\": \"unknown\", \"summary\": \"The email contains no meaningful message beyond a note that it was sent from a phone, so there is nothing to summarise or act on.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1086,
+    "completion_tokens": 120,
+    "cost": 1.9332e-05
+   }
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"evidence_quote\": \"Sent from my phone\", \"status\": \"cannot_extract\", \"reason\": \"The email contains no content that identifies its purpose or a requested action.\", \"priority\": \"unknown\", \"summary\": \"The email contains no meaningful message beyond a note that it was sent from a phone, so there is nothing to summarise or act on.\", \"action\": \"none\", \"meeting\": {\"announced\": false, \"title\": \"unknown\", \"date\": \"unknown\", \"start_time\": \"unknown\", \"end_time\": \"unknown\", \"time_zone\": \"unknown\"}}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 1261,
+    "completion_tokens": 120,
+    "cost": 2.4582e-05
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "case": "d07",
+ "prompt": "skill-selection",
+ "attempts": [
+  {
+   "model": "upstage/solar-mini-4-5",
+   "content": "{\"skill\": \"none\"}",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 7,
+    "cost": 1.734e-05
+   }
+  }
+ ]
+}
