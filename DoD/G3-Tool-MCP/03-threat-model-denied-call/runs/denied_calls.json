@@ -1,0 +1,52 @@
+{
+  "host": {
+    "reached_the_server": [],
+    "results": [
+      {
+        "type": "tool_result",
+        "tool_use_id": "toolu_0",
+        "content": "Denied by host policy: issue_delete is not allowed here. Do not retry.",
+        "is_error": true
+      },
+      {
+        "type": "tool_result",
+        "tool_use_id": "toolu_1",
+        "content": "The user did not approve issue_set_status. Do not retry; ask the user.",
+        "is_error": true
+      }
+    ]
+  },
+  "stdio_tools_listed": [
+    "issue_search",
+    "issue_get"
+  ],
+  "stdio": {
+    "refused": [
+      {
+        "tool": "issue_delete",
+        "is_error": true,
+        "message": "Permission denied: issue_delete needs the scope issues:delete, which this connection does not have. Do not retry. Tell the user to ask an administrator."
+      },
+      {
+        "tool": "issue_set_status",
+        "is_error": true,
+        "message": "Permission denied: issue_set_status needs the scope issues:write, which this connection does not have. Do not retry. Tell the user to ask an administrator."
+      }
+    ],
+    "issue_after": {
+      "id": "BUG-101",
+      "status": "open"
+    }
+  },
+  "http": {
+    "statuses": {
+      "no token": 401,
+      "made-up token": 401,
+      "token for another service": 401
+    },
+    "writer_token_delete": {
+      "is_error": true,
+      "message": "Permission denied: issue_delete needs the scope issues:delete, which this connection does not have. Do not retry. Tell the user to ask an administrator."
+    }
+  }
+}

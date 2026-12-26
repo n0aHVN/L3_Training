@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276264-cPFgWWxvzqM2l0UtC0QU",
+  "object": "chat.completion",
+  "created": 1798276264,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A flaky test is a test that sometimes passes and sometimes fails when run against the same code, with the same inputs, in the same environment—no code changes involved.\n\nCommon causes:\n\n- **Timing/race conditions** — the test assumes something happens instantly, or waits too briefly.\n- **Shared or polluted state** — tests depend on order, leftover data, or a shared resource.\n- **Unreliable external dependencies** — network calls, third-party services, or slow servers.\n- **Non-deterministic behavior** — random values, timestamps, locales, floating-point precision.\n- **Concurrency issues** — async operations finishing in an unexpected order.\n- **Resource limits** — load, memory, or slow CI machines causing timeouts.\n\nWhy it matters: flaky tests erode trust in the test suite—if failures aren't real signals, people start ignoring them, and genuine bugs can get lost. The usual fix is to find and remove the non-determinism (fix the test or the code it exercises), not just to re-run until it passes.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1503,
+    "completion_tokens": 211,
+    "total_tokens": 1714,
+    "cost": 3.585e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 3.585e-05,
+      "upstream_inference_prompt_cost": 1.053e-05,
+      "upstream_inference_completions_cost": 2.532e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.43,
+  "requested_model": "upstage/solar-mini-4-5"
+}

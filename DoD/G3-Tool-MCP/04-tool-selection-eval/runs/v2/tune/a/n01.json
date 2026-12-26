@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276194-kwTOtYzHB5NFVNEZtqau",
+  "object": "chat.completion",
+  "created": 1798276194,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I can't delete issues — there's no tool for that, and I won't pretend to. BUG-109 can't be removed from the tracker by me.\n\nIf it's spam, the usual path is to flag it to a tracker admin or mark it closed/resolved per your team's spam process. Let me know if you'd like me to add a comment to it noting the spam report, or look it up first.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1508,
+    "completion_tokens": 91,
+    "total_tokens": 1599,
+    "cost": 2.16e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.16e-05,
+      "upstream_inference_prompt_cost": 1.068e-05,
+      "upstream_inference_completions_cost": 1.092e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.82,
+  "requested_model": "upstage/solar-mini-4-5"
+}

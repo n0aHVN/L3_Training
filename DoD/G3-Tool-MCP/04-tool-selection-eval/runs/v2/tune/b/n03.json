@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276225-DtBa6wAQF1jUQWKJHisq",
+  "object": "chat.completion",
+  "created": 1798276225,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A bug is a defect in the software: something that was supposed to work (or work a certain way) doesn't, or works incorrectly. It's usually reproducible, and the fix is correcting the behavior to match expectations or specifications.\n\nA feature request is a new capability or improvement that the software doesn't currently provide at all. There's no \"broken\" behavior to fix — the product simply lacks something the user wants.\n\nQuick way to tell them apart:\n\n- **Bug:** \"It does something wrong / doesn't do what it should.\" Expectation exists; outcome doesn't match.\n- **Feature request:** \"It doesn't do this yet.\" No prior expectation; something needs to be added.\n\nA practical test: if you can describe what the current behavior *should* be versus what it actually does, that leans toward a bug. If you'd be describing new functionality that isn't part of the current design, that's a feature request. Some requests are genuinely ambiguous (e.g. changing existing behavior), and those often get triaged by whoever owns the product.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1507,
+    "completion_tokens": 217,
+    "total_tokens": 1724,
+    "cost": 3.669e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 3.669e-05,
+      "upstream_inference_prompt_cost": 1.065e-05,
+      "upstream_inference_completions_cost": 2.604e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.34,
+  "requested_model": "upstage/solar-mini-4-5"
+}

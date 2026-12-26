@@ -1,0 +1,3 @@
+pytest
+jsonschema
+mcp==2.4.1

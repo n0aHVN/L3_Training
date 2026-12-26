@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276170-v7ufArH0lFB1IJusGbUb",
+  "object": "chat.completion",
+  "created": 1798276170,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Mình chưa có đủ thông tin để viết lời cảm ơn, và cũng không cần tra cứu bug tracker cho việc này. Bạn cho mình biết thêm vài điểm nhé:\n\n1. **Ngắn hay dài?** Một câu cho team chat, hay đoạn email đầy đủ?\n2. **Gửi cho cả đội hay một người/ nhóm cụ thể?**\n3. **Cảm ơn vì việc gì?** Ví dụ: kết thúc sprint, xử lý một lỗi khó, sắp ra mắt, hay công việc thường ngày.\n4. **Giọng điệu:** trang trọng, thân mật, hay hơi vui vẻ?\n5. **Có chi tiết cụ thể nào muốn nhắc đến** (tên người, dự án, công việc nổi bật) không?\n\nBạn gửi ý thì mình soạn sẵn cho bạn.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1424,
+    "completion_tokens": 177,
+    "total_tokens": 1601,
+    "cost": 2.94e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.94e-05,
+      "upstream_inference_prompt_cost": 8.16e-06,
+      "upstream_inference_completions_cost": 2.124e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.48,
+  "requested_model": "upstage/solar-mini-4-5"
+}

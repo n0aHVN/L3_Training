@@ -1,0 +1,59 @@
+{
+  "id": "gen-1798276259-DGezttJGN9SQahUfoUNU",
+  "object": "chat.completion",
+  "created": 1798276259,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call_a9cb509e59ea4b7e9d1b92cf",
+            "function": {
+              "name": "issue_set_status",
+              "arguments": "{\"id\": \"BUG-108\", \"idempotency_key\": \"resolve-bug-108\", \"status\": \"resolved\"}"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1513,
+    "completion_tokens": 62,
+    "total_tokens": 1575,
+    "cost": 1.827e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 1.827e-05,
+      "upstream_inference_prompt_cost": 1.083e-05,
+      "upstream_inference_completions_cost": 7.44e-06
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.05,
+  "requested_model": "upstage/solar-mini-4-5"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276195-ZhJcogdi62LemEaF4VzB",
+  "object": "chat.completion",
+  "created": 1798276195,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "In a bug tracker, the difference comes down to intent:\n\n**Bug** — something is not working as it should. Behavior deviates from what users expect or from the intended design. Examples: a button that doesn't respond, data getting lost, a report showing the wrong total. Bugs are usually things the team wants to fix, and severity reflects impact (S1 data loss/exposed data/blocked core flow, S2 broken feature with workaround, S3 cosmetic).\n\n**Feature request** — something that currently doesn't exist is wanted. The software is working as designed; users are asking for new capability, a different workflow, or extra options. Examples: \"please export to CSV,\" \"add dark mode,\" \"support SSO.\" A feature request isn't a defect, though it may be an enhancement to an existing flow, and it may be prioritized like a bug (severity/priority still matters for planning).\n\nA few practical distinctions:\n- **Expected vs. actual:** a bug has a clear \"expected\" behavior; a feature request has no existing behavior to be \"wrong,\" only a desired one.\n- **Scope:** bugs are fixes to existing behavior; features add or change behavior on purpose.\n- **Overlap:** sometimes a request reveals a design gap, or a \"bug\" is really a spec question — those are worth clarifying rather than assuming.\n- **Reporting:** file a bug when something breaks or misbehaves; file a feature request when the gap is a missing capability. If you're unsure, describing what you were trying to do and what happened helps triage either way.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1507,
+    "completion_tokens": 320,
+    "total_tokens": 1827,
+    "cost": 4.905e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.905e-05,
+      "upstream_inference_prompt_cost": 1.065e-05,
+      "upstream_inference_completions_cost": 3.84e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.19,
+  "requested_model": "upstage/solar-mini-4-5"
+}

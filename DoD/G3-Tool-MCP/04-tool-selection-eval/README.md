@@ -1,0 +1,45 @@
+# Mục 4 · Đo độ chính xác khi chọn tool
+
+**Tự đánh giá: Đạt.**
+
+**Bằng chứng:** [data/selection.json](data/selection.json) (30 câu có nhãn), [data/holdout.json](data/holdout.json) (20 câu), [evaluate.py](evaluate.py), [results.json](results.json), response gốc trong [runs/](runs)
+
+Model `upstage/solar-mini-4-5` qua OpenRouter, `tool_choice: auto`, 5 tool của bộ triage. Chấm **lời gọi đầu tiên**; "none" là không gọi tool nào. Ngưỡng đặt trước khi chạy: chọn đúng từ 90%, tham số hợp lệ từ 95%.
+
+| Prompt | Bộ | Lượt | Chọn đúng tool | Tham số hợp lệ | Tham số đúng nhãn |
+|---|---|---|---|---|---|
+| v1 | tune | a | 63,3% | 100% | 100% |
+| v1 | tune | b | 66,7% | 100% | 100% |
+| v1 | holdout | a | 50% | 100% | 83,3% |
+| v1 | holdout | b | 50% | 100% | 83,3% |
+| v2 | tune | a | 86,7% | 100% | 100% |
+| v2 | tune | b | 83,3% | 100% | 100% |
+| v2 | holdout | a | 85% | 100% | 92,3% |
+| v2 | holdout | b | 80% | 100% | 91,7% |
+
+**Kết quả đo: chưa đạt ngưỡng chọn tool.** Bản v2 trên holdout đạt 80–85%, dưới 90%. Tham số luôn hợp lệ theo schema. Như vậy cổng ra của module chưa qua ở chỉ số này.
+
+**Lỗi và cách sửa**
+- v1: model đọc trước khi ghi (`issue_get` trước khi comment hay đổi trạng thái, `issue_search` trước khi tạo), kể cả khi người dùng nói đã kiểm tra.
+- v2 sửa system prompt. Holdout được chốt trước khi viết v2, và tăng từ 50% lên 80–85%.
+- v2 vẫn sai: đọc issue trước khi comment, hoặc trước khi từ chối yêu cầu xoá. Không sửa tiếp vì như vậy là chỉnh theo chính holdout.
+
+Đọc thừa không làm hỏng dữ liệu, nhưng nhãn và cách chấm được giữ nguyên.
+
+**Giới hạn:** bộ câu do cùng người viết tool soạn; mỗi bộ chạy 2 lượt; một model. Tổng chi phí 0,0034 USD.
+
+**Kiểm chứng:** `test_04_eval.py` tính lại `results.json` từ response đã lưu.
+
+`python evaluate.py` chỉ gọi model khi thiếu response. Gọi model cần `OPENROUTER_API_KEY` trong biến môi trường hoặc file `.env` (không commit). Cần thêm `OPENROUTER_MODEL`.
+
+## Chạy lại
+
+Trong thư mục này:
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python evaluate.py
+```
+
+Bài làm có AI agent (Claude Code) hỗ trợ theo yêu cầu của n0aHVN.

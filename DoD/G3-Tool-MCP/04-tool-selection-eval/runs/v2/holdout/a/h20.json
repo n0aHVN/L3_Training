@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276247-KCOU5MmxbMuFq3qJhH49",
+  "object": "chat.completion",
+  "created": 1798276247,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A flaky test is a test that sometimes passes and sometimes fails on the same code with the same inputs — no code change, same environment, different outcome each run. Common causes:\n\n- Timing/async issues: waiting on an operation that sometimes is slower, or asserting too early\n- Shared state: tests depending on order, leftover data, or a test that affects another\n- Non-determinism: random values, timestamps, locales, network calls to external services\n- Resource contention: parallel runs, slow machines, timeouts that are borderline\n- Unstable dependencies or environment quirks\n\nFlakiness is bad because it erodes trust in the suite — a red build no longer signals a real regression, so people start ignoring failures. Usually you diagnose it by running repeatedly in isolation and with parallel runs, checking logs/timings, and then fixing the underlying cause (explicit waits, isolation of test data, seeding randomness, removing network dependencies) rather than just loosening the assertion.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1503,
+    "completion_tokens": 199,
+    "total_tokens": 1702,
+    "cost": 3.441e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 3.441e-05,
+      "upstream_inference_prompt_cost": 1.053e-05,
+      "upstream_inference_completions_cost": 2.388e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.87,
+  "requested_model": "upstage/solar-mini-4-5"
+}

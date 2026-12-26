@@ -1,0 +1,29 @@
+{
+  "no_token_status": 401,
+  "wrong_audience_status": 401,
+  "protocol_version": "2026-07-28",
+  "reader_sees_tools": [
+    "issue_search",
+    "issue_get"
+  ],
+  "search_result": {
+    "total_matches": 4,
+    "issues": [
+      {
+        "id": "BUG-101",
+        "title": "Pay button does nothing on web checkout",
+        "status": "open",
+        "severity": "S1",
+        "component": "web/checkout"
+      },
+      {
+        "id": "BUG-104",
+        "title": "Invoice API returns other companies' invoices",
+        "status": "in_progress",
+        "severity": "S1",
+        "component": "api/invoices"
+      }
+    ],
+    "next_cursor": "BUG-104"
+  }
+}

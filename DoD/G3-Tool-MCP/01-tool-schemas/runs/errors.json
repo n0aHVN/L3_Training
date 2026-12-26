@@ -1,0 +1,78 @@
+[
+  {
+    "case": "wrong id format",
+    "tool": "issue_get",
+    "arguments": {
+      "id": "104"
+    },
+    "is_error": true,
+    "message": "Invalid arguments. id: '104' does not match '^BUG-[0-9]+$'. Issue id as shown in results, for example BUG-104. Fix them and call again."
+  },
+  {
+    "case": "unknown id",
+    "tool": "issue_get",
+    "arguments": {
+      "id": "BUG-999"
+    },
+    "is_error": true,
+    "message": "BUG-999 does not exist. Call issue_search to find the right id."
+  },
+  {
+    "case": "value outside the enum",
+    "tool": "issue_search",
+    "arguments": {
+      "severity": "critical"
+    },
+    "is_error": true,
+    "message": "Invalid arguments. severity: 'critical' is not one of ['S1', 'S2', 'S3']. S1 data loss, exposure or a blocked core flow. S2 a broken feature with a workaround. S3 cosmetic. Fix them and call again."
+  },
+  {
+    "case": "page too large",
+    "tool": "issue_search",
+    "arguments": {
+      "limit": 500
+    },
+    "is_error": true,
+    "message": "Invalid arguments. limit: 500 is greater than the maximum of 20. Page size from 1 to 20. Default 5. Fix them and call again."
+  },
+  {
+    "case": "missing idempotency key",
+    "tool": "issue_comment",
+    "arguments": {
+      "id": "BUG-101",
+      "body": "Still broken."
+    },
+    "is_error": true,
+    "message": "Invalid arguments. arguments: 'idempotency_key' is a required property. Fix them and call again."
+  },
+  {
+    "case": "extra argument",
+    "tool": "issue_get",
+    "arguments": {
+      "id": "BUG-101",
+      "verbose": true
+    },
+    "is_error": true,
+    "message": "Invalid arguments. arguments: Additional properties are not allowed ('verbose' was unexpected). Fix them and call again."
+  },
+  {
+    "case": "unknown tool",
+    "tool": "issue_close",
+    "arguments": {
+      "id": "BUG-101"
+    },
+    "is_error": true,
+    "message": "Unknown tool 'issue_close'. Available tools: issue_search, issue_get, issue_create, issue_comment, issue_set_status, issue_delete."
+  },
+  {
+    "case": "no-op change",
+    "tool": "issue_set_status",
+    "arguments": {
+      "id": "BUG-107",
+      "status": "resolved",
+      "idempotency_key": "status-107-a"
+    },
+    "is_error": true,
+    "message": "BUG-107 is already resolved. No change was made."
+  }
+]

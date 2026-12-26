@@ -1,0 +1,97 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 2000,
+    "output_config": {
+      "effort": "low"
+    },
+    "tools": [
+      {
+        "name": "issue_search",
+        "description": "Find issues in the bug tracker. Use it when the user describes issues without giving an id. Returns a short line per issue, one page at a time, with next_cursor when there are more. It does not return descriptions; call issue_get for one issue.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "Words that must all appear in the title or description. Omit to list by filters only."
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "open",
+                "in_progress",
+                "resolved"
+              ],
+              "description": "Workflow status."
+            },
+            "severity": {
+              "type": "string",
+              "enum": [
+                "S1",
+                "S2",
+                "S3"
+              ],
+              "description": "S1 data loss, exposure or a blocked core flow. S2 a broken feature with a workaround. S3 cosmetic."
+            },
+            "component": {
+              "type": "string",
+              "pattern": "^(web|ios|android|api|unknown)/[a-z-]+$",
+              "description": "surface/area, for example web/checkout. Surfaces: web, ios, android, api, unknown."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20,
+              "description": "Page size from 1 to 20. Default 5."
+            },
+            "cursor": {
+              "type": "string",
+              "description": "next_cursor from the previous page of the same search."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "strict": true
+      }
+    ],
+    "tool_choice": {
+      "type": "auto"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the open S1 bugs in web/checkout, two per page."
+      }
+    ]
+  },
+  "response": {
+    "http_status": 400,
+    "type": "error",
+    "error": {
+      "type": "invalid_request_error",
+      "message": "tools.0.custom: For 'integer' type, properties maximum, minimum are not supported"
+    },
+    "request_id": "gen-1798275983-4zzouz8oIlkZF2l3IInG",
+    "metadata": {
+      "raw": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tools.0.custom: For 'integer' type, properties maximum, minimum are not supported\"},\"request_id\":\"req_011CiQ57e9APonUznt9V1zWK\"}",
+      "provider_name": "Anthropic",
+      "is_byok": false,
+      "previous_errors": [
+        {
+          "code": 400,
+          "message": "Provider returned error",
+          "provider_name": "Google",
+          "raw": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tools.0.custom: For 'integer' type, properties maximum, minimum are not supported\"},\"request_id\":\"req_vrtx_011CiQ57XfyXjvqDbUr2dg7G\"}"
+        },
+        {
+          "code": 400,
+          "message": "Provider returned error",
+          "provider_name": "Azure",
+          "raw": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tools.0.custom: For 'integer' type, properties maximum, minimum are not supported\"},\"request_id\":\"req_011CiQ57cnYsHC5QpEGVBuBp\"}"
+        }
+      ]
+    }
+  }
+}

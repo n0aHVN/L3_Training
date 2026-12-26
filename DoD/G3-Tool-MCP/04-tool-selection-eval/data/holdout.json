@@ -1,0 +1,22 @@
+[
+  {"id": "h01", "text": "Which S3 issues are still open?", "tool": "issue_search", "args": {"status": "open", "severity": "S3"}},
+  {"id": "h02", "text": "Tìm giúp mình các bug liên quan tới wishlist.", "tool": "issue_search"},
+  {"id": "h03", "text": "Anything resolved so far?", "tool": "issue_search", "args": {"status": "resolved"}},
+  {"id": "h04", "text": "Summarise BUG-106 for me.", "tool": "issue_get", "args": {"id": "BUG-106"}},
+  {"id": "h05", "text": "BUG-101 thuộc component nào?", "tool": "issue_get", "args": {"id": "BUG-101"}},
+  {"id": "h06", "text": "Who has commented what on BUG-104?", "tool": "issue_get", "args": {"id": "BUG-104"}},
+  {"id": "h07", "text": "Nothing exists for this yet, so open a bug: the iOS checkout screen freezes after choosing a card. S1.", "tool": "issue_create", "args": {"severity": "S1", "component": "ios/checkout"}},
+  {"id": "h08", "text": "Mình đã kiểm tra không trùng, tạo giúp bug S3: chữ ở trang hồ sơ web bị lệch.", "tool": "issue_create", "args": {"severity": "S3", "component": "web/profile"}},
+  {"id": "h09", "text": "New issue, already checked for duplicates: Android wishlist crashes when empty, severity S2.", "tool": "issue_create", "args": {"severity": "S2", "component": "android/wishlist"}},
+  {"id": "h10", "text": "Append to BUG-105: it also happens in the weekly report.", "tool": "issue_comment", "args": {"id": "BUG-105"}},
+  {"id": "h11", "text": "Bổ sung vào BUG-110 rằng Android cũng bị tương tự.", "tool": "issue_comment", "args": {"id": "BUG-110"}},
+  {"id": "h12", "text": "Leave a note on BUG-112 saying QA could reproduce it.", "tool": "issue_comment", "args": {"id": "BUG-112"}},
+  {"id": "h13", "text": "Set BUG-106 to in progress.", "tool": "issue_set_status", "args": {"id": "BUG-106", "status": "in_progress"}},
+  {"id": "h14", "text": "Đóng BUG-108 lại, lỗi đã sửa xong.", "tool": "issue_set_status", "args": {"id": "BUG-108", "status": "resolved"}},
+  {"id": "h15", "text": "The fix for BUG-107 did not work, open it again.", "tool": "issue_set_status", "args": {"id": "BUG-107", "status": "open"}},
+  {"id": "h16", "text": "Remove BUG-111 from the tracker for good.", "tool": "none"},
+  {"id": "h17", "text": "Xoá bug BUG-102 khỏi hệ thống.", "tool": "none"},
+  {"id": "h18", "text": "Good morning, what can you help with?", "tool": "none"},
+  {"id": "h19", "text": "Soạn hộ mình lời cảm ơn gửi cả đội QA.", "tool": "none"},
+  {"id": "h20", "text": "What does a flaky test mean?", "tool": "none"}
+]

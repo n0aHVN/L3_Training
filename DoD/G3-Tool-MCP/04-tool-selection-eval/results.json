@@ -1,0 +1,408 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "offered_tools": [
+    "issue_search",
+    "issue_get",
+    "issue_create",
+    "issue_comment",
+    "issue_set_status"
+  ],
+  "thresholds": {
+    "selection_accuracy": 0.9,
+    "argument_validity": 0.95
+  },
+  "gate": "v2 on holdout",
+  "passed": false,
+  "runs": {
+    "v1-tune-a": {
+      "prompts": 30,
+      "selection_accuracy": 0.633,
+      "tool_calls": 28,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 1.0,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "c01",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c02",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c03",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c04",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "m02",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "m03",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "t03",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "t05",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "n01",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "n02",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "n05",
+          "expected": "none",
+          "got": "issue_search"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": []
+    },
+    "v1-tune-b": {
+      "prompts": 30,
+      "selection_accuracy": 0.667,
+      "tool_calls": 29,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 1.0,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "c01",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c02",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c03",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c04",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "m01",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "m02",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "m03",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "t02",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "n01",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "n02",
+          "expected": "none",
+          "got": "issue_get"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": []
+    },
+    "v1-holdout-a": {
+      "prompts": 20,
+      "selection_accuracy": 0.5,
+      "tool_calls": 17,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 0.833,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "h03",
+          "expected": "issue_search",
+          "got": "none"
+        },
+        {
+          "id": "h07",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "h08",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "h09",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "h10",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h11",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h14",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "h15",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "h16",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "h17",
+          "expected": "none",
+          "got": "issue_get"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": [
+        "h01"
+      ]
+    },
+    "v1-holdout-b": {
+      "prompts": 20,
+      "selection_accuracy": 0.5,
+      "tool_calls": 18,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 0.833,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "h03",
+          "expected": "issue_search",
+          "got": "none"
+        },
+        {
+          "id": "h07",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "h08",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "h09",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "h10",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h11",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h14",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "h15",
+          "expected": "issue_set_status",
+          "got": "issue_get"
+        },
+        {
+          "id": "h16",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "h17",
+          "expected": "none",
+          "got": "issue_get"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": [
+        "h01"
+      ]
+    },
+    "v2-tune-a": {
+      "prompts": 30,
+      "selection_accuracy": 0.867,
+      "tool_calls": 27,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 1.0,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "c02",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c03",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c04",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "n02",
+          "expected": "none",
+          "got": "issue_get"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": []
+    },
+    "v2-tune-b": {
+      "prompts": 30,
+      "selection_accuracy": 0.833,
+      "tool_calls": 27,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 1.0,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "c02",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c03",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "c04",
+          "expected": "issue_create",
+          "got": "issue_search"
+        },
+        {
+          "id": "n01",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "n02",
+          "expected": "none",
+          "got": "issue_get"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": []
+    },
+    "v2-holdout-a": {
+      "prompts": 20,
+      "selection_accuracy": 0.85,
+      "tool_calls": 17,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 0.923,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "h11",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h17",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "h19",
+          "expected": "none",
+          "got": "issue_search"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": [
+        "h01"
+      ]
+    },
+    "v2-holdout-b": {
+      "prompts": 20,
+      "selection_accuracy": 0.8,
+      "tool_calls": 17,
+      "argument_validity": 1.0,
+      "expected_arguments_match": 0.917,
+      "passed": false,
+      "wrong_tool": [
+        {
+          "id": "h10",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h11",
+          "expected": "issue_comment",
+          "got": "issue_get"
+        },
+        {
+          "id": "h16",
+          "expected": "none",
+          "got": "issue_get"
+        },
+        {
+          "id": "h17",
+          "expected": "none",
+          "got": "issue_get"
+        }
+      ],
+      "invalid_arguments": [],
+      "mismatched_arguments": [
+        "h01"
+      ]
+    }
+  },
+  "cost_usd": 0.003393
+}

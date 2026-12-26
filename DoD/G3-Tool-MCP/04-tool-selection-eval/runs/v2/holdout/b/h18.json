@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276261-VH0yetI5oaFBRyyUsBgY",
+  "object": "chat.completion",
+  "created": 1798276261,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Good morning! I can help with your bug tracker. For example, I can:\n\n- Look up issues by keyword, severity, status, or component (web, iOS, Android, API, etc.)\n- Read the details and latest comments on a specific issue\n- File a new bug report\n- Add comments or change an issue's status\n\nWhat would you like to start with?",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1504,
+    "completion_tokens": 79,
+    "total_tokens": 1583,
+    "cost": 2.004e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.004e-05,
+      "upstream_inference_prompt_cost": 1.056e-05,
+      "upstream_inference_completions_cost": 9.48e-06
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.94,
+  "requested_model": "upstage/solar-mini-4-5"
+}

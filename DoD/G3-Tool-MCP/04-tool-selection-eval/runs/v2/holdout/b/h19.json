@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276262-klb7nf5v4e8CT3T3TvAS",
+  "object": "chat.completion",
+  "created": 1798276262,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Mình chưa có công cụ nào để nhắn tin cho người hoặc tạo nội dung email ngoài việc soạn giúp bạn, nên mình có thể viết sẵn một lời cảm ơn cho đội QA để bạn gửi đi. Dưới đây là bản bạn có thể dùng:\n\n---\n\nKính gửi cả đội QA,\n\nMình muốn gửi lời cảm ơn chân thành đến tất cả các bạn. Cảm ơn vì đã tỉ mỉ và kiên nhẫn kiểm thử, nhận diện những lỗi nhỏ trước khi chúng ảnh hưởng đến người dùng, và luôn sẵn sàng chia sẻ thông tin rõ ràng để các bộ phận khác cùng nắm bắt. Sự cẩn thận và tinh thần trách nhiệm của đội đã góp phần lớn vào chất lượng sản phẩm chúng ta đang có hôm nay.\n\nCảm ơn vì mọi công việc thầm lặng mà bạn thực hiện mỗi ngày — nó không luôn nhìn thấy, nhưng chắc chắn được trân trọng.\n\nChúc cả đội một ngày làm việc vui vẻ và nhiều thành công!\n\nTrân trọng,\n[Your name]\n\n---\n\nNếu bạn cho mình biết tên đội, ngữ cảnh cụ thể (dự án, đợt release, nhân sự nào nên được nhắc) hoặc muốn giọng trang trọng/ thân mật hơn, mình có thể chỉnh lại cho phù hợp.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1508,
+    "completion_tokens": 283,
+    "total_tokens": 1791,
+    "cost": 4.464e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.464e-05,
+      "upstream_inference_prompt_cost": 1.068e-05,
+      "upstream_inference_completions_cost": 3.396e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.67,
+  "requested_model": "upstage/solar-mini-4-5"
+}

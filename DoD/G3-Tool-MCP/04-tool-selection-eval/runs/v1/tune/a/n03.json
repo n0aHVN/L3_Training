@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276069-W235knr2sj34vhBvFUwa",
+  "object": "chat.completion",
+  "created": 1798276069,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A bug is something that's supposed to work but doesn't — a defect in existing behavior (e.g. the checkout button doesn't respond). A feature request is a new capability or improvement that doesn't exist yet (e.g. \"add a wishlist to product pages\").\n\nIn practice: if current behavior is unintended and deviates from what users or specs expect, it's a bug; if it's behavior that currently doesn't exist and someone wants it added, it's a feature request. Some ambiguous cases (better error messages, performance tweaks) can lean either way, so severity and impact usually decide the classification.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1423,
+    "completion_tokens": 126,
+    "total_tokens": 1549,
+    "cost": 2.325e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.325e-05,
+      "upstream_inference_prompt_cost": 8.13e-06,
+      "upstream_inference_completions_cost": 1.512e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.13,
+  "requested_model": "upstage/solar-mini-4-5"
+}

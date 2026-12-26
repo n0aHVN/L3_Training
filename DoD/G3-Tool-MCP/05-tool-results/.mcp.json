@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "issues": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": {"ISSUES_SCOPES": "issues:read"}
+    }
+  }
+}

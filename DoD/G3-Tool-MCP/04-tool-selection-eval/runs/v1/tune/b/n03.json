@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276095-hgSRDV72hOg02x8Rqwo1",
+  "object": "chat.completion",
+  "created": 1798276095,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A bug is something that's broken — the software doesn't do what it's supposed to, or does something unintended. A feature request is a new capability or improvement — something the software doesn't do yet, but should.\n\nIn practice, the line can be blurry (is a missing option a bug or a feature?), so it often comes down to whether existing documented/intended behavior is being violated (bug) versus a new behavior being desired (feature).",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1423,
+    "completion_tokens": 92,
+    "total_tokens": 1515,
+    "cost": 1.917e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 1.917e-05,
+      "upstream_inference_prompt_cost": 8.13e-06,
+      "upstream_inference_completions_cost": 1.104e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.88,
+  "requested_model": "upstage/solar-mini-4-5"
+}

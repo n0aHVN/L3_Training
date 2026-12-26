@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276227-nVBZ8obsYr0yYu6hEHsP",
+  "object": "chat.completion",
+  "created": 1798276227,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Mình cần thêm thông tin để viết email này. Hiện mình chưa có vụ việc cụ thể nào: bạn cho mình biết mã vấn đề (ví dụ BUG-123) hoặc mô tả sự cố, ảnh hưởng đến khách nào/thế nào, và bạn muốn giọng văn ra sao (chính thức/ấm áp).\n\nNếu bạn muốn, mình có thể tự tìm trong bug tracker để lấy chi tiết — chỉ cần nói mình tìm theo từ khóa hoặc component.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1511,
+    "completion_tokens": 102,
+    "total_tokens": 1613,
+    "cost": 2.301e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.301e-05,
+      "upstream_inference_prompt_cost": 1.077e-05,
+      "upstream_inference_completions_cost": 1.224e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.76,
+  "requested_model": "upstage/solar-mini-4-5"
+}

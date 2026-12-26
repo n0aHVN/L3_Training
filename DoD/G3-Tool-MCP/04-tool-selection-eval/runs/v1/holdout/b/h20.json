@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276172-M0AB390DkwppFFA3cgAX",
+  "object": "chat.completion",
+  "created": 1798276172,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A flaky test is a test that sometimes passes and sometimes fails on the same code with the same inputs — no actual change in the product, just inconsistent results (e.g. it passes 9 out of 10 runs).\n\nCommon causes:\n\n- **Timing/race conditions** — the test asserts too quickly before async work finishes, or depends on slow network/disk.\n- **Shared state** — tests run in a different order or reuse data, so one run's leftover state affects another.\n- **External dependencies** — third-party APIs, services, or network that are slow or occasionally unavailable.\n- **Non-deterministic data** — randomness, timestamps, ordering, or floating-point precision.\n- **Environment differences** — load, machine speed, or resource limits.\n\nFlaky tests are usually treated as bugs in the test (or in the code they exercise) rather than being \"ignored\" — they erode trust in the suite, since a red build no longer reliably signals a real problem. Typical fixes: add proper waits/synchronization, isolate and reset state, mock or stub external dependencies, seed randomness, and make assertions deterministic. If a test can't be made reliable quickly, some teams quarantine it and track it as an issue rather than letting it silently pass or fail.\n\nIf you'd like, I can look up whether your tracker has any flaky-test issues logged.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1419,
+    "completion_tokens": 278,
+    "total_tokens": 1697,
+    "cost": 4.137e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.137e-05,
+      "upstream_inference_prompt_cost": 8.01e-06,
+      "upstream_inference_completions_cost": 3.336e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 2.2,
+  "requested_model": "upstage/solar-mini-4-5"
+}

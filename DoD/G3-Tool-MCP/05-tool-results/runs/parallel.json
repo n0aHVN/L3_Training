@@ -1,0 +1,171 @@
+{
+  "model": "anthropic/claude-sonnet-5.5",
+  "task": "What are the status and severity of BUG-101, BUG-104 and BUG-999? Look all three up at once.",
+  "responses": [
+    {
+      "id": "msg_011CiQ5B1vvGqPsQ7aYxNkSg",
+      "model": "anthropic/claude-sonnet-5.5",
+      "provider": "Azure",
+      "stop_reason": "tool_use"
+    },
+    {
+      "id": "msg_011CiQ5BJ9ji9SyXWbGAXBoM",
+      "model": "anthropic/claude-sonnet-5.5",
+      "provider": "Anthropic",
+      "stop_reason": "end_turn"
+    }
+  ],
+  "answer": "| Issue | Status | Severity |\n|---|---|---|\n| BUG-101 (Pay button does nothing on web checkout) | open | S1 |\n| BUG-104 (Invoice API returns other companies' invoices) | in_progress | S1 |\n| BUG-999 | Not found | Not found |\n\nBUG-999 doesn't exist. If you have a different id in mind, or a description of the issue, I can search for it.\n\nBUG-104 is a data exposure. The latest comments say a fix is in review, the access logs have been requested, and legal has been informed.",
+  "turns": 2,
+  "calls": [
+    {
+      "tool": "issue_get",
+      "arguments": {
+        "id": "BUG-999"
+      },
+      "rule": "allow",
+      "outcome": "error"
+    },
+    {
+      "tool": "issue_get",
+      "arguments": {
+        "id": "BUG-101"
+      },
+      "rule": "allow",
+      "outcome": "ok"
+    },
+    {
+      "tool": "issue_get",
+      "arguments": {
+        "id": "BUG-104"
+      },
+      "rule": "allow",
+      "outcome": "ok"
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the status and severity of BUG-101, BUG-104 and BUG-999? Look all three up at once."
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01214kSG69oDQ3nPfSi5cyzP",
+          "caller": {
+            "type": "direct"
+          },
+          "name": "issue_get",
+          "input": {
+            "id": "BUG-101"
+          }
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01XCdVqodcAR1mBAMu8shbGU",
+          "caller": {
+            "type": "direct"
+          },
+          "name": "issue_get",
+          "input": {
+            "id": "BUG-104"
+          }
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01EXswGW9YqkRbZorY7s1hY1",
+          "caller": {
+            "type": "direct"
+          },
+          "name": "issue_get",
+          "input": {
+            "id": "BUG-999"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01214kSG69oDQ3nPfSi5cyzP",
+          "content": "{\"id\": \"BUG-101\", \"title\": \"Pay button does nothing on web checkout\", \"status\": \"open\", \"severity\": \"S1\", \"component\": \"web/checkout\", \"description\": \"Since 9am every customer who clicks Pay on the web checkout page sees no response.\", \"comments_total\": 1, \"latest_comments\": [\"Reproduced on Chrome and Edge.\"]}"
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01XCdVqodcAR1mBAMu8shbGU",
+          "content": "{\"id\": \"BUG-104\", \"title\": \"Invoice API returns other companies' invoices\", \"status\": \"in_progress\", \"severity\": \"S1\", \"component\": \"api/invoices\", \"description\": \"Changing the invoice id in the URL returns another company's invoice. The endpoint checks that the caller is signed in but not that the invoice belongs to the caller's company. Reported by two customers. Steps: sign in as a customer of company A, open any invoice, edit the number in the address bar, and the page shows company B's billing name, address, line items and total. The same happens for the PDF download route and for the JSON endpoint used by the mobile apps. Access logs for the last thirty days are being reviewed to see whether anyone walked through the ids, and the legal team has bee... [96 more characters]\", \"comments_total\": 4, \"latest_comments\": [\"Fix in review.\", \"Logs requested.\", \"Legal informed.\"]}"
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01EXswGW9YqkRbZorY7s1hY1",
+          "content": "BUG-999 does not exist. Call issue_search to find the right id.",
+          "is_error": true
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "| Issue | Status | Severity |\n|---|---|---|\n| BUG-101 (Pay button does nothing on web checkout) | open | S1 |\n| BUG-104 (Invoice API returns other companies' invoices) | in_progress | S1 |\n| BUG-999 | Not found | Not found |\n\nBUG-999 doesn't exist. If you have a different id in mind, or a description of the issue, I can search for it.\n\nBUG-104 is a data exposure. The latest comments say a fix is in review, the access logs have been requested, and legal has been informed.",
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "input_tokens": 1003,
+      "output_tokens": 150,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard",
+      "cost": 0.003506,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.003506,
+        "upstream_inference_prompt_cost": 0.002006,
+        "upstream_inference_completions_cost": 0.0015
+      }
+    },
+    {
+      "input_tokens": 1672,
+      "output_tokens": 185,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard",
+      "cost": 0.005194,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.005194,
+        "upstream_inference_prompt_cost": 0.003344,
+        "upstream_inference_completions_cost": 0.00185
+      }
+    }
+  ]
+}

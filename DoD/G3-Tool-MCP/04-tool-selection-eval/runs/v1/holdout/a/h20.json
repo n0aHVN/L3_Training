@@ -1,0 +1,48 @@
+{
+  "id": "gen-1798276150-ih0NwssRL4QMKH4DHv0x",
+  "object": "chat.completion",
+  "created": 1798276150,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A flaky test is a test that passes and fails intermittently, without any change to the code or the test itself. Same setup, same inputs, different outcome on different runs.\n\nCommon causes:\n\n- Timing or race conditions — the test checks something before async work finishes\n- Shared or leftover state between runs (database rows, cached values, global variables)\n- Dependencies on external services or networks that are slow or unavailable\n- Unstable test data (timestamps, random values, ordering assumptions)\n- Resource pressure (slow CI machine causing timeouts)\n\nFlaky tests are worth tracking and fixing rather than re-running until they pass, because they erode trust in the test suite and can mask real failures. In a bug tracker, they're usually filed as their own issue and noted with the conditions under which they fail.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1419,
+    "completion_tokens": 163,
+    "total_tokens": 1582,
+    "cost": 2.757e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.757e-05,
+      "upstream_inference_prompt_cost": 8.01e-06,
+      "upstream_inference_completions_cost": 1.956e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 1.43,
+  "requested_model": "upstage/solar-mini-4-5"
+}

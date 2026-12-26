@@ -1,0 +1,68 @@
+{
+  "id": "gen-1798276056-3IXV4kwvtS5wVOPjVMVo",
+  "object": "chat.completion",
+  "created": 1798276056,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "I'll search for an existing issue first to avoid duplicates.",
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call_be2584814d8b467ea8fb667a",
+            "function": {
+              "name": "issue_search",
+              "arguments": "{\"query\": \"refund 500\"}"
+            }
+          },
+          {
+            "type": "function",
+            "index": 1,
+            "id": "call_3d247eee30884b7cbdf4c80a",
+            "function": {
+              "name": "issue_search",
+              "arguments": "{\"component\": \"api/refund\"}"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1437,
+    "completion_tokens": 62,
+    "total_tokens": 1499,
+    "cost": 1.599e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 1.599e-05,
+      "upstream_inference_prompt_cost": 8.55e-06,
+      "upstream_inference_completions_cost": 7.44e-06
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.9,
+  "requested_model": "upstage/solar-mini-4-5"
+}

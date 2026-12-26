@@ -1,0 +1,110 @@
+{
+  "toolsets": {
+    "read": {
+      "tools": [
+        "issue_search",
+        "issue_get"
+      ],
+      "writes": []
+    },
+    "triage": {
+      "tools": [
+        "issue_search",
+        "issue_get",
+        "issue_create",
+        "issue_comment",
+        "issue_set_status"
+      ],
+      "writes": [
+        "issue_create",
+        "issue_comment",
+        "issue_set_status"
+      ]
+    }
+  },
+  "never_offered": [
+    "issue_delete"
+  ],
+  "page_1": {
+    "total_matches": 9,
+    "issues": [
+      {
+        "id": "BUG-101",
+        "title": "Pay button does nothing on web checkout",
+        "status": "open",
+        "severity": "S1",
+        "component": "web/checkout"
+      },
+      {
+        "id": "BUG-102",
+        "title": "Avatar overlaps the name on the iOS profile screen",
+        "status": "open",
+        "severity": "S3",
+        "component": "ios/profile"
+      },
+      {
+        "id": "BUG-105",
+        "title": "Monthly report shows last year's totals",
+        "status": "open",
+        "severity": "S2",
+        "component": "web/reports"
+      }
+    ],
+    "next_cursor": "BUG-105"
+  },
+  "page_2": {
+    "total_matches": 9,
+    "issues": [
+      {
+        "id": "BUG-106",
+        "title": "Order history loses cancelled orders",
+        "status": "open",
+        "severity": "S1",
+        "component": "api/orders"
+      },
+      {
+        "id": "BUG-108",
+        "title": "Push notifications missing on Android 14",
+        "status": "open",
+        "severity": "S2",
+        "component": "android/notifications"
+      },
+      {
+        "id": "BUG-109",
+        "title": "CSV export drops the last row",
+        "status": "open",
+        "severity": "S2",
+        "component": "unknown/export"
+      }
+    ],
+    "next_cursor": "BUG-109"
+  },
+  "long_issue": {
+    "id": "BUG-104",
+    "title": "Invoice API returns other companies' invoices",
+    "status": "in_progress",
+    "severity": "S1",
+    "component": "api/invoices",
+    "description": "Changing the invoice id in the URL returns another company's invoice. The endpoint checks that the caller is signed in but not that the invoice belongs to the caller's company. Reported by two customers. Steps: sign in as a customer of company A, open any invoice, edit the number in the address bar, and the page shows company B's billing name, address, line items and total. The same happens for the PDF download route and for the JSON endpoint used by the mobile apps. Access logs for the last thirty days are being reviewed to see whether anyone walked through the ids, and the legal team has bee... [96 more characters]",
+    "comments_total": 4,
+    "latest_comments": [
+      "Fix in review.",
+      "Logs requested.",
+      "Legal informed."
+    ]
+  },
+  "write": {
+    "id": "BUG-101",
+    "comments_total": 2
+  },
+  "same_write_retried": {
+    "id": "BUG-101",
+    "comments_total": 2,
+    "replayed": true
+  },
+  "same_key_other_text": "idempotency_key comment-101-a was already used with other arguments. Use a new key for a new change.",
+  "comments_after": [
+    "Reproduced on Chrome and Edge.",
+    "Safari is affected too."
+  ]
+}

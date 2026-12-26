@@ -1,0 +1,68 @@
+{
+  "id": "gen-1798276162-vZcEyAvHYGWl1CeL1mHO",
+  "object": "chat.completion",
+  "created": 1798276162,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "I'll search for any existing issue about this before filing.",
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call_51331593f86f4f05815acdb5",
+            "function": {
+              "name": "issue_search",
+              "arguments": "{\"component\": \"android/wishlist\", \"query\": \"wishlist crash empty\"}"
+            }
+          },
+          {
+            "type": "function",
+            "index": 1,
+            "id": "call_e84a38e86a3c4e62a035d365",
+            "function": {
+              "name": "issue_search",
+              "arguments": "{\"query\": \"wishlist crashes when empty\"}"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1430,
+    "completion_tokens": 78,
+    "total_tokens": 1508,
+    "cost": 1.77e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 1.77e-05,
+      "upstream_inference_prompt_cost": 8.34e-06,
+      "upstream_inference_completions_cost": 9.36e-06
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.82,
+  "requested_model": "upstage/solar-mini-4-5"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gen-1798276236-kILgIX6QC2ZLs6qu0bv5",
+  "object": "chat.completion",
+  "created": 1798276236,
+  "model": "upstage/solar-mini-4-5",
+  "provider": "Upstage",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call_2a0d9d6e2a41426ebd06268b",
+            "function": {
+              "name": "issue_create",
+              "arguments": "{\"title\": \"Android wishlist crashes when empty\", \"description\": \"Android: wishlist crashes when the wishlist is empty. Reported as a new issue; duplicate search already performed. Severity S2 (broken feature with a workaround).\", \"idempotency_key\": \"android-wishlist-empty-crash\", \"severity\": \"S2\", \"component\": \"android/wishlist\"}"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 124,
+    "total_tokens": 1638,
+    "cost": 2.574e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 2.574e-05,
+      "upstream_inference_prompt_cost": 1.086e-05,
+      "upstream_inference_completions_cost": 1.488e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_s": 0.75,
+  "requested_model": "upstage/solar-mini-4-5"
+}
