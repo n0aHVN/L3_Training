@@ -1,9 +1,9 @@
 ---
 name: add-eval-case
-description: Add a labelled case to the evaluation set.
+description: Adds one labelled case to the fixed evaluation set (evaluation/cases/email.json, route.json, question.json) - drafts the JSON, checks it against the loader rules and appends it with a script. Use when the user wants to add or write an eval case, a test email, a routing example or a question with its expected label, in English or Vietnamese (thêm ca đánh giá, thêm case kiểm thử có nhãn), or hands over a draft case to add. Not for unit or integration tests, running the evaluation, changing Java code or Jira tickets.
 metadata:
   owner: n0aHVN
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Add an evaluation case
