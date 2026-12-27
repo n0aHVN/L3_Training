@@ -7,9 +7,11 @@ MCP server nhỏ cho Mock Project (thư và lịch, dữ liệu giả), viết b
 | Đề yêu cầu | Ở đâu |
 |---|---|
 | MCP server | [server.py](server.py), cấu hình [.mcp.json](.mcp.json) |
-| Client gọi được server | [client.py](client.py) → [runs/client_output.txt](runs/client_output.txt) |
+| Client gọi được server | [client.py](client.py) → [runs/client_output.txt](runs/client_output.txt), ảnh chụp ở dưới |
 | Thông điệp JSON-RPC thô | [runs/stdio_jsonrpc.jsonl](runs/stdio_jsonrpc.jsonl) |
 | Vì sao chọn stdio | Mục dưới |
+
+![Client gọi MCP server qua stdio: liệt kê tools, resources, prompts và gọi tool, có một lần lỗi](evidence.png)
 
 ## Host, client, server
 
