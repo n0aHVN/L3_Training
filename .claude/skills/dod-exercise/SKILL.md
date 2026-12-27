@@ -30,7 +30,7 @@ List the items that need real measurements. If they need a model, ask which mode
 ## 3. Build the evidence
 
 - Folder: `DoD/G<number>-<Name>/<two digits>-<slug>/`, one per item, each with a `README.md` in Vietnamese: evidence links, result, how it was checked, what is missing.
-- Shared code, prompts and data sit next to the item folders. `DoD/G1-Prompt` is the reference example.
+- Graders open only the item's folder link, so each folder holds its own prompts, data, code, outputs, results and tests, and nothing links or imports outside it. Every number quoted in the folder's README or in the page note comes from a file inside that folder. Copy shared files into each folder that needs them, and test every folder on its own. `DoD/G1-Prompt` is the reference example.
 - Freeze datasets and expected answers before any model run. If a scorer changes later, say so in the README.
 - For a model run, give each subagent one prompt file and one output file, then check its transcript for other files it opened.
 - If a provider refuses a run, record it as not measured. Do not reword the prompt to get around the refusal.
