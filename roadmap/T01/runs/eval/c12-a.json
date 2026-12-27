@@ -1,0 +1,18 @@
+{
+  "request": "Lịch ngày mai thế nào?",
+  "calls": [
+    {
+      "name": "list_events",
+      "input": {
+        "date": "2026-12-27"
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 800,
+    "output_tokens": 104,
+    "reasoning_tokens": 51,
+    "cost_credits": 0.000132
+  }
+}

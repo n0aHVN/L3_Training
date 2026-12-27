@@ -1,0 +1,48 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "task": "Thêm vào lịch: gặp Hoa lúc 10:00 ngày 30/12.",
+  "steps": [
+    {
+      "turn": 1,
+      "tool_use": {
+        "type": "tool_use",
+        "id": "toolu_01HMTM4E6SE3XNhUMYjZWLus",
+        "name": "create_event",
+        "input": {
+          "title": "Gặp Hoa",
+          "date": "2026-12-30",
+          "start": "10:00"
+        }
+      },
+      "tool_result": {
+        "type": "tool_result",
+        "tool_use_id": "toolu_01HMTM4E6SE3XNhUMYjZWLus",
+        "content": "The user did not approve create_event. Do not retry.",
+        "is_error": true
+      }
+    }
+  ],
+  "answer": "Tôi chưa thêm được sự kiện \"Gặp Hoa\" lúc 10:00 ngày 30/12/2026 vào lịch. Hệ thống báo rằng việc tạo sự kiện chưa được bạn phê duyệt, nên tôi không thử lại.\n\nNếu bạn muốn tôi thêm sự kiện này, hãy xác nhận lại để tôi thực hiện.",
+  "usage": [
+    {
+      "input_tokens": 1120,
+      "output_tokens": 198,
+      "reasoning_tokens": 94,
+      "cost_credits": 0.000211
+    },
+    {
+      "input_tokens": 1345,
+      "output_tokens": 177,
+      "reasoning_tokens": 34,
+      "cost_credits": 0.000223
+    }
+  ],
+  "audit": [
+    {
+      "tool": "create_event",
+      "rule": "ask",
+      "sent_to_server": false,
+      "is_error": true
+    }
+  ]
+}

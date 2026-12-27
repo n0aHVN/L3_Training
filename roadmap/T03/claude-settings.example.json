@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__mock-mail__search_emails",
+      "mcp__mock-mail__get_email",
+      "mcp__mock-mail__list_events"
+    ],
+    "ask": [
+      "mcp__mock-mail__create_event"
+    ],
+    "deny": [
+      "mcp__mock-mail__delete_event"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "runs": 40,
+  "threshold": 0.9,
+  "selection": 0.975,
+  "arguments_valid": 1.0,
+  "exact": 0.975,
+  "met": true,
+  "cost_usd": 0.00564,
+  "misses": [
+    "c01-a"
+  ]
+}

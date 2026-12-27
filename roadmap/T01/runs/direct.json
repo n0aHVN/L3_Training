@@ -1,0 +1,43 @@
+[
+  {
+    "tool": "list_events",
+    "input": {
+      "date": "2026-12-28"
+    },
+    "content": "{\"date\": \"2026-12-28\", \"events\": [{\"id\": \"calendar:e1\", \"title\": \"Alpha review\", \"date\": \"2026-12-28\", \"start\": \"10:30\", \"end\": \"11:30\"}, {\"id\": \"calendar:e3\", \"title\": \"Lunch with Hoa\", \"date\": \"2026-12-28\", \"start\": \"12:00\", \"end\": \"13:00\"}]}",
+    "is_error": false
+  },
+  {
+    "tool": "list_events",
+    "input": {
+      "date": "28/12"
+    },
+    "content": "Invalid call. date: '28/12' does not match '^\\\\d{4}-\\\\d\\\\d-\\\\d\\\\d$'",
+    "is_error": true
+  },
+  {
+    "tool": "search_emails",
+    "input": {
+      "query": "Lan",
+      "limit": 500
+    },
+    "content": "Invalid call. limit: 500 is greater than the maximum of 10",
+    "is_error": true
+  },
+  {
+    "tool": "get_email",
+    "input": {
+      "id": "gmail:zz9"
+    },
+    "content": "No email has the id gmail:zz9. Call search_emails to get real ids.",
+    "is_error": true
+  },
+  {
+    "tool": "delete_email",
+    "input": {
+      "id": "gmail:a1"
+    },
+    "content": "Invalid call. unknown tool delete_email; the tools are search_emails, get_email, list_events",
+    "is_error": true
+  }
+]

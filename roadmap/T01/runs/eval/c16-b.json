@@ -1,0 +1,11 @@
+{
+  "request": "What is 17 times 3?",
+  "calls": [],
+  "text": "17 times 3 is 51.",
+  "usage": {
+    "input_tokens": 795,
+    "output_tokens": 12,
+    "reasoning_tokens": 0,
+    "cost_credits": 8.55e-05
+  }
+}

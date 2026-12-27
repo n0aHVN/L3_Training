@@ -1,0 +1,19 @@
+{
+  "request": "Email nào là của Minh?",
+  "calls": [
+    {
+      "name": "search_emails",
+      "input": {
+        "query": "Minh",
+        "limit": 10
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 796,
+    "output_tokens": 112,
+    "reasoning_tokens": 39,
+    "cost_credits": 0.0001356
+  }
+}

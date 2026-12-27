@@ -1,0 +1,11 @@
+{
+  "request": "Cảm ơn nhé, vậy là đủ rồi.",
+  "calls": [],
+  "text": "Không có gì. Khi cần tìm email hoặc xem lịch, bạn cứ nhắn lại nhé.",
+  "usage": {
+    "input_tokens": 808,
+    "output_tokens": 85,
+    "reasoning_tokens": 42,
+    "cost_credits": 0.0001233
+  }
+}

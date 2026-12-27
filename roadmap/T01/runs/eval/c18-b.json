@@ -1,0 +1,11 @@
+{
+  "request": "Explain the difference between stdio and HTTP.",
+  "calls": [],
+  "text": "**stdio** and **HTTP** are two ways a program can send messages to another program.\n\n**stdio (standard input/output)**\n- The two programs communicate through the standard input and output streams of a process. The client launches the server as a child process, writes requests to its stdin, and reads responses from its stdout.\n- It runs only on the same machine, and the client typically owns the server's lifecycle: it starts and stops it.\n- There is no network layer, no ports, and no authentication, because access is controlled by the operating system and the parent process.\n- It's simple and low-latency, which makes it a common choice for local tools, such as editor plugins or local MCP servers.\n\n**HTTP (Hypertext Transfer Protocol)**\n- Communication happens over a network connection, using requests and responses to a URL, often on a port.\n- The server runs independently, and many clients can connect to it, including ones on other machines.\n- It has standard features for security (TLS, authentication headers, OAuth), caching, load balancing, and firewall traversal.\n- It adds more overhead, including connection setup and HTTP framing, and requires you to manage ports, hosting, and access control.\n\n**Quick comparison**\n\n| | stdio | HTTP |\n|---|---|---|\n| Scope | Same machine | Local or remote |\n| Server lifecycle | Launched by client | Runs independently |\n| Clients | Usually one | Many |\n| Security | OS process boundary | Network security measures you configure |\n| Setup | Minimal | Ports, hosting, auth |\n\n**In the context of MCP (Model Context Protocol)**, stdio is used for local servers that a host app spawns, while HTTP (often with Server-Sent Events or streamable HTTP) is used for servers that run remotely or serve several clients.",
+  "usage": {
+    "input_tokens": 802,
+    "output_tokens": 640,
+    "reasoning_tokens": 68,
+    "cost_credits": 0.0004002
+  }
+}

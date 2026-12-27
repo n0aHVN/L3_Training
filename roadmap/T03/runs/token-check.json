@@ -1,0 +1,15 @@
+{
+  "files_written_this_run": [
+    "model-delete.json",
+    "model-create.json",
+    "model-injection.json",
+    "server-refusal.json"
+  ],
+  "files_searched": [
+    "model-create.json",
+    "model-delete.json",
+    "model-injection.json",
+    "server-refusal.json"
+  ],
+  "files_containing_this_runs_token": []
+}

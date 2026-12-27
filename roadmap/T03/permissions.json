@@ -1,0 +1,6 @@
+{
+  "server_scopes": "mail:read calendar:read calendar:write",
+  "deny": ["delete_event"],
+  "ask": ["create_event"],
+  "allow": ["search_emails", "get_email", "list_events"]
+}

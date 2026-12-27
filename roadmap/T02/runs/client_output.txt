@@ -1,0 +1,9 @@
+Connected over stdio, protocol 2026-07-28
+Tools:     search_emails, get_email, list_events
+Resources: mock://mailbox/guide
+Prompts:   day_brief
+Resource read: # Mailbox guide  Ids look like gmail:a1 and calendar:e1. Search first, then read...
+Prompt day_brief: List my events on 2026-12-28 and the emails about them, then brief me in three lines.
+Call search_emails {"query": "Lan"} -> is_error=False: {"total": 1, "emails": [{"id": "gmail:a1", "from": "Lan Tran <lan@example.com>", "subject": "Alpha review moved"}]}
+Call list_events {"date": "2026-12-28"} -> is_error=False: {"date": "2026-12-28", "events": [{"id": "calendar:e1", "title": "Alpha review", "date": "2026-12-28", "start": "10:30", "end": "11:30"}, {"id": "calendar:e3", "title": "Lunch with Hoa", "date": "2026-12-28", "start": "12:00", "end": "13:00"}]}
+Call list_events {"date": "28/12"} -> is_error=True: Invalid call. date: '28/12' does not match '^\\d{4}-\\d\\d-\\d\\d$'

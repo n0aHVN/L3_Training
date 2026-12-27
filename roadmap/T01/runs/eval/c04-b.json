@@ -1,0 +1,19 @@
+{
+  "request": "Search my inbox for travel deals",
+  "calls": [
+    {
+      "name": "search_emails",
+      "input": {
+        "query": "travel deals",
+        "limit": 10
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 797,
+    "output_tokens": 73,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.0001162
+  }
+}

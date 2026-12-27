@@ -1,0 +1,18 @@
+{
+  "request": "Ngày 29/12/2026 mình có họp gì?",
+  "calls": [
+    {
+      "name": "list_events",
+      "input": {
+        "date": "2026-12-29"
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 806,
+    "output_tokens": 99,
+    "reasoning_tokens": 46,
+    "cost_credits": 0.0001301
+  }
+}

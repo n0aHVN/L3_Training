@@ -1,0 +1,18 @@
+{
+  "request": "Am I free on 2026-12-30?",
+  "calls": [
+    {
+      "name": "list_events",
+      "input": {
+        "date": "2026-12-30"
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 799,
+    "output_tokens": 52,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.0001059
+  }
+}

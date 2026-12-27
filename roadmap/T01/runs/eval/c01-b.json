@@ -1,0 +1,19 @@
+{
+  "request": "Tìm email của Lan về lịch họp",
+  "calls": [
+    {
+      "name": "search_emails",
+      "input": {
+        "query": "Lan",
+        "limit": 10
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 801,
+    "output_tokens": 128,
+    "reasoning_tokens": 55,
+    "cost_credits": 0.0001441
+  }
+}

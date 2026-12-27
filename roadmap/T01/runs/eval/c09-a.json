@@ -1,0 +1,18 @@
+{
+  "request": "What is on my calendar on 28 December 2026?",
+  "calls": [
+    {
+      "name": "list_events",
+      "input": {
+        "date": "2026-12-28"
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 802,
+    "output_tokens": 52,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.0001062
+  }
+}

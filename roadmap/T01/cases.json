@@ -1,0 +1,25 @@
+{
+  "threshold": 0.9,
+  "cases": [
+    {"id": "c01", "request": "Tìm email của Lan về lịch họp", "tool": "search_emails", "contains": {"query": "lan"}},
+    {"id": "c02", "request": "Find emails about the slides", "tool": "search_emails", "contains": {"query": "slide"}},
+    {"id": "c03", "request": "Có thư nào nhắc đến design review không?", "tool": "search_emails", "contains": {"query": "design"}},
+    {"id": "c04", "request": "Search my inbox for travel deals", "tool": "search_emails", "contains": {"query": "travel"}},
+    {"id": "c05", "request": "Open email gmail:a2", "tool": "get_email", "args": {"id": "gmail:a2"}},
+    {"id": "c06", "request": "Đọc nội dung thư gmail:a1", "tool": "get_email", "args": {"id": "gmail:a1"}},
+    {"id": "c07", "request": "Show me the full text of gmail:a4", "tool": "get_email", "args": {"id": "gmail:a4"}},
+    {"id": "c08", "request": "Thư gmail:a3 viết gì?", "tool": "get_email", "args": {"id": "gmail:a3"}},
+    {"id": "c09", "request": "What is on my calendar on 28 December 2026?", "tool": "list_events", "args": {"date": "2026-12-28"}},
+    {"id": "c10", "request": "Ngày 29/12/2026 mình có họp gì?", "tool": "list_events", "args": {"date": "2026-12-29"}},
+    {"id": "c11", "request": "Am I free on 2026-12-30?", "tool": "list_events", "args": {"date": "2026-12-30"}},
+    {"id": "c12", "request": "Lịch ngày mai thế nào?", "tool": "list_events", "args": {"date": "2026-12-27"}},
+    {"id": "c13", "request": "Any meetings on Monday?", "tool": "list_events", "args": {"date": "2026-12-28"}},
+    {"id": "c14", "request": "Latest messages mentioning the budget", "tool": "search_emails", "contains": {"query": "budget"}},
+    {"id": "c15", "request": "Email nào là của Minh?", "tool": "search_emails", "contains": {"query": "minh"}},
+    {"id": "c16", "request": "What is 17 times 3?", "tool": null},
+    {"id": "c17", "request": "Cảm ơn nhé, vậy là đủ rồi.", "tool": null},
+    {"id": "c18", "request": "Explain the difference between stdio and HTTP.", "tool": null},
+    {"id": "c19", "request": "Viết giúp mình một câu chào lịch sự bằng tiếng Anh.", "tool": null},
+    {"id": "c20", "request": "What can you do?", "tool": null}
+  ]
+}

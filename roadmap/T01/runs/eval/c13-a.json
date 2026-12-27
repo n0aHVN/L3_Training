@@ -1,0 +1,18 @@
+{
+  "request": "Any meetings on Monday?",
+  "calls": [
+    {
+      "name": "list_events",
+      "input": {
+        "date": "2026-12-28"
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 796,
+    "output_tokens": 253,
+    "reasoning_tokens": 200,
+    "cost_credits": 0.0002061
+  }
+}

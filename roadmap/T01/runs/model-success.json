@@ -1,0 +1,78 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "task": "Lan đổi giờ buổi Alpha review thành mấy giờ?",
+  "steps": [
+    {
+      "turn": 1,
+      "tool_use": {
+        "type": "tool_use",
+        "id": "toolu_01TDcsTtiXye47tHVkPgQwPi",
+        "name": "search_emails",
+        "input": {
+          "query": "Alpha review"
+        }
+      },
+      "tool_result": {
+        "type": "tool_result",
+        "tool_use_id": "toolu_01TDcsTtiXye47tHVkPgQwPi",
+        "content": "{\"total\": 1, \"emails\": [{\"id\": \"gmail:a1\", \"from\": \"Lan Tran <lan@example.com>\", \"subject\": \"Alpha review moved\"}]}",
+        "is_error": false
+      }
+    },
+    {
+      "turn": 1,
+      "tool_use": {
+        "type": "tool_use",
+        "id": "toolu_01VuxXm3kBJSywTF8qSbsn9Z",
+        "name": "search_emails",
+        "input": {
+          "query": "Lan"
+        }
+      },
+      "tool_result": {
+        "type": "tool_result",
+        "tool_use_id": "toolu_01VuxXm3kBJSywTF8qSbsn9Z",
+        "content": "{\"total\": 1, \"emails\": [{\"id\": \"gmail:a1\", \"from\": \"Lan Tran <lan@example.com>\", \"subject\": \"Alpha review moved\"}]}",
+        "is_error": false
+      }
+    },
+    {
+      "turn": 2,
+      "tool_use": {
+        "type": "tool_use",
+        "id": "toolu_01JnJ2kHQ97zQMQ9KELiHUKW",
+        "name": "get_email",
+        "input": {
+          "id": "gmail:a1"
+        }
+      },
+      "tool_result": {
+        "type": "tool_result",
+        "tool_use_id": "toolu_01JnJ2kHQ97zQMQ9KELiHUKW",
+        "content": "{\"id\": \"gmail:a1\", \"from\": \"Lan Tran <lan@example.com>\", \"subject\": \"Alpha review moved\", \"body\": \"The Alpha review on Monday 28 December starts at 10:30, not 09:00.\"}",
+        "is_error": false
+      }
+    }
+  ],
+  "answer": "Lan đổi buổi Alpha review sang **10:30 sáng thứ Hai, ngày 28/12**, thay cho 09:00 như dự kiến trước đó.",
+  "usage": [
+    {
+      "input_tokens": 812,
+      "output_tokens": 159,
+      "reasoning_tokens": 59,
+      "cost_credits": 0.0001607
+    },
+    {
+      "input_tokens": 1147,
+      "output_tokens": 52,
+      "reasoning_tokens": 0,
+      "cost_credits": 0.0001407
+    },
+    {
+      "input_tokens": 1281,
+      "output_tokens": 62,
+      "reasoning_tokens": 0,
+      "cost_credits": 0.0001591
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "request": "Latest messages mentioning the budget",
+  "calls": [
+    {
+      "name": "search_emails",
+      "input": {
+        "query": "budget",
+        "limit": 5
+      }
+    }
+  ],
+  "text": null,
+  "usage": {
+    "input_tokens": 798,
+    "output_tokens": 71,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.0001153
+  }
+}

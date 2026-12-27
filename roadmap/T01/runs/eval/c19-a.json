@@ -1,0 +1,11 @@
+{
+  "request": "Viết giúp mình một câu chào lịch sự bằng tiếng Anh.",
+  "calls": [],
+  "text": "Bạn có thể dùng một trong các câu sau:\n\n- **Good morning, I hope you're doing well.** (Chào buổi sáng, hy vọng bạn vẫn khỏe.)\n- **Hello, I hope you're having a great day.** (Xin chào, hy vọng bạn đang có một ngày tốt lành.)\n- **Dear [Name], I hope this message finds you well.** (Kính gửi [Tên], hy vọng bạn vẫn khỏe khi nhận được tin nhắn này.)\n\nNếu bạn cho mình biết người nhận là ai và bạn muốn chào trong email hay trong cuộc trò chuyện, mình sẽ chọn câu phù hợp hơn.",
+  "usage": {
+    "input_tokens": 815,
+    "output_tokens": 294,
+    "reasoning_tokens": 47,
+    "cost_credits": 0.0002285
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "request": "What can you do?",
+  "calls": [],
+  "text": "I can help with your email and calendar. Here's what I can do:\n\n- **Search emails** by sender, subject, or body text. I can match a name, a word, or a short phrase, and return the sender, subject, and id for each match.\n- **Read a specific email** in full once I have its id, including the body.\n- **List calendar events** for a given date, earliest first.\n\nI can't send, reply to, delete, or move emails, and I can't create, edit, or cancel calendar events. I also only see what these tools return, so I can't check anything outside your email and calendar.\n\nIf you tell me what you're looking for, such as an email from someone, a topic, or events on a particular day, I can start there. Today is December 26, 2026.",
+  "usage": {
+    "input_tokens": 791,
+    "output_tokens": 223,
+    "reasoning_tokens": 0,
+    "cost_credits": 0.0001906
+  }
+}

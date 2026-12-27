@@ -1,0 +1,6 @@
+{
+  "called": "delete_event, without the host",
+  "server_scopes": "mail:read calendar:read calendar:write",
+  "content": "Refused by the server: delete_event needs the scope calendar:delete. Do not retry.",
+  "is_error": true
+}
