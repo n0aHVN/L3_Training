@@ -1,0 +1,11 @@
+{"event": "start", "model": "upstage/solar-mini-4-5", "limits": {"max_turns": 12, "token_budget": 20000}}
+{"event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 139}
+{"event": "check", "turn": 1, "passed": false, "detail": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 369}
+{"event": "check", "turn": 2, "passed": false, "detail": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}
+{"event": "model", "turn": 3, "stop_reason": "end_turn", "tokens_used": 703}
+{"event": "check", "turn": 3, "passed": false, "detail": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}
+{"event": "model", "turn": 4, "stop_reason": "end_turn", "tokens_used": 1127}
+{"event": "check", "turn": 4, "passed": false, "detail": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}
+{"event": "stop", "status": "check_failed_needs_human", "turns": 4, "tokens": 1127, "seconds": 2.7, "text": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}
+{"event": "escalate", "reason": "check_failed_needs_human", "detail": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}

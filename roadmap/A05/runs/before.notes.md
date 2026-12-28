@@ -1,4 +1,0 @@
-- auth.log: auth: Không có lỗi. 40 dòng đều INFO, các request 1000-1039 xử lý thành công, thời gian 20-26 ms.
-- cart.log: cart: Không có lỗi. 40 dòng đều INFO, các request 1000-1039 xử lý thành công, thời gian 20-26 ms.
-- payment.log: payment: LỖI. Có 1 dòng ERROR lúc 10:23:00: "database connection pool exhausted (size=5)" - connection pool cạn kiệt (giới hạn 5 kết nối). Các request khác vẫn INFO, thành công.
-- mail.log: mail: Không có lỗi. 40 dòng đều INFO, các request 1000-1039 xử lý thành công, thời gian 20-26 ms.

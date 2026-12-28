@@ -4,10 +4,9 @@ import sys
 from pathlib import Path
 
 from agent import run_agent
-from api import make_call
+from api import make_call, model_name
 
 # Settings: the model and the two versions of the task.
-MODEL = "anthropic/claude-haiku-5.5"
 TASK = "CI đang đỏ. Đọc ci.log, mở file lỗi, sửa bằng write_file rồi nói nguyên nhân trong một câu."
 EXPLAIN_ONLY = "CI đang đỏ. Đọc ci.log, mở file lỗi rồi chỉ nói nguyên nhân, chưa sửa."
 # The small broken project, kept in memory.
@@ -28,9 +27,13 @@ RUNS = {
     "gate_retry": {},  # asked only to explain: the check fails and the loop goes on
     "turn_limit": {"max_turns": 1},
     "token_limit": {"token_budget": 100},
-    "time_limit": {"deadline_s": 1.5},
+    "time_limit": {"deadline_s": 0.2},
     "max_tokens": {"max_output": 5},
+    "no_progress": {"max_turns": 8},  # asked to read the same file again and again
+    "fix_rounds": {"max_turns": 12, "token_budget": 20000},  # a check that can never pass
 }
+TALK = "Vì sao total([1, 2, 3]) có thể trả về 3? Trả lời một câu."
+REPEAT = "Đọc ci.log bằng read_file. Sau đó đọc lại đúng file đó thêm bốn lần nữa để chắc chắn. Chưa sửa gì."
 
 
 # Execute a tool call: any known file can be read, only total.py can be written.
@@ -50,6 +53,13 @@ def make_run_tool(files: dict):
 
 
 # Run the failing test again on the current file.
+# The escalate-to-human path: one line per run that the loop could not finish alone.
+def ask_person(result: dict) -> None:
+    record = {"needs": "a person", "status": result["status"], "detail": result["text"][:300]}
+    with (Path(__file__).resolve().parent / "runs" / "escalations.jsonl").open("a", encoding="utf-8") as f:
+        f.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+
 def run_test(files: dict) -> str | None:
     """The completion gate: the failing test again. None means it passes."""
     scope: dict = {"__builtins__": {"sum": sum}}  # the model may have written this file
@@ -66,13 +76,18 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     out = Path(__file__).resolve().parent / "runs"
     out.mkdir(exist_ok=True)
-    call = make_call()
+    call, model = make_call(), model_name()
+    (out / "escalations.jsonl").unlink(missing_ok=True)
     for name, limits in RUNS.items():
-        events = [{"event": "start", "model": MODEL, "limits": limits}]
+        events = [{"event": "start", "model": model, "limits": limits}]
         files = dict(FILES)
-        task = EXPLAIN_ONLY if name == "gate_retry" else TASK
-        result = run_agent(call, MODEL, task, TOOLS, make_run_tool(files), check=lambda: run_test(files),
-                           log=events.append, **limits)
+        task = {"gate_retry": EXPLAIN_ONLY, "no_progress": REPEAT, "fix_rounds": TALK}.get(name, TASK)
+        tools = [] if name == "fix_rounds" else TOOLS  # no tools: the model can only answer again
+        # "fix_rounds" uses a check that always fails, to show that the loop gives up after three rounds.
+        check = (lambda: "test_total vẫn fail (cổng giả lập, không bao giờ đạt)") if name == "fix_rounds" else (
+            lambda: run_test(files))
+        result = run_agent(call, model, task, tools, make_run_tool(files), check=check,
+                           log=events.append, escalate=ask_person, **limits)
         (out / f"{name}.jsonl").write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in events),
                                            encoding="utf-8", newline="\n")
         print(f"{name:12} {result['status']:24} turns={result['turns']} tokens={result['tokens']} "

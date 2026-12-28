@@ -1,20 +1,30 @@
-"""A bounded agent loop: turn, token and time limits, and one explicit status for every stop reason."""
+"""A bounded agent loop: limits, a no-progress stop, at most three fix rounds, and a path to a person."""
+import json
 import time
+
+# Statuses that the loop cannot solve alone: a person has to look.
+NEEDS_HUMAN = {"refused_needs_human", "no_progress_needs_human", "check_failed_needs_human"}
 
 
 def run_agent(call, model, task, tools, run_tool, *, max_turns=8, token_budget=6000, deadline_s=60,
               max_output=500, check=None, system=None, trim=lambda messages: messages, extra=None,
-              log=lambda event: None, clock=time.monotonic):
+              log=lambda event: None, clock=time.monotonic,
+              repeat_limit=3, max_reflections=3, escalate=lambda result: None):
     """call(body, timeout) sends one Messages API request. Returns {status, turns, tokens, seconds, text}."""
     # The conversation starts with only the task.
     messages = [{"role": "user", "content": task}]
     start, used, turns, text = clock(), 0, 0, ""
+    # How often each exact tool call was seen, and how many failed checks were sent back.
+    seen, rounds = {}, 0
 
-    # Log the final status and return it.
+    # Log the final status, hand it to a person if needed, and return it.
     def stop(status, detail=""):
         result = {"status": status, "turns": turns, "tokens": used, "seconds": round(clock() - start, 1),
                   "text": detail or text}
         log({"event": "stop", **result})
+        if status in NEEDS_HUMAN:
+            log({"event": "escalate", "reason": status, "detail": result["text"][:300]})
+            escalate(result)
         return result
 
     while True:
@@ -42,7 +52,8 @@ def run_agent(call, model, task, tools, run_tool, *, max_turns=8, token_budget=6
         # Count turns and tokens for the limits above.
         turns += 1
         usage = reply.get("usage") or {}
-        used += usage.get("input_tokens", 0) + usage.get("output_tokens", 0)
+        used += sum(usage.get(k) or 0 for k in  # tokens read from the cache count as well
+                    ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens", "output_tokens"))
         text = "".join(b.get("text", "") for b in content if b.get("type") == "text") or text
         log({"event": "model", "turn": turns, "stop_reason": reason, "tokens_used": used})
 
@@ -51,6 +62,11 @@ def run_agent(call, model, task, tools, run_tool, *, max_turns=8, token_budget=6
             messages.append({"role": "assistant", "content": content})
             results = []
             for block in (b for b in content if b.get("type") == "tool_use"):
+                # No progress: the same tool with the same arguments for the third time is not run again.
+                key = (block["name"], json.dumps(block["input"], sort_keys=True))
+                seen[key] = seen.get(key, 0) + 1
+                if seen[key] >= repeat_limit:
+                    return stop("no_progress_needs_human", f"{block['name']} {key[1]} x{seen[key]}")
                 try:
                     output, failed = run_tool(block["name"], block["input"]), False
                 except Exception as error:  # the model gets the error and may correct itself
@@ -70,6 +86,10 @@ def run_agent(call, model, task, tools, run_tool, *, max_turns=8, token_budget=6
             log({"event": "check", "turn": turns, "passed": problem is None, "detail": problem or ""})
             if problem is None:
                 return stop("verified_done")
+            # Only a few fix rounds: after that the same problem goes to a person.
+            if rounds >= max_reflections:
+                return stop("check_failed_needs_human", problem)
+            rounds += 1
             messages.append({"role": "assistant", "content": content or [{"type": "text", "text": "xong"}]})
             messages.append({"role": "user", "content": f"Chưa đạt: {problem}. Sửa tiếp."})
         elif reason == "max_tokens":

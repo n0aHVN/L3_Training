@@ -1,0 +1,2 @@
+{"needs": "a person", "status": "no_progress_needs_human", "detail": "read_file {\"path\": \"ci.log\"} x3"}
+{"needs": "a person", "status": "check_failed_needs_human", "detail": "test_total vẫn fail (cổng giả lập, không bao giờ đạt)"}

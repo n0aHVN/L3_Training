@@ -1,0 +1,4 @@
+- auth.log: không có lỗi, toàn bộ request xử lý thành công (20–26 ms). (nguồn: auth.log, 2026-12-28)
+- cart.log: không có lỗi, toàn bộ request xử lý thành công (20–26 ms). (nguồn: cart.log, 2026-12-28)
+- payment.log: lỗi tại 10:23:00 — ERROR "database connection pool exhausted (size=5)"; các request khác xử lý bình thường. (nguồn: payment.log, 2026-12-28)
+- mail.log: không có lỗi, toàn bộ request xử lý thành công (20–26 ms). (nguồn: mail.log, 2026-12-28)

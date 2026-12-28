@@ -1,4 +1,0 @@
-- auth.log: auth: không có lỗi. Toàn bộ 40 dòng (10:00–10:39) là INFO, các request 1000–1039 đều được xử lý trong 20–26 ms.
-- cart.log: cart: không có lỗi. Toàn bộ 40 dòng (10:00–10:39) là INFO, các request 1000–1039 đều được xử lý trong 20–26 ms.
-- payment.log: payment: có lỗi. Lúc 10:23:00 xuất hiện ERROR "database connection pool exhausted (size=5)", tức connection pool cạn kiệt. Các dòng còn lại là INFO, request 1000–1039 xử lý trong 20–26 ms; riêng request 1023 không có dòng xử lý do lỗi.
-- mail.log: mail: không có lỗi. Toàn bộ 40 dòng (10:00–10:39) là INFO, các request 1000–1039 đều được xử lý trong 20–26 ms.

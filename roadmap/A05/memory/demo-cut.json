@@ -1,0 +1,22 @@
+{
+  "auth.log": {
+    "note": "tất cả các request 1000–1039 xử lý thành công, thời gian 20–26 ms, không có lỗi.",
+    "source": "auth.log",
+    "date": "2026-12-28"
+  },
+  "cart.log": {
+    "note": "tất cả các request 1000–1039 xử lý thành công, thời gian 20–26 ms, không có lỗi.",
+    "source": "cart.log",
+    "date": "2026-12-28"
+  },
+  "payment.log": {
+    "note": "request 1000–1039 phần lớn xử lý thành công 20–26 ms; có 1 lỗi: 10:23:00 ERROR \"database connection pool exhausted (size=5)\" (khi xử lý request 1023). Nguồn: payment.log, 2026-12-28",
+    "source": "payment.log",
+    "date": "2026-12-28"
+  },
+  "mail.log": {
+    "note": "tất cả request 1000–1039 xử lý thành công, 20–26 ms, không có lỗi. Nguồn: mail.log, 2026-12-28",
+    "source": "mail.log",
+    "date": "2026-12-28"
+  }
+}

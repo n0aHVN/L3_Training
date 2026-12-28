@@ -51,7 +51,8 @@ def test_a_tool_error_goes_back_to_the_model():
 
 
 def test_turn_limit():
-    result, sent = run([reply("tool_use", ASK)] * 9, max_turns=3)
+    calls = [reply("tool_use", [{**ASK[0], "input": {"path": str(i)}}]) for i in range(9)]  # all different
+    result, sent = run(calls, max_turns=3)
     assert result["status"] == "max_turns_reached" and result["turns"] == 3 and len(sent) == 3
 
 
@@ -106,3 +107,29 @@ def test_the_gate_runs_the_failing_test():
 
     assert "3 == 6" in run_test(FILES)
     assert run_test({"total.py": "def total(items):\n    return sum(items)\n"}) is None
+
+
+def test_the_same_call_three_times_stops_and_asks_a_person():
+    ran, asked = [], []
+    result, sent = run([reply("tool_use", ASK)] * 9, tool=lambda n, a: ran.append(n) or "ok", escalate=asked.append)
+    assert result["status"] == "no_progress_needs_human" and len(sent) == 3 and len(ran) == 2
+    assert asked[0]["status"] == result["status"]
+
+
+def test_at_most_three_fix_rounds():
+    asked = []
+    result, sent = run([reply("end_turn")] * 9, check=lambda: "test fail", max_turns=9, escalate=asked.append)
+    assert result["status"] == "check_failed_needs_human" and len(sent) == 4 and len(asked) == 1
+
+
+def test_a_finished_run_does_not_ask_a_person():
+    asked = []
+    run([reply("end_turn")], escalate=asked.append)
+    assert asked == []
+
+
+def test_cached_tokens_count_against_the_budget():
+    cached = reply("tool_use", ASK, tokens=10)
+    cached["usage"]["cache_read_input_tokens"] = 100
+    result, sent = run([cached] * 9, token_budget=100)
+    assert result["status"] == "token_budget_exhausted" and len(sent) == 1

@@ -1,0 +1,4 @@
+- auth.log: tất cả các request 1000–1039 xử lý thành công, thời gian 20–26 ms, không có lỗi. (nguồn: auth.log, 2026-12-28)
+- cart.log: tất cả các request 1000–1039 xử lý thành công, thời gian 20–26 ms, không có lỗi. (nguồn: cart.log, 2026-12-28)
+- payment.log: request 1000–1039 phần lớn xử lý thành công 20–26 ms; có 1 lỗi: 10:23:00 ERROR "database connection pool exhausted (size=5)" (khi xử lý request 1023). Nguồn: payment.log, 2026-12-28 (nguồn: payment.log, 2026-12-28)
+- mail.log: tất cả request 1000–1039 xử lý thành công, 20–26 ms, không có lỗi. Nguồn: mail.log, 2026-12-28 (nguồn: mail.log, 2026-12-28)

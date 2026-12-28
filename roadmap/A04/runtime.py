@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 from agent import run_agent
-from api import make_call
+from api import make_call, model_name
 
 # The runtime settings come from runtime.json.
 ROOT = Path(__file__).resolve().parent
@@ -58,24 +58,42 @@ def make_run_tool(mode: str, files: dict, approve):
     return run
 
 
+# Ask the person at the terminal. --scripted stands in for them and says so in the log.
+def ask_person(question: str, scripted: bool, events: list, **details) -> bool:
+    if scripted:
+        answer, by = True, "scripted approver"
+    elif sys.stdin.isatty():
+        print(*details.values(), sep="\n")
+        answer, by = input(f"{question} (y/n) ").strip().lower() == "y", "person at the terminal"
+    else:
+        answer, by = False, "nobody to ask"  # no person means no
+    events.append({"event": "approval", "question": question, "approved": answer, "by": by, **details})
+    return answer
+
+
 # Run plan mode first, then execute mode.
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     runs, call, files = ROOT / "runs", make_call(), dict(PROJECT)
     runs.mkdir(exist_ok=True)
+    scripted, model, events = "--scripted" in sys.argv, model_name(), []
 
-    # A scripted stand-in for the person: it always says yes and logs that.
     def approve(path, content):
-        events.append({"event": "approval", "path": path, "approved": True, "by": "scripted approver"})
-        return True
+        return ask_person(f"Cho ghi {path}?", scripted, events, path=path, content=content)
 
     plan = ""
     # The plan text of the first run is handed to the second run.
     for mode in ("plan", "execute"):
-        events = [{"event": "start", "mode": mode, "tools": CONFIG["modes"][mode]["tools"]}]
+        events = [{"event": "start", "model": model, "mode": mode, "tools": CONFIG["modes"][mode]["tools"]}]
+        # Execute starts only after the plan is approved.
+        if mode == "execute" and not ask_person("Duyệt kế hoạch này?", scripted, events, plan=plan):
+            (runs / "execute.jsonl").write_text(
+                "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in events), encoding="utf-8")
+            print("plan not approved: nothing was changed")
+            return
         task = (f"{TASK} Tìm nguyên nhân và nêu kế hoạch sửa. Chưa được sửa." if mode == "plan"
                 else f"{TASK} Kế hoạch đã được duyệt, làm đúng kế hoạch này:\n{plan}")
-        result = run_agent(call, CONFIG["model"], task, tools_for(mode), make_run_tool(mode, files, approve),
+        result = run_agent(call, model, task, tools_for(mode), make_run_tool(mode, files, approve),
                            system=CONFIG["system_prompt"], max_output=600, log=events.append, **CONFIG["limits"])
         plan = result["text"]
         (runs / f"{mode}.jsonl").write_text(

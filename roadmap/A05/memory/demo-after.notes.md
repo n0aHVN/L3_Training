@@ -1,0 +1,4 @@
+- auth.log: Không có lỗi — tất cả request 1000–1039 được xử lý INFO với thời gian 20–26 ms, không có ERROR/WARN. (nguồn: auth.log, 2026-12-28)
+- cart.log: Không có lỗi — request 1000–1039 tất cả INFO, thời gian 20–26 ms, không có ERROR/WARN. (nguồn: cart.log, 2026-12-28)
+- payment.log: Có lỗi — 10:23:00 ERROR "database connection pool exhausted (size=5)" (request 1023); các request còn lại OK 20–26 ms. (nguồn: payment.log, 2026-12-28)
+- mail.log: Không có lỗi — request 1000–1039 tất cả INFO, thời gian 20–26 ms, không có ERROR/WARN. (nguồn: mail.log, 2026-12-28)

@@ -1,21 +1,47 @@
 {
   "goal": "rename tinh_tong to total",
+  "run_id": "83950338",
   "steps": [
     {
       "file": "math_utils.py",
-      "status": "done"
+      "done_when": {
+        "not_contains": "tinh_tong",
+        "contains": "total"
+      },
+      "status": "done",
+      "replans": 0,
+      "note": ""
     },
     {
       "file": "cart.py",
-      "status": "done"
+      "done_when": {
+        "not_contains": "tinh_tong",
+        "contains": "total"
+      },
+      "status": "done",
+      "replans": 0,
+      "note": ""
     },
     {
       "file": "report.py",
-      "status": "done"
+      "done_when": {
+        "not_contains": "tinh_tong",
+        "contains": "total"
+      },
+      "status": "done",
+      "replans": 0,
+      "note": ""
     },
     {
       "file": "test_math.py",
-      "status": "done"
+      "done_when": {
+        "not_contains": "tinh_tong",
+        "contains": "total"
+      },
+      "status": "done",
+      "replans": 0,
+      "note": ""
     }
-  ]
+  ],
+  "replans": []
 }
