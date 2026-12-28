@@ -1,0 +1,97 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "runs": {
+    "e1-baseline-a": [],
+    "e1-baseline-b": [],
+    "e2-baseline-a": [],
+    "e2-baseline-b": [],
+    "e3-baseline-a": [],
+    "e3-baseline-b": [],
+    "r1-baseline-a": [],
+    "r1-baseline-b": [],
+    "r2-baseline-a": [],
+    "r2-baseline-b": [],
+    "r3-baseline-a": [],
+    "r3-baseline-b": [],
+    "q1-baseline-a": [],
+    "q1-baseline-b": [],
+    "q2-baseline-a": [],
+    "q2-baseline-b": [],
+    "q3-baseline-a": [],
+    "q3-baseline-b": [],
+    "e1-skill-a": [],
+    "e1-skill-b": [],
+    "e2-skill-a": [],
+    "e2-skill-b": [],
+    "e3-skill-a": [],
+    "e3-skill-b": [],
+    "r1-skill-a": [],
+    "r1-skill-b": [],
+    "r2-skill-a": [],
+    "r2-skill-b": [],
+    "r3-skill-a": [],
+    "r3-skill-b": [],
+    "q1-skill-a": [],
+    "q1-skill-b": [],
+    "q2-skill-a": [],
+    "q2-skill-b": [],
+    "q3-skill-a": [],
+    "q3-skill-b": [],
+    "d1-baseline-a": [
+      "breaks the loader rules: answerable must be false exactly when the expected result is to abstain (cannot_extract, CLARIFY, not_found)"
+    ],
+    "d1-baseline-b": [
+      "expected exactly one new case in route.json"
+    ],
+    "d2-baseline-a": [],
+    "d2-baseline-b": [
+      "breaks the loader rules: the source-failure tag and a non-empty input.unreadable go together"
+    ],
+    "d3-baseline-a": [
+      "breaks the loader rules: expected has unknown fields: ['meeting.location']"
+    ],
+    "d3-baseline-b": [
+      "breaks the loader rules: expected has unknown fields: ['meeting.location']"
+    ],
+    "d1-skill-a": [],
+    "d1-skill-b": [],
+    "d2-skill-a": [],
+    "d2-skill-b": [],
+    "d3-skill-a": [],
+    "d3-skill-b": []
+  },
+  "summary": {
+    "round1": {
+      "baseline": {
+        "passed": 18,
+        "runs": 18,
+        "added_with_script": 0,
+        "model_calls": 72,
+        "cost_usd": 0.0597
+      },
+      "skill": {
+        "passed": 18,
+        "runs": 18,
+        "added_with_script": 18,
+        "model_calls": 104,
+        "cost_usd": 0.05937
+      }
+    },
+    "round2": {
+      "baseline": {
+        "passed": 1,
+        "runs": 6,
+        "added_with_script": 0,
+        "model_calls": 23,
+        "cost_usd": 0.01962
+      },
+      "skill": {
+        "passed": 6,
+        "runs": 6,
+        "added_with_script": 6,
+        "model_calls": 35,
+        "cost_usd": 0.02037
+      }
+    }
+  }
+}

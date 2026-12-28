@@ -6,11 +6,11 @@ Skill được quản lý như mã: có chủ, phiên bản, changelog, và thay
 |---|---|
 | Skill | [add-eval-case/SKILL.md](add-eval-case/SKILL.md) |
 | Người phụ trách | `metadata.owner: n0aHVN` |
-| Phiên bản trên `main` | `metadata.version: 1.0.0` |
+| Phiên bản | `metadata.version: 1.1.0` (1.0.0 ngừng dùng khi bản này được gộp) |
 | Changelog, chính sách ngừng dùng | [add-eval-case/CHANGELOG.md](add-eval-case/CHANGELOG.md) |
 | Kết quả đánh giá của bản phát hành | [evaluation/](evaluation/) |
 
-Bản 1.1.0 (mô tả viết lại) được đề xuất bằng pull request, kèm changelog và kết quả đánh giá.
+Bản 1.1.0 viết lại mô tả. Định tuyến không đổi so với 1.0.0 (precision và recall đều 1,0), không đo được cải thiện.
 
 ## Cài đặt
 
