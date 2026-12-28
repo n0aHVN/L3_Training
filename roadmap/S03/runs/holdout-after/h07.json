@@ -1,0 +1,15 @@
+{
+  "id": "h07",
+  "arm": "after",
+  "model": "claude-haiku-5-5",
+  "request": "What is the difference between staging and production?",
+  "steps": [],
+  "answer": "**Staging** and **production** are both full copies of an application's environment, but they serve different purposes.\n\n**Production (prod)** is the live environment that real users access. Its data is real (customer accounts, orders, payments), and any outage or bug is visible to users immediately. It is tightly controlled: changes are restricted, deployments are carefully managed, and access is limited.\n\n**Staging** is a pre-production environment that mirrors production as closely as possible. Teams use it to:\n- **Verify releases** before they go live, including end-to-end and acceptance testing.\n- **Catch environment-specific problems**, such as configuration, infrastructure, or integration issues that unit tests miss.\n- **Rehearse deployments and rollbacks**.\n- **Let stakeholders review** new features (QA, product, sometimes customers in beta).\n\nCommon differences in practice:\n\n| | Staging | Production |\n|---|---|---|\n| Users | Internal team, QA, testers | Real customers |\n| Data | Anonymized or synthetic copies | Real, sensitive data |\n| Stability | Can break; breakage is acceptable | Must stay up |\n| Access | Broader for developers | Restricted |\n| Resources | Often smaller (cost savings) | Sized for real load |\n| Deploys | Frequent | Deliberate, often gated |\n\nThe usual flow is: **development → staging → production**. Code that passes in staging is promoted to production. The closer staging matches production, the more its test results can be trusted, but it is rarely identical because of cost and data-privacy constraints.\n\nIf you're asking because of a specific project, I can look at its config or deployment setup to show how these environments are defined there.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.0017514400000000002
+}

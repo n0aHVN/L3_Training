@@ -1,0 +1,15 @@
+{
+  "id": "t10",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Số phiên bản 1.6.0 gồm ba phần có ý nghĩa gì?",
+  "steps": [],
+  "answer": "Số phiên bản **1.6.0** theo chuẩn [Semantic Versioning](https://semver.org/lang/vi/) (MAJOR.MINOR.PATCH) gồm ba phần:\n\n- **1 (MAJOR - phiên bản chính):** Tăng khi có thay đổi không tương thích ngược, tức là bản cập nhật có thể làm code hoặc người dùng cũ bị lỗi. Ví dụ đổi API, xóa tính năng, hoặc đổi cách cấu hình.\n- **6 (MINOR - phiên bản phụ):** Tăng khi thêm tính năng mới nhưng vẫn tương thích ngược. Ví dụ thêm hàm mới, thêm tùy chọn mới. Khi MINOR tăng, MAJOR giữ nguyên và PATCH được đặt về 0.\n- **0 (PATCH - bản vá):** Tăng khi sửa lỗi nhỏ và vẫn tương thích ngược. Khi PATCH tăng, MAJOR và MINOR giữ nguyên.\n\nVậy 1.6.0 nghĩa là: phiên bản chính thứ 1, đã có 6 đợt bổ sung tính năng tương thích ngược, và chưa có bản vá lỗi nào riêng cho bản 1.6.\n\nNgoài ra, các phiên bản chưa ổn định thường dùng 0 cho MAJOR (ví dụ 0.x.y), nghĩa là API có thể thay đổi bất cứ lúc nào.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.0017466400000000003
+}

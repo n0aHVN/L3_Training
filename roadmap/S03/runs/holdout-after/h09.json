@@ -1,0 +1,15 @@
+{
+  "id": "h09",
+  "arm": "after",
+  "model": "claude-haiku-5-5",
+  "request": "Gợi ý 3 việc nên kiểm tra sau khi deploy xong.",
+  "steps": [],
+  "answer": "Sau khi deploy xong, nên kiểm tra 3 việc sau:\n\n1. **Ứng dụng có chạy và phục vụ đúng không.** Mở trang chính và vài luồng quan trọng nhất (đăng nhập, tìm kiếm, thanh toán, hoặc luồng chính của sản phẩm). Kiểm tra health endpoint hoặc log, xem có lỗi 5xx, crash hay restart liên tục không. Đảm bảo đang chạy đúng phiên bản vừa deploy, ví dụ bằng số version hoặc commit hash hiển thị trong app hoặc health endpoint.\n\n2. **Cấu hình và kết nối phụ thuộc.** Kiểm tra biến môi trường, secret, và chuỗi kết nối tới database, cache, API bên thứ ba, hàng đợi. Các lỗi này thường chỉ lộ ra khi có request thật. Kiểm tra migration database đã chạy thành công chưa và schema có khớp với code không.\n\n3. **Số liệu và giám sát sau deploy.** So sánh error rate, latency (p95/p99), CPU/memory với mốc trước deploy trong khoảng 15–30 phút đầu. Kiểm tra alert có được kích hoạt không và log có cảnh báo mới không. Nếu có dấu hiệu xấu, chuẩn bị sẵn phương án rollback.\n\nNếu bạn cho biết ứng dụng dùng nền tảng nào (ví dụ Docker, Kubernetes, Vercel, VPS) và có health endpoint hay hệ thống monitoring nào, tôi có thể viết cụ thể các lệnh hoặc checklist kiểm tra cho môi trường đó.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00180634
+}

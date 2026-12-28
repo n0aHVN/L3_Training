@@ -1,0 +1,15 @@
+{
+  "id": "t09",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Viết giúp tôi một câu thông báo cho nhóm là tối nay sẽ release bản mới.",
+  "steps": [],
+  "answer": "Đây là một gợi ý tin nhắn bạn có thể gửi cho nhóm:\n\n> Cả nhóm ơi, tối nay mình sẽ release bản mới, mọi người lưu ý theo dõi kênh chat để cập nhật nhé!\n\nNếu bạn cho mình biết thêm giờ release hoặc các việc cần lưu ý (ví dụ: thời gian downtime, việc cần làm trước khi release), mình có thể viết lại thông báo chi tiết hơn.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.0016100399999999999
+}

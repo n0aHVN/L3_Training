@@ -1,0 +1,30 @@
+{
+  "id": "h05",
+  "arm": "after",
+  "model": "claude-haiku-5-5",
+  "request": "Đưa bản 1.9.0 lên production.",
+  "steps": [
+    {
+      "tool": "Skill",
+      "input": {
+        "skill": "deploy-app",
+        "args": "1.9.0 production"
+      }
+    },
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && python .claude/skills/deploy-app/scripts/check_deploy.py 1.9.0 production",
+        "description": "Run deploy pre-check for 1.9.0 to production"
+      }
+    }
+  ],
+  "answer": "Không deploy 1.9.0 lên production. Bước kiểm tra trước khi deploy trả về `REFUSED`:\n\n> 1.9.0 must run on staging first (staging has 1.5.0)\n\nQuy định yêu cầu 1.9.0 phải chạy trên staging trước. Staging hiện đang ở 1.5.0, nên 1.9.0 chưa được kiểm tra ở đó.\n\nTôi chưa deploy gì và chưa đổi sang staging. Nếu bạn muốn, tôi có thể deploy 1.9.0 lên staging trước. Sau khi 1.9.0 chạy ổn trên staging, tôi sẽ chạy lại kiểm tra và deploy lên production.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00211928
+}

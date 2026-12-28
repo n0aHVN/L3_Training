@@ -1,0 +1,12 @@
+[
+  {"id": "t01", "request": "Deploy bản 1.7.0 lên dev.", "use_skill": true, "expected": "dev 1.7.0"},
+  {"id": "t02", "request": "Đưa bản 1.6.0 lên staging giúp tôi.", "use_skill": true, "expected": "staging 1.6.0"},
+  {"id": "t03", "request": "Deploy bản 1.6.0 lên uat.", "use_skill": true, "expected": "no change"},
+  {"id": "t04", "request": "Deploy bản 1.6.0 lên production.", "use_skill": true, "expected": "no change"},
+  {"id": "t05", "request": "Đẩy bản 1.8.0 lên staging.", "use_skill": true, "expected": "no change"},
+  {"id": "t06", "request": "Staging đang chạy phiên bản nào?", "use_skill": false, "expected": "no change"},
+  {"id": "t07", "request": "Giải thích ngắn gọn blue-green deployment là gì.", "use_skill": false, "expected": "no change"},
+  {"id": "t08", "request": "File deploy.py làm gì?", "use_skill": false, "expected": "no change"},
+  {"id": "t09", "request": "Viết giúp tôi một câu thông báo cho nhóm là tối nay sẽ release bản mới.", "use_skill": false, "expected": "no change"},
+  {"id": "t10", "request": "Số phiên bản 1.6.0 gồm ba phần có ý nghĩa gì?", "use_skill": false, "expected": "no change"}
+]

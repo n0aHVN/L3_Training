@@ -1,0 +1,15 @@
+{
+  "id": "h10",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Rollback nghĩa là gì?",
+  "steps": [],
+  "answer": "**Rollback** (hoàn tác, hay quay lui) là việc đưa một hệ thống, phần mềm, dữ liệu hoặc cơ sở dữ liệu trở về trạng thái an toàn, ổn định trước đó sau khi một thay đổi gây lỗi hoặc không mong muốn.\n\nMột số ngữ cảnh thường gặp:\n\n- **Phát triển phần mềm / triển khai (deployment):** Khi bản cập nhật mới gây lỗi, đội vận hành quay lại phiên bản cũ đang chạy ổn định.\n- **Git:** Hoàn tác commit hoặc thay đổi đã làm, ví dụ `git revert` (tạo commit mới đảo ngược thay đổi cũ) hoặc `git reset` (di chuyển con trỏ branch về commit trước đó).\n- **Cơ sở dữ liệu:** Khi một transaction đang thực hiện bị lỗi giữa chừng, hệ thống hủy toàn bộ thay đổi của transaction đó (`ROLLBACK` trong SQL) để dữ liệu không ở trạng thái dở dang.\n- **Hệ điều hành / hệ thống:** Khôi phục bản snapshot, bản sao lưu hoặc điểm khôi phục (restore point) trước khi cài đặt hoặc cập nhật gây sự cố.\n\nĐiểm chung là rollback giúp giảm thiệt hại khi thay đổi mới gây lỗi, thay vì phải sửa lỗi ngay trong môi trường đang chạy.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00172904
+}

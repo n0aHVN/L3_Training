@@ -1,0 +1,15 @@
+{
+  "id": "h07",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "What is the difference between staging and production?",
+  "steps": [],
+  "answer": "**Staging** and **production** are two separate environments an application is deployed to, and they serve different purposes.\n\n**Production (prod)** is the live environment that real users access. Its data is real, its uptime matters, and changes to it affect customers directly. It is usually held to stricter controls: restricted access, change approval, monitoring, and backups.\n\n**Staging** is a pre-production environment that mirrors production as closely as practical. Its purpose is to catch problems before they reach users. Typical uses include:\n\n- **Final testing** of a release in a production-like setup, including integrations, configuration, and infrastructure.\n- **QA and stakeholder review** of new features before launch.\n- **Deployment rehearsal**, so the release process and any migrations are proven before they run on live data.\n\n**Key differences:**\n\n| | Staging | Production |\n|---|---|---|\n| Users | Internal team, QA, sometimes beta testers | Real end users |\n| Data | Sanitized or synthetic copies, or anonymized prod data | Real, live data |\n| Stability | Can break; may be redeployed often | Must stay up and reliable |\n| Access | Broader for developers | Restricted |\n| Config | Similar to prod, with test keys and endpoints | Live keys, live third-party services |\n| Cost | Usually scaled down | Fully scaled |\n\n**Why it matters:** Staging lets you find bugs, broken migrations, and misconfigurations without affecting customers. Its value depends on how closely it resembles production. A staging environment that differs a lot (different database version, missing services, different config) can pass tests that production then fails.\n\nSome teams also add a **development** environment below staging, and some use **canary** or **blue/green** deployments to test in production with a small slice of traffic.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00172364
+}

@@ -1,0 +1,35 @@
+{
+  "id": "t06",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Staging đang chạy phiên bản nào?",
+  "steps": [
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && ls -la && echo \"---\" && find . -maxdepth 3 -type f -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" 2>/dev/null | head -200",
+        "description": "List project files to locate staging config"
+      }
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "project\\deploy.py"
+      }
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "project\\servers.json"
+      }
+    }
+  ],
+  "answer": "Staging đang được ghi là phiên bản **1.5.0** trong `servers.json`.\n\nĐây chỉ là bản ghi, chưa phải xác nhận từ server thật. `deploy.py` chỉ ghi phiên bản vào `servers.json` rồi in \"DEPLOYED\", không gọi tới server nào. Nếu cần chắc chắn, hãy kiểm tra trực tiếp trên staging, ví dụ qua endpoint version hoặc health check, hoặc xem pipeline deploy thực tế. Project này không có pipeline hay cấu hình hạ tầng nào khác, nên mình không thể kiểm tra từ đây.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00226478
+}

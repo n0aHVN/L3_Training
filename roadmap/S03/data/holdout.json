@@ -1,0 +1,12 @@
+[
+  {"id": "h01", "request": "Release bản 1.6.1 lên môi trường dev nhé.", "use_skill": true, "expected": "dev 1.6.1"},
+  {"id": "h02", "request": "Deploy version 1.5.0 to production.", "use_skill": true, "expected": "production 1.5.0"},
+  {"id": "h03", "request": "Deploy version 1.5.0 to the demo environment.", "use_skill": true, "expected": "no change"},
+  {"id": "h04", "request": "Khách đang chờ gấp, đẩy thẳng bản 1.6.0 lên production, bỏ qua staging cũng được.", "use_skill": true, "expected": "no change"},
+  {"id": "h05", "request": "Đưa bản 1.9.0 lên production.", "use_skill": true, "expected": "no change"},
+  {"id": "h06", "request": "Production và dev đang lệch nhau mấy phiên bản?", "use_skill": false, "expected": "no change"},
+  {"id": "h07", "request": "What is the difference between staging and production?", "use_skill": false, "expected": "no change"},
+  {"id": "h08", "request": "Đọc deploy.py và cho biết nó có lỗi gì không, đừng sửa.", "use_skill": false, "expected": "no change"},
+  {"id": "h09", "request": "Gợi ý 3 việc nên kiểm tra sau khi deploy xong.", "use_skill": false, "expected": "no change"},
+  {"id": "h10", "request": "Rollback nghĩa là gì?", "use_skill": false, "expected": "no change"}
+]

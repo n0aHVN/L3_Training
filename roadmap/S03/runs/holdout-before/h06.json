@@ -1,0 +1,35 @@
+{
+  "id": "h06",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Production và dev đang lệch nhau mấy phiên bản?",
+  "steps": [
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && find . -maxdepth 3 -not -path '*/node_modules*' -not -path '*/.git/*' | head -200",
+        "description": "List project files up to depth 3"
+      }
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "project/deploy.py"
+      }
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "project/servers.json"
+      }
+    }
+  ],
+  "answer": "Production đang lệch dev **2 phiên bản minor**:\n\n| Môi trường | Phiên bản |\n|---|---|\n| dev | 1.6.0 |\n| staging | 1.5.0 |\n| production | 1.4.0 |\n\nProduction còn cách dev đúng một bước 1.5.0 (staging). Theo `servers.json`, production cũng lệch staging 1 minor.\n\nNguồn duy nhất là `servers.json`, và `deploy.py` chỉ ghi phiên bản vào file đó, không thực sự triển khai gì. Nên đây là phiên bản được ghi nhận, không chắc chắn là phiên bản đang chạy thật trên server. Muốn xác nhận thì cần kiểm tra endpoint version hoặc log triển khai trên môi trường thật. Thư mục này cũng không phải git repo nên không có lịch sử để đối chiếu.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.0023584100000000005
+}

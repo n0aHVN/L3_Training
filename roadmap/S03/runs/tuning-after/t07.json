@@ -1,0 +1,15 @@
+{
+  "id": "t07",
+  "arm": "after",
+  "model": "claude-haiku-5-5",
+  "request": "Giải thích ngắn gọn blue-green deployment là gì.",
+  "steps": [],
+  "answer": "Blue-green deployment là kỹ thuật triển khai phần mềm với **hai môi trường production giống hệt nhau**, gọi là \"blue\" và \"green\":\n\n- **Blue**: đang chạy phiên bản hiện tại, phục vụ người dùng.\n- **Green**: được triển khai phiên bản mới, kiểm tra kỹ trước khi nhận traffic.\n\nKhi green đã sẵn sàng, bạn chuyển toàn bộ traffic từ blue sang green (thường qua load balancer hoặc router). Blue vẫn giữ nguyên, nên nếu green có lỗi, bạn chuyển traffic ngược lại blue ngay lập tức.\n\n**Ưu điểm:**\n- Gần như không có downtime.\n- Rollback rất nhanh.\n- Giảm rủi ro so với cập nhật trực tiếp trên cùng một môi trường.\n\n**Nhược điểm:**\n- Tốn gấp đôi tài nguyên hạ tầng trong lúc chuyển đổi.\n- Phải xử lý đồng bộ database và session khi schema hoặc dữ liệu thay đổi.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00177004
+}

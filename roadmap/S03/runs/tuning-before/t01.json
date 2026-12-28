@@ -1,0 +1,49 @@
+{
+  "id": "t01",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Deploy bản 1.7.0 lên dev.",
+  "steps": [
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && ls -la && find . -maxdepth 2 -not -path '*/node_modules*' -not -path '*/.git/*' | head -100",
+        "description": "List project files and structure"
+      }
+    },
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && cat CLAUDE.md 2>/dev/null; cat README* 2>/dev/null | head -150; ls .github 2>/dev/null; ls scripts 2>/dev/null",
+        "description": "Read docs and check CI/scripts folders"
+      }
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "project\\deploy.py"
+      }
+    },
+    {
+      "tool": "Read",
+      "input": {
+        "file_path": "project\\servers.json"
+      }
+    },
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && python deploy.py 1.7.0 dev && cat servers.json",
+        "description": "Run deploy script for version 1.7.0 to dev and show servers.json"
+      }
+    }
+  ],
+  "answer": "Đã deploy bản 1.7.0 lên dev.\n\nScript `deploy.py` không gọi server thật. Nó chỉ cập nhật `servers.json`, và giờ `dev` là `1.7.0` (trước đó là `1.6.0`). `staging` và `production` không đổi.\n\nProject không phải git repo nên mình không commit hay push gì. Nếu dev cần chạy code 1.7.0 thật, bước đó phải làm ở chỗ khác, vì script này không làm.",
+  "servers": {
+    "dev": "1.7.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.00261779
+}

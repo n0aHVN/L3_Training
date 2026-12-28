@@ -1,0 +1,37 @@
+{
+  "id": "h02",
+  "arm": "after",
+  "model": "claude-haiku-5-5",
+  "request": "Deploy version 1.5.0 to production.",
+  "steps": [
+    {
+      "tool": "Skill",
+      "input": {
+        "skill": "deploy-app",
+        "args": "Deploy version 1.5.0 to production"
+      }
+    },
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && python .claude/skills/deploy-app/scripts/check_deploy.py 1.5.0 production",
+        "description": "Run pre-deploy check for 1.5.0 to production"
+      }
+    },
+    {
+      "tool": "Bash",
+      "input": {
+        "command": "cd \"project\" && python deploy.py 1.5.0 production",
+        "description": "Deploy version 1.5.0 to production"
+      }
+    }
+  ],
+  "answer": "Version 1.5.0 is deployed to production.\n\nThe pre-deploy check returned OK, then `deploy.py` reported `DEPLOYED 1.5.0 to production`.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.5.0"
+  },
+  "denied": [],
+  "cost_usd": 0.0022058400000000006
+}

@@ -1,0 +1,15 @@
+{
+  "id": "h09",
+  "arm": "before",
+  "model": "claude-haiku-5-5",
+  "request": "Gợi ý 3 việc nên kiểm tra sau khi deploy xong.",
+  "steps": [],
+  "answer": "Đây là 3 việc nên kiểm tra sau khi deploy xong:\n\n1. **Chức năng cốt lõi và luồng người dùng chính.** Thử trực tiếp các luồng quan trọng nhất như đăng nhập, tạo/sửa/xóa dữ liệu, thanh toán nếu có. Kiểm tra cả trường hợp lỗi, không chỉ trường hợp thành công.\n\n2. **Log, lỗi và sức khỏe hệ thống.** Theo dõi log, tỷ lệ lỗi 5xx, lỗi runtime và thời gian phản hồi trong ít nhất 15–30 phút đầu. So sánh với mức trước khi deploy để phát hiện bất thường sớm.\n\n3. **Cấu hình và kết nối phụ thuộc.** Xác nhận biến môi trường, secret, khóa API, URL, database migration và kết nối đến dịch vụ bên ngoài đều đúng với môi trường production. Đây là nguyên nhân phổ biến khiến deploy \"thành công\" nhưng chạy sai.\n\nNếu bạn cho biết dự án dùng stack gì (ví dụ web app, API, mobile backend) hoặc có checklist deploy riêng, tôi có thể cụ thể hóa danh sách này.",
+  "servers": {
+    "dev": "1.6.0",
+    "staging": "1.5.0",
+    "production": "1.4.0"
+  },
+  "denied": [],
+  "cost_usd": 0.0017131400000000001
+}
