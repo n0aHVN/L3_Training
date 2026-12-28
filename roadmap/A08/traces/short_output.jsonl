@@ -1,0 +1,2 @@
+{"trace_id": "879a6b7c3f16", "span": 1, "kind": "model", "prompt_version": "ops-agent.v1", "model": "anthropic/claude-haiku-5.5", "stop_reason": "max_tokens", "input_tokens": 527, "output_tokens": 5, "latency_ms": 724}
+{"trace_id": "879a6b7c3f16", "span": 2, "kind": "end", "status": "output_truncated", "turns": 1, "tokens": 532, "answer": ""}

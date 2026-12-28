@@ -1,0 +1,41 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "before": {
+    "status": "model_done",
+    "correct": true,
+    "input_tokens_per_turn": [
+      608,
+      1704,
+      1833,
+      2887,
+      3016,
+      4072,
+      4238,
+      5292,
+      5421
+    ],
+    "input_tokens_total": 29071,
+    "largest_context": 5421,
+    "notes": 4,
+    "answer": "Chỉ có một dịch vụ bị lỗi: **payment**.\n\n- **Lỗi:** `database connection pool exhausted (size=5)` lúc 10:23:00, nghĩa là connection pool của cơ sở dữ liệu đã cạn, với giới hạn 5 kết nối.\n- **Ảnh hưởng:** Đây là lỗi duy nhất trong cả 4 file. Các request khác của payment vẫn được xử lý bình thường ngay sau đó (từ request 1024 trở đi).\n\nBa dịch vụ còn lại (auth, cart, mail) không có lỗi, toàn bộ request 1000–1039 đều INFO và xử lý trong khoảng 20–26 ms.\n\nTôi đã ghi một dòng kết luận vào notes.md cho từng file."
+  },
+  "after": {
+    "status": "model_done",
+    "correct": true,
+    "input_tokens_per_turn": [
+      608,
+      1707,
+      855,
+      1876,
+      925,
+      1954,
+      1107,
+      1965,
+      1164
+    ],
+    "input_tokens_total": 12161,
+    "largest_context": 1965,
+    "notes": 4,
+    "answer": "Dịch vụ lỗi là **payment**. Lúc 10:23:00 có một dòng ERROR: \"database connection pool exhausted (size=5)\", tức connection pool tới database đã cạn kiệt. Request 1023 không có dòng xử lý, có thể do lỗi này. Các dòng khác của payment là INFO, và các request còn lại xử lý trong 20–26 ms.\n\nauth, cart và mail không có lỗi: toàn bộ dòng là INFO và các request 1000–1039 đều xử lý trong 20–26 ms.\n\nTôi không đọc lại file nào vì cả bốn đã có ghi chú trong notes.md. Tuy vậy, tôi đã gọi save_note cho mail.log với nội dung giống hệt ghi chú cũ, nên notes.md giờ có thể có hai dòng trùng cho mail.log. Tôi không có công cụ xóa hay sửa ghi chú, nên bạn cần xóa dòng trùng đó nếu muốn."
+  }
+}

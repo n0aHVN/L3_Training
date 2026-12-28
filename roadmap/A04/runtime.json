@@ -1,0 +1,22 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "system_prompt": "You fix small failing tests. Be brief. Answer in the user's language.",
+  "runtime": "own tool-use loop (agent.py)",
+  "why_own_loop": "Three tools and one short task: a loop of about 80 lines is enough and every limit and permission is visible. A harness such as Claude Code would be chosen when built-in file, search and shell tools, hooks and subagents are needed.",
+  "limits": {"max_turns": 8, "token_budget": 8000, "deadline_s": 60},
+  "default_mode": "plan",
+  "modes": {
+    "plan": {"tools": ["list_files", "read_file"], "why": "Read only. The agent looks and proposes; nothing can change."},
+    "execute": {"tools": ["list_files", "read_file", "write_file"], "why": "write_file is added only after a person has read the plan, and each write is approved."}
+  },
+  "tools": {
+    "list_files": {"risk": "read", "why": "Needed to find the files. Returns names only."},
+    "read_file": {"risk": "read", "why": "Needed to find the cause."},
+    "write_file": {"risk": "write", "why": "Needed to fix. Limited to existing .py files of the project, never tests."}
+  },
+  "left_out": {
+    "shell": "Could run anything; the test result is already in the task.",
+    "delete_file": "The task never needs it.",
+    "web_fetch": "Nothing outside the project is needed, and it would open a path for injected text."
+  }
+}

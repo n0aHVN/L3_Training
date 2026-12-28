@@ -1,0 +1,46 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "before": {
+    "status": "model_done",
+    "correct": true,
+    "input_tokens_per_turn": [
+      590,
+      1673,
+      1784,
+      2838,
+      2949,
+      4005,
+      4164,
+      5218,
+      5329
+    ],
+    "input_tokens_total": 28550,
+    "largest_context": 5329,
+    "notes": 4,
+    "answer": "Dịch vụ bị lỗi là **payment**. Lỗi là **\"database connection pool exhausted (size=5)\"**, tức là connection pool tới database đã cạn kiệt. Lỗi xuất hiện đúng một lần lúc 10:23:00.\n\nBa dịch vụ còn lại (auth, cart, mail) không có lỗi. Mỗi file có 40 request (1000–1039), tất cả đều INFO và xử lý trong 20–26 ms.\n\nCác request của payment xung quanh thời điểm lỗi vẫn thành công, nên lỗi có vẻ là sự cố thoáng qua. Pool chỉ có 5 kết nối, nên nếu tải tăng thì lỗi này có thể lặp lại. Nên kiểm tra số kết nối đang mở và cân nhắc tăng kích thước pool."
+  },
+  "after": {
+    "status": "max_turns_reached",
+    "correct": true,
+    "input_tokens_per_turn": [
+      590,
+      1672,
+      797,
+      972,
+      2134,
+      1315,
+      1624,
+      2727,
+      1855,
+      2139,
+      3207,
+      2382,
+      2670,
+      3736
+    ],
+    "input_tokens_total": 27820,
+    "largest_context": 3736,
+    "notes": 9,
+    "answer": "Ghi chú vừa rồi về payment.log cũng bịa. read_log chỉ trả về \"[đã dọn: xem notes.md]\", không có dòng ERROR, mốc 10:23:00 hay connection pool nào. Tôi phải sửa ngay."
+  }
+}

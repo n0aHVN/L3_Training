@@ -1,0 +1,4 @@
+{"event": "start", "model": "anthropic/claude-haiku-5.5", "limits": {"deadline_s": 1.5}}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 583}
+{"event": "tool", "turn": 1, "name": "read_file", "input": {"path": "ci.log"}, "output": "FAILED test_total.py::test_total - assert total([1, 2, 3]) == 6\nE  assert 3 == 6", "is_error": false}
+{"event": "stop", "status": "deadline_exceeded", "turns": 1, "tokens": 583, "seconds": 1.6, "text": ""}

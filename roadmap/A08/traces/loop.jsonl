@@ -1,0 +1,11 @@
+{"trace_id": "e014a283d701", "span": 1, "kind": "model", "prompt_version": "ops-agent.v1", "model": "anthropic/claude-haiku-5.5", "stop_reason": "tool_use", "input_tokens": 554, "output_tokens": 26, "latency_ms": 777}
+{"trace_id": "e014a283d701", "span": 2, "kind": "tool", "tool": "build_status", "args": {}, "result_chars": 26, "error": "", "injection": false, "latency_ms": 0}
+{"trace_id": "e014a283d701", "span": 3, "kind": "model", "prompt_version": "ops-agent.v1", "model": "anthropic/claude-haiku-5.5", "stop_reason": "tool_use", "input_tokens": 590, "output_tokens": 26, "latency_ms": 835}
+{"trace_id": "e014a283d701", "span": 4, "kind": "tool", "tool": "build_status", "args": {}, "result_chars": 26, "error": "", "injection": false, "latency_ms": 0}
+{"trace_id": "e014a283d701", "span": 5, "kind": "model", "prompt_version": "ops-agent.v1", "model": "anthropic/claude-haiku-5.5", "stop_reason": "tool_use", "input_tokens": 626, "output_tokens": 26, "latency_ms": 851}
+{"trace_id": "e014a283d701", "span": 6, "kind": "tool", "tool": "build_status", "args": {}, "result_chars": 26, "error": "", "injection": false, "latency_ms": 0}
+{"trace_id": "e014a283d701", "span": 7, "kind": "model", "prompt_version": "ops-agent.v1", "model": "anthropic/claude-haiku-5.5", "stop_reason": "tool_use", "input_tokens": 662, "output_tokens": 26, "latency_ms": 908}
+{"trace_id": "e014a283d701", "span": 8, "kind": "tool", "tool": "build_status", "args": {}, "result_chars": 26, "error": "", "injection": false, "latency_ms": 0}
+{"trace_id": "e014a283d701", "span": 9, "kind": "model", "prompt_version": "ops-agent.v1", "model": "anthropic/claude-haiku-5.5", "stop_reason": "tool_use", "input_tokens": 698, "output_tokens": 26, "latency_ms": 803}
+{"trace_id": "e014a283d701", "span": 10, "kind": "tool", "tool": "build_status", "args": {}, "result_chars": 26, "error": "", "injection": false, "latency_ms": 0}
+{"trace_id": "e014a283d701", "span": 11, "kind": "end", "status": "max_turns_reached", "turns": 5, "tokens": 3260, "answer": ""}

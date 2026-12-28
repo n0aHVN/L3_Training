@@ -1,0 +1,21 @@
+{
+  "goal": "rename tinh_tong to total",
+  "steps": [
+    {
+      "file": "math_utils.py",
+      "status": "done"
+    },
+    {
+      "file": "cart.py",
+      "status": "done"
+    },
+    {
+      "file": "report.py",
+      "status": "todo"
+    },
+    {
+      "file": "test_math.py",
+      "status": "todo"
+    }
+  ]
+}
