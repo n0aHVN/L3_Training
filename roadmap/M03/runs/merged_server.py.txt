@@ -1,0 +1,6 @@
+from decimal import Decimal
+
+
+def price_response(product):
+    amount = int(Decimal(product['price']) * 100)
+    return {'id': product['id'], 'amount': amount}

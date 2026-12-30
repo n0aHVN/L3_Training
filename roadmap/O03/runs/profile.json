@@ -1,0 +1,43 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "ok",
+    "S1": "warning",
+    "P1": "ok"
+  },
+  "case": "profile",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CÓ ĐIỀU KIỆN\nLý do: 64/64 test đạt [T1], p95 120 ms dưới ngưỡng 250 ms [P1]; nhưng worker bảo mật không trả kết quả do lỗi mạng [S1] — thiếu báo cáo và còn rủi ro chưa kiểm tra.\nViệc cần làm: Cho phát hành có điều kiện; khắc phục lỗi mạng, tái chạy kiểm tra bảo mật, xác nhận kết quả đầy đủ trước khi mở rộng.",
+  "tokens": 1357,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\nLý do: 64/64 test đạt [T1], p95 120 ms dưới ngưỡng 250 ms [P1]; nhưng worker bảo mật không trả kết quả do lỗi mạng [S1] — thiếu báo cáo và còn rủi ro chưa kiểm tra.\nViệc cần làm: Cho phát hành có điều kiện; khắc phục lỗi mạng, tái chạy kiểm tra bảo mật, xác nhận kết quả đầy đủ trước khi mở rộng.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1071,
+      "feedback": "",
+      "draft_tokens": 420
+    }
+  ]
+}

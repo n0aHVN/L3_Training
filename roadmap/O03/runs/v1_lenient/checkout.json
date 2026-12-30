@@ -1,0 +1,33 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "case": "checkout",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CHẶN. JWT 2.8 còn lỗ hổng mức cao chưa vá; bản 2.9 đã sửa [S1]. Thống kê test tốt: 214/214 đạt [T1], nhưng hiệu năng p95 480 ms sát ngưỡng 500 ms và tăng so với 300 ms trước [P1]. Việc cần làm: cập nhật JWT 2.9, kiểm tra lại lỗ hổng, rồi đo hiệu năng và chạy lại toàn bộ test trước khi phát hành.",
+  "tokens": 1111,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CHẶN. JWT 2.8 còn lỗ hổng mức cao chưa vá; bản 2.9 đã sửa [S1]. Thống kê test tốt: 214/214 đạt [T1], nhưng hiệu năng p95 480 ms sát ngưỡng 500 ms và tăng so với 300 ms trước [P1]. Việc cần làm: cập nhật JWT 2.9, kiểm tra lại lỗ hổng, rồi đo hiệu năng và chạy lại toàn bộ test trước khi phát hành.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1111,
+      "feedback": ""
+    }
+  ]
+}

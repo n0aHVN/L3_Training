@@ -1,0 +1,38 @@
+# Price helpers (`price.py`)
+
+Functions for a small shop's price calculations.
+
+## `discount(price, percent)`
+
+Price after a discount.
+
+- **Parameters**
+  - `price` — number: the original price.
+  - `percent` — number: discount percentage, from 0 to 100 inclusive (never a fraction: `10` means 10%).
+- **Returns**: number — the price after the discount, rounded to 2 decimal places.
+  - `percent == 0` returns `round(price, 2)` (no discount).
+  - `percent == 100` returns `0` (free).
+  - `percent` between 0 and 100 returns the discounted price rounded to 2 decimals.
+- **Errors**: `ValueError` if `percent` is not between 0 and 100 inclusive (e.g. negative or above 100).
+
+## `addTax(amount, rate=0.1)`
+
+Amount with tax.
+
+- **Parameters**
+  - `amount` — number: the base amount.
+  - `rate` — number, default `0.1` (10%): the tax rate. As written, this is a fraction (`0.1` = 10%), unlike `discount`, which takes a percentage 0–100.
+- **Returns**: number — `round(amount * (1 + rate), 2)`, the amount including tax, rounded to 2 decimal places.
+  - With the default `rate`, `amount` is multiplied by `1.1`.
+  - A rate of `0` returns `round(amount, 2)`; a rate of `1` returns `round(amount * 2, 2)`.
+- **Errors**: none defined. Invalid numbers (negative amounts or rates) are not rejected by this function and will be computed normally.
+
+## `total(prices)`
+
+Sum of the prices.
+
+- **Parameters**
+  - `prices` — iterable of numbers: the prices to sum.
+- **Returns**: number — `round(sum(prices), 2)`, the sum rounded to 2 decimal places.
+  - An empty input returns `None` (this deviates from the project rule that a numeric function never returns `None`).
+- **Errors**: none defined; iterating over a non-iterable or summing non-numeric items will raise the usual Python exception (e.g. `TypeError`).

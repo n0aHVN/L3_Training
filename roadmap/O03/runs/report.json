@@ -1,0 +1,70 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "ok",
+    "S1": "warning",
+    "P1": "ok"
+  },
+  "case": "report",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 2,
+  "best": "Quyết định: CÓ ĐIỀU KIỆN\n\nLý do: 45/45 test đạt [T1] và hiệu năng 4 giây/10k dòng dưới ngưỡng 10 giây [P1], nhưng vẫn còn lỗ hổng mức thấp trong công cụ build [S1].\n\nViệc cần làm: vá lỗ hổng build [S1], ghi nhận theo dõi sau phát hành, xác nhận không ảnh hưởng bản chạy thật.",
+  "tokens": 2564,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: PHÁT HÀNH\n\nLý do: 45/45 test đạt [T1]; lỗ hổng mức thấp chỉ trong công cụ build, không ảnh hưởng bản chạy thật [S1]; hiệu năng 4 giây/10k dòng, dưới ngưỡng 10 giây [P1].\n\nViệc cần làm: ghi nhận lỗ hổng build để xử lý sau phát hành; theo dõi hiệu năng.",
+      "problems": [],
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (S1 là warning)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1053,
+      "feedback": "decision: Theo quy tắc phải là CÓ ĐIỀU KIỆN (S1 là warning).",
+      "draft_tokens": 411
+    },
+    {
+      "round": 2,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nLý do: 45/45 test đạt [T1] và hiệu năng 4 giây/10k dòng dưới ngưỡng 10 giây [P1], nhưng vẫn còn lỗ hổng mức thấp trong công cụ build [S1].\n\nViệc cần làm: vá lỗ hổng build [S1], ghi nhận theo dõi sau phát hành, xác nhận không ảnh hưởng bản chạy thật.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "Đạt"
+        }
+      },
+      "tokens": 1212,
+      "feedback": "",
+      "draft_tokens": 562
+    }
+  ]
+}

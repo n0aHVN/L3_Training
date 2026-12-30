@@ -1,0 +1,41 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "healthy": {
+    "status": "COMPLETE",
+    "results": {
+      "settings": "DEBUG = True exposes sensitive information, and ALLOWED_HOSTS = ['*'] permits unrestricted host access, widening attack surface.",
+      "dependencies": "`requests==2.5.0 (released 2015)` is risky due to its age and likely unpatched vulnerabilities. `pytest==9.1.0 (released 2026)` appears recent, so no immediate risk is indicated from the date alone.",
+      "permissions": "The risky line is \"report.csv: everyone can write\", which allows any user to modify the file. \"app.py: owner can write\" is not inherently risky."
+    },
+    "missing": [],
+    "used": {
+      "steps": 3,
+      "tokens": 428,
+      "cost_usd": 2.3e-05,
+      "branches": 3,
+      "seconds": 2.4,
+      "retries": 0
+    }
+  },
+  "worker_fails": {
+    "status": "PARTIAL",
+    "results": {
+      "dependencies": "The line `requests==2.5.0 (released 2015)` is risky due to its age, likely missing years of security patches and compatibility fixes. `pytest==9.1.0 (released 2026)` may be a very new major version with uncertain stability.",
+      "settings": "`DEBUG = True` can leak sensitive error details and settings; `ALLOWED_HOSTS = ['*']` permits arbitrary hosts, enabling host-header attacks."
+    },
+    "missing": [
+      {
+        "worker": "permissions",
+        "reason": "api_error: ApiError: timeout injected: the scanner did not answer"
+      }
+    ],
+    "used": {
+      "steps": 5,
+      "tokens": 310,
+      "cost_usd": 1.8e-05,
+      "branches": 3,
+      "seconds": 12.0,
+      "retries": 2
+    }
+  }
+}

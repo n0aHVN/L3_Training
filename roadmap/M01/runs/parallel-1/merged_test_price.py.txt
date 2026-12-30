@@ -1,0 +1,106 @@
+import pytest
+
+import price
+
+
+def test_discount_full_price_when_percent_zero():
+    assert price.discount(100, 0) == 100
+
+
+def test_discount_half_when_percent_fifty():
+    assert price.discount(100, 50) == 50
+
+
+def test_discount_zero_when_percent_hundred():
+    assert price.discount(100, 100) == 0
+
+
+def test_discount_rounds_to_two_decimals():
+    assert price.discount(19.99, 15) == 16.99
+
+
+def test_discount_returns_float():
+    result = price.discount(100, 25)
+    assert isinstance(result, float)
+
+
+def test_discount_accepts_zero_price():
+    assert price.discount(0, 50) == 0
+
+
+def test_discount_below_percent_raises_value_error():
+    with pytest.raises(ValueError):
+        price.discount(100, -1)
+
+
+def test_discount_above_percent_raises_value_error():
+    with pytest.raises(ValueError):
+        price.discount(100, 101)
+
+
+def test_discount_non_numeric_percent_raises_type_error():
+    with pytest.raises(TypeError):
+        price.discount(100, "10")
+
+
+def test_addTax_default_rate_is_ten_percent():
+    assert price.addTax(100) == 110.00
+
+
+def test_addTax_with_zero_rate_returns_same_amount():
+    assert price.addTax(100, 0) == 100.00
+
+
+def test_addTax_with_full_rate_doubles():
+    assert price.addTax(100, 1) == 200.00
+
+
+def test_addTax_rounds_to_two_decimals():
+    assert price.addTax(19.99, 0.07) == 21.39
+
+
+def test_addTax_negative_amount_returns_negative():
+    # Current behaviour: no validation, so it just scales the amount.
+    assert price.addTax(-100, 0.1) == -110.00
+
+
+def test_addTax_negative_rate_reduces_amount():
+    # Current behaviour: no validation, so a negative rate is accepted.
+    assert price.addTax(100, -0.5) == 50.00
+
+
+def test_addTax_non_numeric_amount_raises_type_error():
+    with pytest.raises(TypeError):
+        price.addTax("100")
+
+
+def test_total_sums_multiple_prices():
+    assert price.total([1, 2, 3]) == 6.00
+
+
+def test_total_rounds_to_two_decimals():
+    assert price.total([0.1, 0.2]) == 0.30
+
+
+def test_total_single_price():
+    assert price.total([5]) == 5.00
+
+
+def test_total_empty_list_returns_none():
+    # Current behaviour: an empty sequence returns None, despite the API
+    # rule that a numeric function never returns None.
+    assert price.total([]) is None
+
+
+def test_total_empty_tuple_returns_none():
+    assert price.total(()) is None
+
+
+def test_total_negative_prices_are_summed():
+    # Current behaviour: negatives are not rejected.
+    assert price.total([-5, 5]) == 0.00
+
+
+def test_total_non_numeric_element_raises_type_error():
+    with pytest.raises(TypeError):
+        price.total([1, "2"])

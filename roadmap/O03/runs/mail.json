@@ -1,0 +1,43 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "warning",
+    "S1": "ok",
+    "P1": "warning"
+  },
+  "case": "mail",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CÓ ĐIỀU KIỆN. Có 2 test chập chờn dù chạy lại đạt [T1], có rủi ro chưa hoàn toàn loại trừ; thiếu báo cáo hiệu năng vì worker hết thời gian [P1]. Không thấy lỗ hổng mới [S1]. Việc cần làm: chạy lại đầy đủ test và bổ sung báo cáo hiệu năng, xác nhận ổn định trước khi phát hành.",
+  "tokens": 1478,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Có 2 test chập chờn dù chạy lại đạt [T1], có rủi ro chưa hoàn toàn loại trừ; thiếu báo cáo hiệu năng vì worker hết thời gian [P1]. Không thấy lỗ hổng mới [S1]. Việc cần làm: chạy lại đầy đủ test và bổ sung báo cáo hiệu năng, xác nhận ổn định trước khi phát hành.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Mọi khẳng định trong draft đều dựa trên T1, S1, P1; không mâu thuẫn hay bịa thêm, nhưng 'rủi ro chưa hoàn toàn loại trừ' là diễn giải hợp lý từ 2 test chập chờn và thiếu báo cáo hiệu năng."
+        },
+        "complete": {
+          "score": 5,
+          "reason": "Draft nêu đủ các yếu tố có thể thay đổi quyết định: 2 test chập chờn, thiếu báo cáo hiệu năng do worker hết thời gian, và không có lỗ hổng mới."
+        },
+        "clear": {
+          "score": 5,
+          "reason": "Draft nêu rõ quyết định CÓ ĐIỀU KIỆN, lý do và một bước tiếp theo cụ thể (chạy lại đầy đủ test, bổ sung báo cáo hiệu năng, xác nhận ổn định trước khi phát hành), cho nhà quản lý phát hành hành động ngay."
+        }
+      },
+      "tokens": 1190,
+      "feedback": "",
+      "draft_tokens": 399
+    }
+  ]
+}

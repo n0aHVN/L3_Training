@@ -1,0 +1,70 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "ok",
+    "S1": "blocker",
+    "P1": "ok"
+  },
+  "case": "checkout",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 2,
+  "best": "Quyết định: CHẶN. Thư viện jwt 2.8 có lỗ hổng mức cao chưa vá; bản 2.9 đã sửa [S1], đây là lỗi chặn theo quy tắc. Test chức năng đạt 214/214 [T1], p95 480 ms dưới ngưỡng 500 ms nhưng tệ hơn 300 ms [P1]. Việc cần làm: nâng lên jwt 2.9, xác nhận lỗ hổng được vá, theo dõi hiệu năng rồi xem xét phát hành lại.",
+  "tokens": 2786,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Đã có 214/214 test đạt [T1], nhưng thư viện jwt 2.8 có lỗ hổng mức cao chưa vá; bản 2.9 đã sửa [S1]. Năng lực p95 480 ms vẫn dưới ngưỡng 500 ms, tuy tệ hơn bản trước 300 ms [P1]. Việc cần làm: chặn phát hành, nâng jwt lên 2.9, xác nhận lỗ hổng được vá và theo dõi hiệu năng trước khi phát hành lại.",
+      "problems": [],
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1157,
+      "feedback": "decision: Theo quy tắc phải là CHẶN (S1 là blocker).",
+      "draft_tokens": 463
+    },
+    {
+      "round": 2,
+      "draft": "Quyết định: CHẶN. Thư viện jwt 2.8 có lỗ hổng mức cao chưa vá; bản 2.9 đã sửa [S1], đây là lỗi chặn theo quy tắc. Test chức năng đạt 214/214 [T1], p95 480 ms dưới ngưỡng 500 ms nhưng tệ hơn 300 ms [P1]. Việc cần làm: nâng lên jwt 2.9, xác nhận lỗ hổng được vá, theo dõi hiệu năng rồi xem xét phát hành lại.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1317,
+      "feedback": "",
+      "draft_tokens": 631
+    }
+  ]
+}

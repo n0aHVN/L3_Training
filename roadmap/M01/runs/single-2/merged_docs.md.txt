@@ -1,0 +1,44 @@
+# price.py documentation
+
+## `discount(price, percent)`
+
+Applies a percentage discount to a price.
+
+- **Parameters**
+  - `price` — the original price (any number).
+  - `percent` — discount percentage, an integer or float from 0 to 100 inclusive.
+- **Default**: none for either argument.
+- **Returns**: the discounted price rounded to 2 decimal places.
+  - `price = 0` returns `0.0`.
+  - `percent = 0` returns the price rounded to 2 decimal places.
+  - `percent = 100` returns `0.0`.
+  - Negative prices are allowed and return a negative discounted price.
+- **Errors**: raises `ValueError` if `percent` is outside 0–100 (including negative, greater than 100, or NaN).
+
+## `addTax(amount, rate=0.1)`
+
+Adds a tax rate to an amount.
+
+- **Parameters**
+  - `amount` — the base amount (any number).
+  - `rate` — tax rate as a fraction (e.g. `0.1` for 10%). Default `0.1`.
+- **Returns**: the amount with tax added, rounded to 2 decimal places.
+  - Default: `addTax(100)` returns `110.0`.
+  - `rate = 0` returns the amount rounded to 2 decimal places.
+  - Negative rates may reduce the amount or produce a negative result.
+  - Negative amounts are allowed and return a negative result.
+- **Errors**: none; invalid/negative numbers are not rejected.
+
+## `total(prices)`
+
+Sums a collection of prices.
+
+- **Parameters**
+  - `prices` — an iterable of numbers.
+- **Default**: none.
+- **Returns**: the sum rounded to 2 decimal places.
+  - Empty list returns `None` (so this function can return `None`).
+  - A single number returns that number rounded to 2 decimal places.
+  - Negative values are allowed.
+  - `None` returns `None`.
+- **Errors**: raises `TypeError` if `prices` is not iterable (e.g. a string) or contains non-numeric items.

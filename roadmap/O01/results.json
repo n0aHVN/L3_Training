@@ -1,0 +1,401 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "summary": {
+    "routing": {
+      "correct": 5,
+      "of": 8,
+      "tokens": 17092,
+      "seconds": 19.9,
+      "wrong_cases": [
+        "checkout",
+        "everything_slow",
+        "no_order_mail"
+      ]
+    },
+    "one_agent": {
+      "correct": 8,
+      "of": 8,
+      "tokens": 56257,
+      "seconds": 17.4,
+      "wrong_cases": []
+    },
+    "orchestrator_always": {
+      "correct": 8,
+      "of": 8,
+      "tokens": 66354,
+      "seconds": 43.9,
+      "wrong_cases": []
+    },
+    "chosen": {
+      "correct": 8,
+      "of": 8,
+      "tokens": 35873,
+      "seconds": 31.5,
+      "wrong_cases": []
+    }
+  },
+  "runs": [
+    {
+      "way": "routing",
+      "case": "login",
+      "codes": [
+        "AUTH-401"
+      ],
+      "correct": true,
+      "tokens": 2128,
+      "workers": 1,
+      "seconds": 2.7
+    },
+    {
+      "way": "routing",
+      "case": "cart",
+      "codes": [
+        "CART-12"
+      ],
+      "correct": true,
+      "tokens": 2124,
+      "workers": 1,
+      "seconds": 2.9
+    },
+    {
+      "way": "routing",
+      "case": "mail",
+      "codes": [
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 2118,
+      "workers": 1,
+      "seconds": 2.3
+    },
+    {
+      "way": "routing",
+      "case": "db",
+      "codes": [
+        "DB-101"
+      ],
+      "correct": true,
+      "tokens": 2131,
+      "workers": 1,
+      "seconds": 2.1
+    },
+    {
+      "way": "routing",
+      "case": "old_price",
+      "codes": [
+        "CART-31"
+      ],
+      "correct": true,
+      "tokens": 2115,
+      "workers": 1,
+      "seconds": 3.0
+    },
+    {
+      "way": "routing",
+      "case": "checkout",
+      "codes": [
+        "DB-101"
+      ],
+      "correct": false,
+      "tokens": 2173,
+      "workers": 1,
+      "seconds": 2.1
+    },
+    {
+      "way": "routing",
+      "case": "everything_slow",
+      "codes": [
+        "DB-101"
+      ],
+      "correct": false,
+      "tokens": 2169,
+      "workers": 1,
+      "seconds": 2.3
+    },
+    {
+      "way": "routing",
+      "case": "no_order_mail",
+      "codes": [],
+      "correct": false,
+      "tokens": 2134,
+      "workers": 1,
+      "seconds": 2.5
+    },
+    {
+      "way": "one_agent",
+      "case": "login",
+      "codes": [
+        "AUTH-401"
+      ],
+      "correct": true,
+      "tokens": 7008,
+      "workers": 0,
+      "seconds": 3.0
+    },
+    {
+      "way": "one_agent",
+      "case": "cart",
+      "codes": [
+        "CART-12"
+      ],
+      "correct": true,
+      "tokens": 7004,
+      "workers": 0,
+      "seconds": 1.7
+    },
+    {
+      "way": "one_agent",
+      "case": "mail",
+      "codes": [
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 7001,
+      "workers": 0,
+      "seconds": 2.2
+    },
+    {
+      "way": "one_agent",
+      "case": "db",
+      "codes": [
+        "DB-101"
+      ],
+      "correct": true,
+      "tokens": 7012,
+      "workers": 0,
+      "seconds": 2.4
+    },
+    {
+      "way": "one_agent",
+      "case": "old_price",
+      "codes": [
+        "CART-31"
+      ],
+      "correct": true,
+      "tokens": 7000,
+      "workers": 0,
+      "seconds": 2.3
+    },
+    {
+      "way": "one_agent",
+      "case": "checkout",
+      "codes": [
+        "DB-101",
+        "PAY-502"
+      ],
+      "correct": true,
+      "tokens": 7074,
+      "workers": 0,
+      "seconds": 1.7
+    },
+    {
+      "way": "one_agent",
+      "case": "everything_slow",
+      "codes": [
+        "AUTH-77",
+        "DB-101",
+        "PAY-502"
+      ],
+      "correct": true,
+      "tokens": 7103,
+      "workers": 0,
+      "seconds": 1.8
+    },
+    {
+      "way": "one_agent",
+      "case": "no_order_mail",
+      "codes": [
+        "CART-12",
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 7055,
+      "workers": 0,
+      "seconds": 2.3
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "login",
+      "codes": [
+        "AUTH-401"
+      ],
+      "correct": true,
+      "tokens": 8268,
+      "workers": 4,
+      "seconds": 5.4
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "cart",
+      "codes": [
+        "CART-12"
+      ],
+      "correct": true,
+      "tokens": 8312,
+      "workers": 4,
+      "seconds": 7.8
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "mail",
+      "codes": [
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 8275,
+      "workers": 4,
+      "seconds": 4.4
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "db",
+      "codes": [
+        "DB-101"
+      ],
+      "correct": true,
+      "tokens": 8231,
+      "workers": 4,
+      "seconds": 8.1
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "old_price",
+      "codes": [
+        "CART-31"
+      ],
+      "correct": true,
+      "tokens": 8241,
+      "workers": 4,
+      "seconds": 3.8
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "checkout",
+      "codes": [
+        "DB-101",
+        "PAY-502"
+      ],
+      "correct": true,
+      "tokens": 8311,
+      "workers": 4,
+      "seconds": 6.3
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "everything_slow",
+      "codes": [
+        "AUTH-77",
+        "DB-101",
+        "PAY-502"
+      ],
+      "correct": true,
+      "tokens": 8368,
+      "workers": 4,
+      "seconds": 3.9
+    },
+    {
+      "way": "orchestrator_always",
+      "case": "no_order_mail",
+      "codes": [
+        "CART-12",
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 8348,
+      "workers": 4,
+      "seconds": 4.2
+    },
+    {
+      "way": "chosen",
+      "case": "login",
+      "codes": [
+        "AUTH-401"
+      ],
+      "correct": true,
+      "tokens": 2128,
+      "workers": 1,
+      "seconds": 2.5
+    },
+    {
+      "way": "chosen",
+      "case": "cart",
+      "codes": [
+        "CART-12"
+      ],
+      "correct": true,
+      "tokens": 2124,
+      "workers": 1,
+      "seconds": 2.2
+    },
+    {
+      "way": "chosen",
+      "case": "mail",
+      "codes": [
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 2118,
+      "workers": 1,
+      "seconds": 2.1
+    },
+    {
+      "way": "chosen",
+      "case": "db",
+      "codes": [
+        "DB-101"
+      ],
+      "correct": true,
+      "tokens": 2131,
+      "workers": 1,
+      "seconds": 2.3
+    },
+    {
+      "way": "chosen",
+      "case": "old_price",
+      "codes": [
+        "CART-31"
+      ],
+      "correct": true,
+      "tokens": 2115,
+      "workers": 1,
+      "seconds": 5.5
+    },
+    {
+      "way": "chosen",
+      "case": "checkout",
+      "codes": [
+        "DB-101",
+        "PAY-502"
+      ],
+      "correct": true,
+      "tokens": 8405,
+      "workers": 4,
+      "seconds": 5.9
+    },
+    {
+      "way": "chosen",
+      "case": "everything_slow",
+      "codes": [
+        "AUTH-77",
+        "DB-101",
+        "PAY-502"
+      ],
+      "correct": true,
+      "tokens": 8442,
+      "workers": 4,
+      "seconds": 6.5
+    },
+    {
+      "way": "chosen",
+      "case": "no_order_mail",
+      "codes": [
+        "CART-12",
+        "MAIL-550"
+      ],
+      "correct": true,
+      "tokens": 8410,
+      "workers": 4,
+      "seconds": 4.5
+    }
+  ]
+}

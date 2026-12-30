@@ -1,0 +1,3 @@
+addTax | 1 | Function name uses camelCase instead of snake_case.
+addTax | 3 | Negative amount and negative rate are allowed and do not raise ValueError as rule 3 requires.
+total | 4 | Returns None for an empty list (and for None input), but a function that returns a number must never return None.

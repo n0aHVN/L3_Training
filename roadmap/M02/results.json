@@ -1,0 +1,84 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "defects": 8,
+  "mean": {
+    "workers": {
+      "found": 7.33,
+      "wrong": 0.0,
+      "tokens": 2655.0,
+      "seconds": 3.47
+    },
+    "single": {
+      "found": 8.0,
+      "wrong": 0.0,
+      "tokens": 1552.67,
+      "seconds": 5.8
+    }
+  },
+  "runs": [
+    {
+      "run": "workers-1",
+      "seconds": 3.8,
+      "tokens": 2635,
+      "failed_workers": [],
+      "retries": 0,
+      "found": 8,
+      "missed": [],
+      "wrong": 0
+    },
+    {
+      "run": "single-1",
+      "seconds": 9.9,
+      "tokens": 1551,
+      "failed_workers": [],
+      "retries": 0,
+      "found": 8,
+      "missed": [],
+      "wrong": 0
+    },
+    {
+      "run": "workers-2",
+      "seconds": 3.7,
+      "tokens": 2668,
+      "failed_workers": [],
+      "retries": 0,
+      "found": 7,
+      "missed": [
+        "slow_lookup"
+      ],
+      "wrong": 0
+    },
+    {
+      "run": "single-2",
+      "seconds": 3.2,
+      "tokens": 1553,
+      "failed_workers": [],
+      "retries": 0,
+      "found": 8,
+      "missed": [],
+      "wrong": 0
+    },
+    {
+      "run": "workers-3",
+      "seconds": 2.9,
+      "tokens": 2662,
+      "failed_workers": [],
+      "retries": 0,
+      "found": 7,
+      "missed": [
+        "slow_lookup"
+      ],
+      "wrong": 0
+    },
+    {
+      "run": "single-3",
+      "seconds": 4.3,
+      "tokens": 1554,
+      "failed_workers": [],
+      "retries": 0,
+      "found": 8,
+      "missed": [],
+      "wrong": 0
+    }
+  ]
+}

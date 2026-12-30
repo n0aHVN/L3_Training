@@ -1,0 +1,18 @@
+{
+  "budget": {"seconds": 45, "steps": 12, "tokens": 20000, "cost_usd": 0.02, "branches": 3},
+  "concurrency": 2,
+  "worker": {"seconds": 12, "max_turns": 3, "max_output": 800, "summary_chars": 300},
+  "call_timeout_s": 5,
+  "retry": {"owner": "Guard in limits.py", "per_call": 2, "per_run": 2, "base_s": 0.5, "max_wait_s": 4},
+  "breaker": {"opens_after": 3, "half_open_after_s": 20},
+  "price_usd_per_million": {"input": 1.0, "output": 5.0},
+  "fallback": {
+    "seconds": "stop new calls, return the finished workers, status PARTIAL",
+    "steps": "same",
+    "tokens": "same",
+    "cost_usd": "same",
+    "branches": "extra workers are not started and are named as missing",
+    "worker_failed": "named as missing with the reason, the others are kept",
+    "breaker_open": "calls are refused at once, the worker is named as missing"
+  }
+}

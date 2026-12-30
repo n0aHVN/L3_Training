@@ -1,0 +1,114 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "threshold": 4.2,
+  "runs": [
+    {
+      "case": "checkout",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 1111,
+      "tokens": 1111
+    },
+    {
+      "case": "search",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 1015,
+      "tokens": 1015
+    },
+    {
+      "case": "mail",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 1007,
+      "tokens": 1007
+    },
+    {
+      "case": "login",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 1035,
+      "tokens": 1035
+    },
+    {
+      "case": "report",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 1055,
+      "tokens": 1055
+    },
+    {
+      "case": "upload",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 1013,
+      "tokens": 1013
+    }
+  ]
+}

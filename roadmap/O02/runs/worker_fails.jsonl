@@ -1,0 +1,16 @@
+{"event": "start", "model": "upstage/solar-mini-4-5", "run": "worker_fails"}
+{"at_s": 0.0, "event": "worker_start", "worker": "dependencies"}
+{"at_s": 0.0, "event": "worker_start", "worker": "settings"}
+{"at_s": 0.0, "event": "call_failed", "worker": "settings", "attempt": 1, "error": "HTTP 429 injected: too many requests", "kind": "transient", "retry_in_s": 1, "breaker": "closed"}
+{"at_s": 1.61, "event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 173, "worker": "dependencies"}
+{"at_s": 1.61, "event": "stop", "status": "model_done", "turns": 1, "tokens": 173, "seconds": 1.6, "text": "The line `requests==2.5.0 (released 2015)` is risky due to its age, likely missing years of security patches and compatibility fixes. `pytest==9.1.0 (released 2026)` may be a very new major version with uncertain stability.", "worker": "dependencies"}
+{"at_s": 1.61, "event": "worker_end", "worker": "dependencies", "ok": true, "summary": "The line `requests==2.5.0 (released 2015)` is risky due to its age, likely missing years of security patches and compatibility fixes. `pytest==9.1.0 (released 2026)` may be a very new major version with uncertain stability."}
+{"at_s": 1.61, "event": "worker_start", "worker": "permissions"}
+{"at_s": 1.97, "event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 137, "worker": "settings"}
+{"at_s": 1.97, "event": "stop", "status": "model_done", "turns": 1, "tokens": 137, "seconds": 2.0, "text": "`DEBUG = True` can leak sensitive error details and settings; `ALLOWED_HOSTS = ['*']` permits arbitrary hosts, enabling host-header attacks.", "worker": "settings"}
+{"at_s": 1.97, "event": "worker_end", "worker": "settings", "ok": true, "summary": "`DEBUG = True` can leak sensitive error details and settings; `ALLOWED_HOSTS = ['*']` permits arbitrary hosts, enabling host-header attacks."}
+{"at_s": 6.61, "event": "call_failed", "worker": "permissions", "attempt": 1, "error": "timeout injected: the scanner did not answer", "kind": "transient", "retry_in_s": 0.43, "breaker": "closed"}
+{"at_s": 12.04, "event": "call_failed", "worker": "permissions", "attempt": 2, "error": "timeout injected: the scanner did not answer", "kind": "transient", "retry_in_s": null, "breaker": "closed"}
+{"at_s": 12.04, "event": "stop", "status": "api_error", "turns": 0, "tokens": 0, "seconds": 10.4, "text": "ApiError: timeout injected: the scanner did not answer", "worker": "permissions"}
+{"at_s": 12.04, "event": "worker_end", "worker": "permissions", "ok": false, "reason": "api_error: ApiError: timeout injected: the scanner did not answer"}
+{"event": "result", "status": "PARTIAL", "results": {"dependencies": "The line `requests==2.5.0 (released 2015)` is risky due to its age, likely missing years of security patches and compatibility fixes. `pytest==9.1.0 (released 2026)` may be a very new major version with uncertain stability.", "settings": "`DEBUG = True` can leak sensitive error details and settings; `ALLOWED_HOSTS = ['*']` permits arbitrary hosts, enabling host-header attacks."}, "missing": [{"worker": "permissions", "reason": "api_error: ApiError: timeout injected: the scanner did not answer"}], "used": {"steps": 5, "tokens": 310, "cost_usd": 1.8e-05, "branches": 3, "seconds": 12.0, "retries": 2}}

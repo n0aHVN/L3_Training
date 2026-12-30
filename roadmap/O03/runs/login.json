@@ -1,0 +1,70 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "blocker",
+    "S1": "ok",
+    "P1": "ok"
+  },
+  "case": "login",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 2,
+  "best": "Quyết định: CHẶN. Lý do: 3/60 test đăng nhập trượt cả 3 lần chạy, cho thấy test chức năng chính có rủi ro blocker [T1]. Không có lỗ hổng mới [S1]; p95 150 ms dưới ngưỡng 300 ms [P1]. Việc cần làm: chặn phát hành, xác minh và sửa 3 test đăng nhập, chạy lại toàn bộ trước khi xem xét phát hành.",
+  "tokens": 2583,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Lý do: 3/60 test đăng nhập trượt cả 3 lần chạy → rủi ro chức năng chưa rõ, cần kiểm tra dù chưa xác nhận là lỗi chặn [T1]. Không có lỗ hổng mới [S1]; hiệu năng p95 150 ms dưới ngưỡng 300 ms [P1]. Việc cần làm: xác minh 3 test đăng nhập, kết luận trước khi phát hành rộng.",
+      "problems": [],
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (T1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1075,
+      "feedback": "decision: Theo quy tắc phải là CHẶN (T1 là blocker).",
+      "draft_tokens": 422
+    },
+    {
+      "round": 2,
+      "draft": "Quyết định: CHẶN. Lý do: 3/60 test đăng nhập trượt cả 3 lần chạy, cho thấy test chức năng chính có rủi ro blocker [T1]. Không có lỗ hổng mới [S1]; p95 150 ms dưới ngưỡng 300 ms [P1]. Việc cần làm: chặn phát hành, xác minh và sửa 3 test đăng nhập, chạy lại toàn bộ trước khi xem xét phát hành.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1213,
+      "feedback": "",
+      "draft_tokens": 567
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+*   d965092 Merge session/review
+|\  
+| * 0dde574 review: work of this session
+| | review.md
+* |   15f917a Merge session/docs
+|\ \  
+| * | cbfaa7f docs: work of this session
+| |/  
+| |   docs.md
+* |   6ecda65 Merge session/tests
+|\ \  
+| |/  
+|/|   
+| * 78f7e9a tests: work of this session
+|/  
+|   test_price.py
+* 8cc97c9 Start: price.py, STYLE.md, shared test
+  STYLE.md
+  price.py
+  test_shared.py

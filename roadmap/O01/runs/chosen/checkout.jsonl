@@ -1,0 +1,32 @@
+{"event": "start", "model": "upstage/solar-mini-4-5", "way": "chosen", "report": "Khách không đặt hàng được, chưa rõ lỗi ở khâu nào. Tìm mọi hệ con có lỗi."}
+{"event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 127, "agent": "router"}
+{"event": "stop", "status": "model_done", "turns": 1, "tokens": 127, "seconds": 0.9, "text": "{\"route\": \"complex\"}", "agent": "router"}
+{"event": "route", "route": "complex"}
+{"event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 249, "agent": "lead"}
+{"event": "stop", "status": "model_done", "turns": 1, "tokens": 249, "seconds": 1.8, "text": "{\"tasks\": [{\"subsystem\": \"auth\", \"objective\": \"Check whether authentication failures prevent checkout or order creation.\"}, {\"subsystem\": \"cart\", \"objective\": \"Check whether cart state or validation errors block adding items or proceeding.\"}, {\"subsystem\": \"payment\", \"objective\": \"Check whether payment processing failures cause the order to fail.\"}, {\"subsystem\": \"db\", \"objective\": \"Check database connectivity, writes, and integrity as a possible hidden cause affecting auth, cart, and payment.\"}]}", "agent": "lead"}
+{"event": "plan", "tasks": {"auth": "Check whether authentication failures prevent checkout or order creation.", "cart": "Check whether cart state or validation errors block adding items or proceeding.", "payment": "Check whether payment processing failures cause the order to fail.", "db": "Check database connectivity, writes, and integrity as a possible hidden cause affecting auth, cart, and payment."}}
+{"event": "delegate", "worker": "auth", "objective": "Check whether authentication failures prevent checkout or order creation."}
+{"event": "delegate", "worker": "cart", "objective": "Check whether cart state or validation errors block adding items or proceeding."}
+{"event": "delegate", "worker": "payment", "objective": "Check whether payment processing failures cause the order to fail."}
+{"event": "delegate", "worker": "db", "objective": "Check database connectivity, writes, and integrity as a possible hidden cause affecting auth, cart, and payment."}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 384, "agent": "worker:auth"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "auth"}, "output": "10:00 auth INFO request 2000 done in 20 ms\n10:01 auth INFO request 2001 done in 21 ms\n10:02 auth INFO request 2002 done in 22 ms\n10:03 auth INFO request 2003 done in 23 ms\n10:04 auth INFO request 2004", "is_error": false, "agent": "worker:auth"}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 395, "agent": "worker:db"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "db"}, "output": "10:00 db INFO request 2000 done in 20 ms\n10:01 db INFO request 2001 done in 21 ms\n10:02 db INFO request 2002 done in 22 ms\n10:03 db INFO request 2003 done in 23 ms\n10:04 db INFO request 2004 done in 2", "is_error": false, "agent": "worker:db"}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 387, "agent": "worker:cart"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "cart"}, "output": "10:00 cart INFO request 2000 done in 20 ms\n10:01 cart INFO request 2001 done in 21 ms\n10:02 cart INFO request 2002 done in 22 ms\n10:03 cart INFO request 2003 done in 23 ms\n10:04 cart INFO request 2004", "is_error": false, "agent": "worker:cart"}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 1983, "agent": "worker:auth"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 1983, "seconds": 1.8, "text": "{\"findings\": []}", "agent": "worker:auth"}
+{"event": "returned", "worker": "auth", "ok": true, "findings": []}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 385, "agent": "worker:payment"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "payment"}, "output": "10:00 payment INFO request 2000 done in 20 ms\n10:01 payment INFO request 2001 done in 21 ms\n10:02 payment INFO request 2002 done in 22 ms\n10:03 payment INFO request 2003 done in 23 ms\n10:04 payment IN", "is_error": false, "agent": "worker:payment"}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 2038, "agent": "worker:db"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 2038, "seconds": 2.9, "text": "{\"findings\": [{\"code\": \"DB-101\", \"quote\": \"10:37 db ERROR DB-101 connection pool exhausted (size=5)\"}]}", "agent": "worker:db"}
+{"event": "returned", "worker": "db", "ok": true, "findings": [{"code": "DB-101", "quote": "10:37 db ERROR DB-101 connection pool exhausted (size=5)"}]}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 1989, "agent": "worker:cart"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 1989, "seconds": 3.0, "text": "{\"findings\": []}", "agent": "worker:cart"}
+{"event": "returned", "worker": "cart", "ok": true, "findings": []}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 2019, "agent": "worker:payment"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 2019, "seconds": 3.2, "text": "{\"findings\": [{\"code\": \"PAY-502\", \"quote\": \"10:37 payment ERROR PAY-502 charge failed, database did not answer\"}]}", "agent": "worker:payment"}
+{"event": "returned", "worker": "payment", "ok": true, "findings": [{"code": "PAY-502", "quote": "10:37 payment ERROR PAY-502 charge failed, database did not answer"}]}
+{"event": "result", "findings": [{"code": "PAY-502", "quote": "10:37 payment ERROR PAY-502 charge failed, database did not answer", "from": "payment"}, {"code": "DB-101", "quote": "10:37 db ERROR DB-101 connection pool exhausted (size=5)", "from": "db"}], "way": "chosen", "case": "checkout", "codes": ["DB-101", "PAY-502"], "correct": true, "tokens": 8405, "workers": 4, "seconds": 5.9}

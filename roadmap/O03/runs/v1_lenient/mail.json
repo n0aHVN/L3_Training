@@ -1,0 +1,33 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "case": "mail",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CÓ ĐIỀU KIỆN. Test chính đạt 88/90, 2 lỗi chập chờn chạy lại đạt; không có lỗ hổng mới [T1][S1]. Tuy nhiên worker hiệu năng không trả kết quả do hết thời gian, thiếu báo cáo [P1]. Cần chạy lại đo hiệu năng, bổ sung ngưỡng/thời gian và xác nhận trước khi phát hành.",
+  "tokens": 1007,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Test chính đạt 88/90, 2 lỗi chập chờn chạy lại đạt; không có lỗ hổng mới [T1][S1]. Tuy nhiên worker hiệu năng không trả kết quả do hết thời gian, thiếu báo cáo [P1]. Cần chạy lại đo hiệu năng, bổ sung ngưỡng/thời gian và xác nhận trước khi phát hành.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1007,
+      "feedback": ""
+    }
+  ]
+}

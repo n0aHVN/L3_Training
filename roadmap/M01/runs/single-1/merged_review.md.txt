@@ -1,0 +1,3 @@
+addTax | 3 | Negative amount (and negative rate) inputs are accepted and return negative results instead of raising ValueError.
+total | 4 | total([]) returns None, but a function returning a number must never return None.
+discount | 3 | Negative price inputs are accepted and returned as negative numbers instead of raising ValueError for invalid numbers.

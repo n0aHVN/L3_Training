@@ -1,0 +1,70 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "ok",
+    "S1": "warning",
+    "P1": "blocker"
+  },
+  "case": "upload",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 2,
+  "best": "Quyết định: CHẶN\nLý do: 73/73 test đạt [T1], nhưng tải file 50 MB mất 42 giây, vượt ngưỡng 30 giây, là lỗi hiệu năng chặn [P1]; khoá API thử hết hạn sau 5 ngày cũng là rủi ro [S1].\nViệc cần làm: tối ưu tải về ≤30 giây [P1], gia hạn/khoá API môi trường thử [S1], rồi chạy lại kiểm thử và duyệt.",
+  "tokens": 2641,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\nLý do: chức năng chính đạt 73/73 [T1], nhưng có rủi ro hiệu năng (50 MB mất 42 giây, vượt ngưỡng 30 giây) [P1] và khoá API môi trường thử hết hạn sau 5 ngày [S1].\nViệc cần làm: tối ưu tải để đạt ngưỡng [P1]; gia hạn/khóa API môi trường thử [S1]; xác nhận lại trước khi phát hành.",
+      "problems": [],
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là warning, P1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1089,
+      "feedback": "decision: Theo quy tắc phải là CHẶN (S1 là warning, P1 là blocker).",
+      "draft_tokens": 429
+    },
+    {
+      "round": 2,
+      "draft": "Quyết định: CHẶN\nLý do: 73/73 test đạt [T1], nhưng tải file 50 MB mất 42 giây, vượt ngưỡng 30 giây, là lỗi hiệu năng chặn [P1]; khoá API thử hết hạn sau 5 ngày cũng là rủi ro [S1].\nViệc cần làm: tối ưu tải về ≤30 giây [P1], gia hạn/khoá API môi trường thử [S1], rồi chạy lại kiểm thử và duyệt.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1259,
+      "feedback": "",
+      "draft_tokens": 597
+    }
+  ]
+}

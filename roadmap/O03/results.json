@@ -1,0 +1,196 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "threshold": 4.5,
+  "runs": [
+    {
+      "case": "checkout",
+      "set": "tuning",
+      "status": "passed",
+      "rounds": 2,
+      "best_round": 2,
+      "score_before": 3.8,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 463,
+      "tokens": 2786
+    },
+    {
+      "case": "search",
+      "set": "tuning",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 421,
+      "tokens": 1365
+    },
+    {
+      "case": "mail",
+      "set": "tuning",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 399,
+      "tokens": 1478
+    },
+    {
+      "case": "login",
+      "set": "tuning",
+      "status": "passed",
+      "rounds": 2,
+      "best_round": 2,
+      "score_before": 3.8,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 422,
+      "tokens": 2583
+    },
+    {
+      "case": "report",
+      "set": "tuning",
+      "status": "passed",
+      "rounds": 2,
+      "best_round": 2,
+      "score_before": 3.8,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 411,
+      "tokens": 2564
+    },
+    {
+      "case": "upload",
+      "set": "tuning",
+      "status": "passed",
+      "rounds": 2,
+      "best_round": 2,
+      "score_before": 3.8,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 429,
+      "tokens": 2641
+    },
+    {
+      "case": "coupon",
+      "set": "holdout",
+      "status": "passed",
+      "rounds": 2,
+      "best_round": 2,
+      "score_before": 3.8,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": false,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 394,
+      "tokens": 2469
+    },
+    {
+      "case": "profile",
+      "set": "holdout",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 420,
+      "tokens": 1357
+    },
+    {
+      "case": "chat",
+      "set": "holdout",
+      "status": "passed",
+      "rounds": 1,
+      "best_round": 1,
+      "score_before": 5.0,
+      "score_after": 5.0,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 419,
+      "tokens": 1365
+    },
+    {
+      "case": "help",
+      "set": "holdout",
+      "status": "no_improvement",
+      "rounds": 2,
+      "best_round": 1,
+      "score_before": 4.2,
+      "score_after": 4.2,
+      "key_before": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "key_after": {
+        "decision_right": true,
+        "all_risks_cited": true
+      },
+      "tokens_first_draft": 361,
+      "tokens": 1889
+    }
+  ]
+}

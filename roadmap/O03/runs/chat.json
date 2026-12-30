@@ -1,0 +1,43 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "ok",
+    "S1": "blocker",
+    "P1": "ok"
+  },
+  "case": "chat",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CHẶN\n\nLỗ hổng mức cao cho phép đọc tin nhắn của người khác và chưa có bản vá, nên là lỗi chặn [S1]. Cần chặn phát hành, vá lỗ hổng, kiểm thử lại và xác nhận hiệu năng p95 80 ms vẫn dưới ngưỡng 100 ms [P1]. Test 150/150 đạt [T1], nhưng chưa đủ để bù rủi ro bảo mật.",
+  "tokens": 1365,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CHẶN\n\nLỗ hổng mức cao cho phép đọc tin nhắn của người khác và chưa có bản vá, nên là lỗi chặn [S1]. Cần chặn phát hành, vá lỗ hổng, kiểm thử lại và xác nhận hiệu năng p95 80 ms vẫn dưới ngưỡng 100 ms [P1]. Test 150/150 đạt [T1], nhưng chưa đủ để bù rủi ro bảo mật.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1069,
+      "feedback": "",
+      "draft_tokens": 419
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+import pytest
+
+import price
+
+
+@pytest.mark.parametrize(
+    "amount, percent, expected",
+    [
+        (100, 0, 100),
+        (100, 100, 0),
+        (100, 50, 50),
+        (199.99, 10, 179.99),
+        (0, 0, 0),
+        (0, 100, 0),
+        (100, 33.33, 66.67),
+        (1234.565, 12, 1086.42),
+        (-100, 50, -50),
+        (-100, 0, -100),
+    ],
+)
+def test_discount_valid(amount, percent, expected):
+    assert price.discount(amount, percent) == expected
+
+
+@pytest.mark.parametrize("percent", [-0.01, -1, -100, 100.01, 101, 1000])
+def test_discount_percent_out_of_range(percent):
+    with pytest.raises(ValueError):
+        price.discount(100, percent)
+
+
+@pytest.mark.parametrize("percent", [float("nan"), float("inf"), float("-inf")])
+def test_discount_non_finite_percent(percent):
+    with pytest.raises(ValueError):
+        price.discount(100, percent)
+
+
+@pytest.mark.parametrize("amount", ["100", None, [100], {"amount": 100}, object()])
+def test_discount_invalid_amount_type(amount):
+    with pytest.raises(TypeError):
+        price.discount(amount, 10)
+
+
+@pytest.mark.parametrize("percent", ["10", None, [10], object()])
+def test_discount_invalid_percent_type(percent):
+    with pytest.raises(TypeError):
+        price.discount(100, percent)
+
+
+@pytest.mark.parametrize(
+    "amount, rate, expected",
+    [
+        (100, 0.1, 110.0),
+        (100, 0, 100.0),
+        (100, 1, 200.0),
+        (199.99, 0.07, 213.99),
+        (0, 0.1, 0.0),
+        (-100, 0.1, -110.0),
+        (-100, 0, -100.0),
+        (0.1, 0.1, 0.11),
+        (1.005, 0, 1.01),
+    ],
+)
+def test_add_tax_valid(amount, rate, expected):
+    assert price.addTax(amount, rate) == expected
+
+
+def test_add_tax_default_rate():
+    assert price.addTax(100) == 110.0
+
+
+def test_add_tax_negative_rate():
+    # Negative rates are accepted and simply scale the amount.
+    assert price.addTax(100, -0.1) == 90.0
+
+
+@pytest.mark.parametrize("amount", ["100", None, [100], {"amount": 100}, object()])
+def test_add_tax_invalid_amount_type(amount):
+    with pytest.raises(TypeError):
+        price.addTax(amount, 0.1)
+
+
+@pytest.mark.parametrize("rate", ["0.1", None, [0.1], object()])
+def test_add_tax_invalid_rate_type(rate):
+    with pytest.raises(TypeError):
+        price.addTax(100, rate)
+
+
+@pytest.mark.parametrize(
+    "prices, expected",
+    [
+        ([], None),
+        ([100], 100.0),
+        ([100, 200], 300.0),
+        ([100, 200, 300], 600.0),
+        ([0.1, 0.2], 0.3),
+        ([100, 0, 200], 300.0),
+        ([100.005, 200.005], 300.01),
+        ([-100, 50], -50.0),
+    ],
+)
+def test_total_valid(prices, expected):
+    assert price.total(prices) == expected
+
+
+def test_total_empty_returns_none():
+    # Current behaviour: an empty sequence yields None.
+    assert price.total([]) is None
+    assert price.total(()) is None
+
+
+@pytest.mark.parametrize(
+    "prices",
+    [
+        None,
+        100,
+        100.5,
+        "100",
+        {"price": 100},
+        object(),
+        (x for x in [100, 200]),
+    ],
+)
+def test_total_invalid_container_type(prices):
+    with pytest.raises(TypeError):
+        price.total(prices)
+
+
+def test_total_invalid_element_type():
+    with pytest.raises(TypeError):
+        price.total([100, "200"])

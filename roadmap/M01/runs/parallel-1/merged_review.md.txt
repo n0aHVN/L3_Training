@@ -1,0 +1,2 @@
+addTax | rule 3 | Invalid rate values are not checked and do not raise ValueError.
+total | rule 4 | Returns None when the input list is empty instead of always returning a number.

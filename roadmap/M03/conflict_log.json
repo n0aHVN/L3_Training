@@ -1,0 +1,82 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "owner": "integration-owner (reconcile.py)",
+  "proposals": [
+    {
+      "worker": "server",
+      "file": "server.py",
+      "source": "wiki_2024.md",
+      "ok": true,
+      "tokens": 273,
+      "unit": "dollars",
+      "quote": "The field amount is a decimal number in dollars, for example 12.5.",
+      "code": "def price_response(product):\n    from decimal import Decimal\n    return {'id': product['id'], 'amount': Decimal(product['price'])}"
+    },
+    {
+      "worker": "client",
+      "file": "client.py",
+      "source": "schema_2026.json",
+      "ok": true,
+      "tokens": 311,
+      "unit": "cents",
+      "quote": "The field amount is a whole number in cents, for example 1250.",
+      "code": "from decimal import Decimal\n\ndef show_price(response):\n    cents = Decimal(response[\"amount\"])\n    dollars = cents / Decimal(100)\n    return f\"${dollars:,.2f}\"\n"
+    }
+  ],
+  "conflicts": [
+    {
+      "kind": "factual",
+      "what": "server says dollars, client says cents"
+    },
+    {
+      "kind": "textual",
+      "what": "both branches edit the same line of API.md"
+    },
+    {
+      "kind": "semantic",
+      "what": "server.py and client.py together fail: test_client_understands_server, test_server_matches_the_recorded_response"
+    }
+  ],
+  "decision": {
+    "unit": "cents",
+    "winner": "client",
+    "source": "schema_2026.json",
+    "evidence": [
+      {
+        "worker": "server",
+        "unit": "dollars",
+        "source": "wiki_2024.md",
+        "quote": "The field amount is a decimal number in dollars, for example 12.5."
+      },
+      {
+        "worker": "client",
+        "unit": "cents",
+        "source": "schema_2026.json",
+        "quote": "The field amount is a whole number in cents, for example 1250."
+      }
+    ],
+    "reason": "The recorded response of the running service has amount 1250 for 12.50 dollars, so the unit is cents, as in schema_2026.json."
+  },
+  "redone": {
+    "worker": "server",
+    "file": "server.py",
+    "source": "schema_2026.json",
+    "ok": true,
+    "tokens": 371,
+    "unit": "cents",
+    "quote": "The field amount is a whole number in cents, for example 1250.",
+    "code": "from decimal import Decimal\n\n\ndef price_response(product):\n    amount = int(Decimal(product['price']) * 100)\n    return {'id': product['id'], 'amount': amount}\n"
+  },
+  "shared_tests_failing": [],
+  "history": [
+    "*   2143e90 Merge server",
+    "|\\  ",
+    "| * 010b349 server: amount in cents",
+    "* | 09bde79 Merge client",
+    "|\\| ",
+    "| * 6ee6ec7 client: amount in cents",
+    "|/  ",
+    "* a0416b4 Start"
+  ],
+  "status": "merged, shared tests pass"
+}

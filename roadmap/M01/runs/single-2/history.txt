@@ -1,0 +1,11 @@
+*   1f4ff1a Merge session/single
+|\  
+| * 85baa8e single: work of this session
+|/  
+|   docs.md
+|   review.md
+|   test_price.py
+* 10054df Start: price.py, STYLE.md, shared test
+  STYLE.md
+  price.py
+  test_shared.py

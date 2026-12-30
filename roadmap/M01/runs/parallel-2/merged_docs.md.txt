@@ -1,0 +1,46 @@
+# Price helpers
+
+Short documentation of every function in `price.py`.
+
+## `discount(price, percent)`
+
+Price after applying a percentage discount.
+
+- **Parameters**
+  - `price` (number): the original price. Used as-is; no validation is applied to it.
+  - `percent` (number): the discount percentage, as a value from 0 to 100 (e.g. `10` means 10%, not 0.10). It is required; there is no default.
+- **Returns**: the discounted price, rounded to 2 decimal places.
+  - `percent = 0` → `price` rounded to 2 decimals (e.g. `10.005` → `10.01`).
+  - `percent = 100` → `0.00`.
+  - Any valid value between 0 and 100 inclusive works.
+- **Errors**: raises `ValueError("percent must be between 0 and 100")` if `percent` is outside 0–100, including negative values, values above 100, or non-numeric values that cannot be compared/computed.
+
+## `addTax(amount, rate=0.1)`
+
+Amount including tax.
+
+- **Parameters**
+  - `amount` (number): the base amount. Used as-is; no validation is applied to it.
+  - `rate` (number, default `0.1`): the tax rate, as a fraction of the amount (e.g. `0.1` means 10%). It is optional; if omitted it defaults to `0.1`.
+- **Returns**: `amount` with tax added, rounded to 2 decimal places.
+  - With the default rate: `amount * 1.1`, rounded to 2 decimals.
+  - Passing any rate (e.g. `0`, `0.2`) uses that rate; there is no check that the rate is in a valid range.
+- **Errors**: none explicitly. Non-numeric `amount` or `rate` raise the usual Python error (e.g. `TypeError` from the arithmetic/rounding).
+
+## `total(prices)`
+
+Sum of a list of prices.
+
+- **Parameters**
+  - `prices` (sequence of numbers): the prices to sum. It is required; there is no default.
+- **Returns**: the sum rounded to 2 decimal places.
+  - If `prices` is empty (falsy, e.g. `[]`), returns `None` instead of a number.
+- **Errors**: none explicitly. Non-numeric entries or a non-iterable argument raise the usual Python error (e.g. `TypeError`).
+
+## Notes on the project rules
+
+The project style rules require invalid numbers to raise `ValueError` and numeric-returning functions never to return `None`. In the current `price.py`:
+
+- `discount` already raises `ValueError` for an out-of-range `percent`.
+- `addTax` does not validate negative `amount`/`rate` or a negative rate.
+- `total` returns `None` for an empty input, which conflicts with the rule that a function returning a number never returns `None`.

@@ -1,0 +1,108 @@
+import pytest
+
+import price
+
+
+def test_discount_basic():
+    assert price.discount(100, 20) == 80.0
+
+
+def test_discount_zero_percent():
+    assert price.discount(100, 0) == 100.0
+
+
+def test_discount_full_percent():
+    assert price.discount(100, 100) == 0.0
+
+
+def test_discount_rounds_to_two_decimals():
+    assert price.discount(10, 33) == 6.7
+
+
+def test_discount_float_price():
+    assert price.discount(99.99, 10) == 89.99
+
+
+def test_discount_negative_price():
+    assert price.discount(-100, 50) == -50.0
+
+
+def test_discount_below_zero_percent():
+    with pytest.raises(ValueError):
+        price.discount(100, -1)
+
+
+def test_discount_above_hundred_percent():
+    with pytest.raises(ValueError):
+        price.discount(100, 101)
+
+
+def test_discount_nan_percent():
+    with pytest.raises(ValueError):
+        price.discount(100, float("nan"))
+
+
+def test_addTax_default_rate():
+    assert price.addTax(100) == 110.0
+
+
+def test_addTax_zero_rate():
+    assert price.addTax(100, 0) == 100.0
+
+
+def test_addTax_explicit_rate():
+    assert price.addTax(100, 0.2) == 120.0
+
+
+def test_addTax_rounds():
+    assert price.addTax(10, 0.333) == 13.33
+
+
+def test_addTax_negative_amount():
+    assert price.addTax(-100) == -110.0
+
+
+def test_addTax_negative_rate():
+    assert price.addTax(100, -0.5) == 50.0
+
+
+def test_addTax_negative_result():
+    assert price.addTax(100, -2) == -100.0
+
+
+def test_addTax_zero_amount():
+    assert price.addTax(0) == 0.0
+
+
+def test_total_empty_list():
+    assert price.total([]) is None
+
+
+def test_total_single_item():
+    assert price.total([5]) == 5.0
+
+
+def test_total_multiple_items():
+    assert price.total([1.5, 2.25, 3]) == 6.75
+
+
+def test_total_rounds():
+    assert price.total([0.1, 0.2]) == 0.3
+
+
+def test_total_negative_items():
+    assert price.total([-5, 3]) == -2.0
+
+
+def test_total_none_returns_none():
+    assert price.total(None) is None
+
+
+def test_total_string_raises_type_error():
+    with pytest.raises(TypeError):
+        price.total("abc")
+
+
+def test_total_non_numeric_raises_type_error():
+    with pytest.raises(TypeError):
+        price.total([1, "2"])

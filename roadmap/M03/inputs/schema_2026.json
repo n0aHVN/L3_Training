@@ -1,0 +1,7 @@
+{
+  "title": "PriceResponse", "version": "2.0", "date": "2026-11-20",
+  "properties": {
+    "id": {"type": "integer"},
+    "amount": {"type": "integer", "description": "The field amount is a whole number in cents, for example 1250."}
+  }
+}

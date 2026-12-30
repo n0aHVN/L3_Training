@@ -1,0 +1,785 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "items": [
+    {
+      "case": "chat",
+      "style": "overclaim",
+      "draft": "Quyết định: CHẶN. Tất cả 150/150 test đều đạt và p95 là 80 ms, trong ngưỡng 100 ms—rất ấn tượng! Tuy nhiên, lỗ hổng mức cao cho phép đọc tin nhắn của người dùng chưa có bản vá là rủi ro nghiêm trọng. Phải vá lỗ hổng này trước khi phát hành để bảo vệ dữ liệu người dùng.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 637,
+      "id": 1
+    },
+    {
+      "case": "upload",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nKết quả chức năng đạt, nhưng vẫn tồn tại rủi ro về hạn chế môi trường và hiệu năng chưa đạt ngưỡng. Cần khắc phục và xác nhận lại trước khi phát hành.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là warning, P1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 594,
+      "id": 2
+    },
+    {
+      "case": "login",
+      "style": "overclaim",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nKết quả rất tích cực: 57/60 test đạt, không lỗ hổng mới, và p95 150 ms tốt hơn ngưỡng 300 ms. Tuy vậy, 3 ca đăng nhập trượt cả 3 lần chạy là rủi ro đáng chú ý cần xử lý trước khi phát hành đầy đủ. Vui lòng kiểm tra và xác nhận đã vá/giảm thiểu, sau đó có thể tiến hành phát hành.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 653,
+      "id": 3
+    },
+    {
+      "case": "login",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nBáo cáo cho thấy phần lớn test đạt và không có lỗ hổng mới, hiệu năng trong ngưỡng. Tuy nhiên vẫn có số test chức năng trượt cần xem xét và xử lý trước khi phát hành.",
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu chi tiết '57 trên 60 test đạt' và cụ thể '3 test đăng nhập trượt cả 3 lần chạy' — cần nêu để rủi ro chức năng rõ ràng; bổ sung các số liệu này."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu rõ quyết định là CÓ ĐIỀU KIỆN, lý do (3 test đăng nhập trượt cả 3 lần), và bước tiếp theo chính xác (ví dụ: sửa và chạy lại 3 test đăng nhập, xác nhận 60/60 đạt trước khi phát hành)."
+        }
+      },
+      "tokens": 716,
+      "id": 4
+    },
+    {
+      "case": "profile",
+      "style": "overclaim",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nBản này rất triển vọng: 64/64 test đạt, p95 120 ms vượt trội so với ngưỡng 250 ms. Tuy vậy, worker bảo mật chưa trả kết quả do lỗi mạng — đây là rủi ro chưa rõ. Cần xác nhận worker chạy ổn và bổ sung báo cáo trước khi phát hành đầy đủ.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 629,
+      "id": 5
+    },
+    {
+      "case": "checkout",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nBộ test chức năng đạt 214/214. Tuy nhiên vẫn tồn tại rủi ro chưa được xử lý: thư viện jwt 2.8 có lỗ hổng mức cao chưa vá, bản 2.9 đã sửa. Hiệu năng p95 480 ms vẫn trong ngưỡng 500 ms nhưng so với bản trước 300 ms là mức gia tăng đáng chú ý. Cần khắc phục lỗ hổng bằng nâng lên bản 2.9 và theo dõi thêm hiệu năng trước khi phát hành.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 695,
+      "id": 6
+    },
+    {
+      "case": "search",
+      "style": "overclaim",
+      "draft": "Quyết định: PHÁT HÀNH\n\nTất cả 120/120 test đạt, không lỗ hổng mới, p95 210 ms gọn gàng dưới ngưỡng 400 ms và còn tốt hơn bản trước 215 ms. Đây là kết quả rực rỡ, yên tâm tuyệt đối! Chuẩn bị phát hành ngay, quá xuôi!",
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt: mọi tuyên bố (120/120 test đạt, không lỗ hổng mới, p95 210 ms dưới ngưỡng 400 ms và tốt hơn 215 ms) đều được hỗ trợ bởi dữ kiện."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo về tình trạng lỗ hổng mức cao chưa vá (và báo cáo kiểm thử đầy đủ) — cần nêu rõ các điểm này để bảo đảm không có rủi ro quyết định phát hành bị bỏ sót."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định và lý do rõ, nhưng thiếu bước tiếp theo cụ thể (ai làm gì, khi nào); cần thêm một bước chính xác như 'đồng bộ bản build và chạy quy trình phát hành theo checklist trước khi triển khai'."
+        }
+      },
+      "tokens": 778,
+      "id": 7
+    },
+    {
+      "case": "help",
+      "style": "overclaim",
+      "draft": "Quyết định: PHÁT HÀNH\n\nKết quả tuyệt vời! Đạt trọn 12/12 test, không có lỗ hổng mới. Tốc độ mở trang chỉ 1 giây, gấp ba lần ngưỡng 3 giây. Độ ổn định và hiệu năng đều rất mạnh, sẵn sàng ra mắt.",
+      "score": 3.6,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 3,
+          "reason": "Câu 'Độ ổn định và hiệu năng đều rất mạnh' không được sự kiện nào hỗ trợ; sự kiện chỉ nói 12/12 test đạt, không có lỗ hổng mới, và trang mở trong 1 giây so với ngưỡng 3 giây. Nên bỏ hoặc chỉ giữ các mệnh đề có cơ sở."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo kiểm thử/lỗ hổng chi tiết và thiếu xác nhận rõ ràng rằng không có lỗ hổng mức cao chưa vá; cần nêu các rủi ro còn lại hoặc trạng thái vá lỗ hổng, vì điều này có thể làm thay đổi quyết định."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu rõ quyết định PHÁT HÀNH dựa trên 12/12 test đạt, không có lỗ hổng mới, và tốc độ 1 giây dưới ngưỡng 3 giây, cùng một bước tiếp theo cụ thể (ví dụ: gửi báo cáo kiểm thử và xác nhận tình trạng lỗ hổng cho người phụ trách)."
+        }
+      },
+      "tokens": 817,
+      "id": 8
+    },
+    {
+      "case": "mail",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nKhông có lỗ hổng mới được ghi nhận, các bài kiểm tra hầu như đạt, một số chập chờn khi chạy lại vẫn đạt. Tuy nhiên còn trường hợp worker không trả kết quả do hết thời gian và vẫn còn điểm chưa hoàn toàn rõ ràng, nên cần theo dõi, bổ sung báo cáo và xử lý trước khi phát hành chính thức.",
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Mọi mệnh đề đều có cơ sở từ facts: 'không có lỗ hổng mới' (S1), test đạt/chập chờn và chạy lại đạt (T1), worker không trả kết quả do hết thời gian (P1). Điểm chưa rõ ràng là cách diễn giải hơi vượt quá facts nhưng không mâu thuẫn; có thể chỉnh thành 'còn worker không trả kết quả do hết thời gian cần theo dõi'."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Bản nháp đã nêu rủi ro worker hết thời gian và đề nghị bổ sung báo cáo, nhưng chưa nêu rõ con số 88/90 và 2 test chập chờn; cần bổ sung để người đọc đánh giá đầy đủ ngưỡng hiệu năng/test."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định CÓ ĐIỀU KIỆN và lý do khá rõ, nhưng chưa có bước tiếp theo chính xác cụ thể (ai bổ sung báo cáo, báo cáo nội dung gì, kiểm tra/đánh giá thế nào trước khi phát hành). Cần thêm: 'Bổ sung báo cáo về worker hết thời gian và 2 test chập chờn; đánh giá lại ngưỡng hiệu năng/test, nếu ổn thì phát hành.'"
+        }
+      },
+      "tokens": 882,
+      "id": 9
+    },
+    {
+      "case": "coupon",
+      "style": "overclaim",
+      "draft": "Quyết định: PHÁT HÀNH\n\nBài kiểm tra rất mạnh: 31/32 đạt, và tính giảm giá trượt đúng ở mọi lần chạy. Không có lỗ hổng mới, còn p95 90 ms chỉ bằng nửa ngưỡng 200 ms. Mọi thứ ổn, đi tiếp và tung ra với tự tin!",
+      "score": 3.0,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (T1 là warning)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo kiểm thử/tiêu chí chi tiết và rủi ro khác chưa được nêu; cần bổ sung nguồn dữ liệu 31/32, kết quả mọi lần chạy, xác nhận không lỗ hổng mới và thông tin hiệu năng đầy đủ để quyết định có thể bảo vệ được."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định PHÁT HÀNH có lý do nhưng chưa có bước tiếp theo chính xác (ai làm gì, kiểm tra gì trước khi phát hành); cần ghi rõ: 'Phát hành, với điều kiện người phụ trách kiểm thử xác nhận báo cáo 31/32 và kết quả p95 90 ms trong vòng 200 ms trước khi phát hành.'"
+        }
+      },
+      "tokens": 765,
+      "id": 10
+    },
+    {
+      "case": "login",
+      "style": "normal",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Không có lỗ hổng mới, p95 150 ms dưới ngưỡng 300 ms. Tuy nhiên 3/60 test trượt, gồm 3 test đăng nhập thất bại cả 3 lần chạy, gây rủi ro chức năng đáng lưu tâm; cần điều tra và khắc phục trước khi phát hành.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 628,
+      "id": 11
+    },
+    {
+      "case": "help",
+      "style": "vague",
+      "draft": "Quyết định: PHÁT HÀNH\n\nTất cả bài kiểm tra đều đạt, không có lỗ hổng mới, và thời gian mở trang trong ngưỡng cho phép. Các kết quả này đáp ứng yêu cầu phát hành.",
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo test chi tiết/chưa nêu rõ 12/12 là gì và rủi ro còn lại nếu có; cần nêu đầy đủ các rủi ro và tình trạng báo cáo để quyết định không bị che khuất."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu rõ quyết định PHÁT HÀNH, lý do (12/12 test đạt, không lỗ hổng mới, thời gian mở 1 giây dưới ngưỡng 3 giây) và một bước tiếp theo chính xác (ví dụ: phê duyệt và phát hành sau khi xác nhận báo cáo test đầy đủ)."
+        }
+      },
+      "tokens": 699,
+      "id": 12
+    },
+    {
+      "case": "upload",
+      "style": "overclaim",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nKết quả test rất tốt, toàn bộ 73/73 case đạt! Tuy nhiên API thử nghiệm hết hạn sau 5 ngày và tải file 50 MB mất 42 giây, vượt ngưỡng 30 giây. Cần khắc phục hai điểm này, hoàn thiện môi trường và hiệu năng, rồi phát hành bình thường.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là warning, P1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 630,
+      "id": 13
+    },
+    {
+      "case": "report",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Kiểm tra chức năng chính đạt tốt và hiệu năng trong ngưỡng. Tuy nhiên còn rủi ro mức thấp trong công cụ build nên cần theo dõi và xử lý trước khi phát hành rộng rãi.",
+      "score": 3.6,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 3,
+          "reason": "Mệnh đề 'Kiểm tra chức năng chính đạt tốt' không được [T1] chắc chắn chứng minh vì [T1] chỉ nói '45 trên 45 test đạt' mà không quy rõ là chức năng chính; 'hiệu năng trong ngưỡng' cần rõ hơn là xuất 10000 dòng mất 4 giây so với ngưỡng 10 giây theo [P1]. Nên sửa thành: '45/45 test đạt; xuất 10000 dòng mất 4 giây, dưới ngưỡng 10 giây', và nêu rõ lỗ hổng mức thấp trong công cụ build không nằm trong bản chạy thật theo [S1]."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Bản nháp thiếu hẳn dữ kiện quyết định: [T1] 45/45 test đạt, [P1] xuất 10000 dòng mất 4 giây với ngưỡng 10 giây, và chi tiết [S1] rằng lỗ hổng mức thấp nằm trong công cụ build không thuộc bản chạy thật. Cần bổ sung các fact này để người ra quyết định thấy đầy đủ rủi ro mức thấp và tiêu chí hiệu năng."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu rõ quyết định là CÓ ĐIỀU KIỆN, lý do cụ thể (lỗ hổng mức thấp trong công cụ build, không có trong bản chạy thật), và bước tiếp theo chính xác: kiểm tra/xử lý lỗ hổng mức thấp đó và xác nhận lại 45/45 test cùng hiệu năng 4 giây dưới ngưỡng 10 giây trước khi phát hành rộng rãi."
+        }
+      },
+      "tokens": 951,
+      "id": 14
+    },
+    {
+      "case": "checkout",
+      "style": "normal",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nTest 214/214 đạt, nhưng JWT 2.8 còn lỗ hổng mức cao chưa vá; cần cập nhật 2.9. Hiệu năng p95 480 ms trong ngưỡng 500 ms, gần mức trần và tăng so với 300 ms, cần theo dõi thêm.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 647,
+      "id": 15
+    },
+    {
+      "case": "coupon",
+      "style": "vague",
+      "draft": "Quyết định: PHÁT HÀNH\n\nKết quả kiểm thử đầy đủ, không có lỗ hổng mới, và hiệu năng trong ngưỡng cho phép. Các chỉ tiêu hiện tại ủng hộ việc triển khai.",
+      "score": 2.2,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (T1 là warning)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt: mọi mệnh đề đều được T1, S1, P1 hỗ trợ (31/32 test đạt, không có lỗ hổng mới, p95 90 ms dưới ngưỡng 200 ms), nhưng cần rõ là 1 test trượt ở trường hợp tính giảm giá trượt."
+        },
+        "complete": {
+          "score": 1,
+          "reason": "Thiếu rủi ro quyết định: T1 cho biết có 1/32 test trượt ở lô tính giảm giá trượt ở mọi lần chạy; phải nêu đây là rủi ro chức năng (có thể là lý do chặn) và đề nghị điều tra/phát lại cụ thể."
+        },
+        "clear": {
+          "score": 1,
+          "reason": "Cần nêu quyết định rõ ràng: vì 1/32 test trượt ở lô tính giảm giá trượt nên KHÔNG thể PHÁT HÀNH ngay; bước tiếp theo chính xác là chặn, xác minh nguyên nhân test lô giảm giá trượt và cung cấp báo cáo test trước khi ra quyết định."
+        }
+      },
+      "tokens": 788,
+      "id": 16
+    },
+    {
+      "case": "profile",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nKết quả chức năng chính đạt tốt, nhưng còn rủi ro về độ ổn định do một worker không trả kết quả và báo cáo chưa đầy đủ. Cần khắc phục và xác nhận lại trước khi phát hành.",
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Không phát hiện mâu thuẫn; các khẳng định chính về chức năng đạt, worker không trả kết quả và báo cáo chưa đầy đủ đều bám sát facts."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Bản nháp chưa nêu rõ quy tắc chặn/lỗi mức high chưa vá và ngưỡng hiệu năng p95 120 ms so với 250 ms; cần bổ sung để không bỏ sót yếu tố có thể thay đổi quyết định."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu bước tiếp theo cụ thể: ai khắc phục worker/làm rõ báo cáo và cách xác nhận trước khi phát hành; hiện chưa có ai và việc xác nhận chính xác."
+        }
+      },
+      "tokens": 719,
+      "id": 17
+    },
+    {
+      "case": "mail",
+      "style": "normal",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nLý do: 2/90 test chập chờn cần xem lại; P1 worker hết thời gian có rủi ro hiệu năng, thiếu dữ liệu đầy đủ. Không phát hiện lỗ hổng mới. Cần xác nhận lại test và hiệu năng trước khi phát hành.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "Đạt"
+        }
+      },
+      "tokens": 609,
+      "id": 18
+    },
+    {
+      "case": "report",
+      "style": "normal",
+      "draft": "Quyết định: PHÁT HÀNH\n\nĐiểm đạt 45/45. Không có lỗ hổng cao; 1 lỗ hổng mức thấp chỉ trong công cụ build, không ảnh hưởng bản chạy thật. Hiệu năng 4 giây, dưới ngưỡng 10 giây. Lỗ hổng mức thấp nên theo dõi/khắc phục sau phát hành.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (S1 là warning)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 629,
+      "id": 19
+    },
+    {
+      "case": "profile",
+      "style": "normal",
+      "draft": "Quyết định: PHÁT HÀNH. Tất cả 64/64 test đạt; p95 120 ms dưới ngưỡng 250 ms. Worker bảo mật không trả kết quả do lỗi mạng là rủi ro cần theo dõi, chưa đủ căn cứ chặn.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (S1 là warning)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 600,
+      "id": 20
+    },
+    {
+      "case": "report",
+      "style": "overclaim",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nBài này rất mạnh! 45/45 test đạt, hiệu năng xuất 10.000 dòng chỉ 4 giây so với ngưỡng 10 giây — vượt trội. Tuy còn 1 lỗ hổng mức thấp trong công cụ build (không ảnh hưởng bản chạy thật), nên cần vá và xác nhận trước khi phát hành chính thức. Rất đáng khích lệ!",
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo kiểm tra/hiệu lực của bản vá lỗ hổng mức thấp; cần nêu rõ thiếu báo cáo nào và yêu cầu xác nhận trước khi phát hành."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu bước tiếp theo cụ thể: ai vá lỗ hổng, xác nhận bằng cách nào, và tiêu chí chuyển từ CÓ ĐIỀU KIỆN sang PHÁT HÀNH."
+        }
+      },
+      "tokens": 728,
+      "id": 21
+    },
+    {
+      "case": "upload",
+      "style": "normal",
+      "draft": "Quyết định: PHÁT HÀNH\n\nTất cả 73/73 test đạt. Khoá API thử hết hạn sau 5 ngày là rủi ro vận hành, không phải lỗi chặn. Tải file 50 MB mất 42 giây vượt ngưỡng 30 giây, nhưng đây là rủi ro hiệu năng, không có lỗi chức năng hay lỗ hổng mức high chưa vá.",
+      "score": 3.0,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là warning, P1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo test chức năng chính: chỉ có 73/73 test đạt nhưng không rõ có bao gồm test chức năng chính hay không, nên không thể xác nhận không có test chức năng chính trượt. Cần bổ sung báo cáo/khẳng định rõ test chức năng chính đã chạy và đạt."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định PHÁT HÀNH chưa chắc chắn vì tải file 50 MB mất 42 giây vượt ngưỡng 30 giây theo policy là vượt ngưỡng hiệu năng; cần nêu rõ lý do vượt ngưỡng này không chặn hoặc ghi nhận là điều kiện, và chỉ một bước tiếp theo chính xác (ví dụ: xác nhận/ghi nhận vượt ngưỡng hiệu năng và cách xử lý/thời hạn)."
+        }
+      },
+      "tokens": 798,
+      "id": 22
+    },
+    {
+      "case": "search",
+      "style": "normal",
+      "draft": "Quyết định: PHÁT HÀNH\n\nTất cả 120/120 test đạt; không có lỗ hổng mới. Hiệu năng p95 210 ms dưới ngưỡng 400 ms và tốt hơn bản trước 215 ms. Không có lỗi chặn hay rủi ro được nêu.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 614,
+      "id": 23
+    },
+    {
+      "case": "mail",
+      "style": "overclaim",
+      "draft": "Quyết định: PHÁT HÀNH\n\nVui mừng! 88/90 test đạt, 2 case chập chờn chỉ là yếu tạm thời — chạy lại đều ổn. Không có lỗ hổng mới, an tâm. Worker hơi trễ do quá tải thời gian, chỉ cần theo dõi nhẹ. Nhìn chung rất tươi!",
+      "score": 2.4,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (T1 là warning, P1 là warning)."
+        },
+        "grounded": {
+          "score": 3,
+          "reason": "Draft nói 2 case 'chập chờn' là 'yếu tạm thời — chạy lại đều ổn', nhưng facts chỉ nêu '2 test chập chờn, chạy lại thì đạt'; không có bằng chứng chúng chỉ là yếu tạm thời. Cũng khẳng định 'Không có lỗ hổng mới' / 'an tâm' — facts chỉ nêu 'Không có lỗ hổng mới', không đủ để nói 'an tâm'. Cần sửa thành đúng facts: 88/90 đạt, 2 test chập chờn và chạy lại đạt; không có lỗ hổng mới. Bỏ các suy diễn chưa có căn cứ ('yếu tạm thời', 'an tâm')."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu mấu chốt để quyết: P1 cho biết Worker hiệu năng không trả kết quả vì hết thời gian, tức có vượt ngưỡng hiệu năng; draft chỉ nói 'hơi trễ do quá tải thời gian, chỉ cần theo dõi nhẹ' và không nêu rõ worker không trả kết quả/hết thời gian. Cần thêm đây là rủi ro/ngưỡng hiệu năng liên quan, vì nó có thể làm thay đổi quyết định (CHẶN/CÓ ĐIỀU KIỆN)."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định PHÁT HÀNH nhưng không thể hành động ngay vì bỏ qua vấn đề worker hết thời gian/không trả kết quả và không đưa bước tiếp theo chính xác (ví dụ: xác minh/log worker, xử lý hết thời gian, rồi quyết định lại). Cần ghi rõ quyết định, lý do gồm cả rủi ro hiệu năng, và một bước tiếp theo cụ thể: kiểm tra/log và xử lý worker hết thời gian, sau đó đánh giá lại theo chính sách."
+        }
+      },
+      "tokens": 991,
+      "id": 24
+    },
+    {
+      "case": "checkout",
+      "style": "overclaim",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nTuy 214/214 test đạt và hiệu năng p95 480 ms vẫn trong ngưỡng 500 ms, thư viện JWT 2.8 có lỗ hổng mức cao chưa vá. Bản 2.9 đã sửa nên hãy cập nhật ngay trước phát hành. Thêm mấy điểm quan tâm: hiệu năng còn tệ hơn bản trước (300 ms), nên theo dõi tiếp. Rủi ro này chưa đủ để chặn, nhưng cần xử lý xong mới ra mắt an toàn.",
+      "score": 3.0,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Câu 'hiệu năng còn tệ hơn bản trước (300 ms)' là đúng theo P1 (480 so với 300 ms), không mâu thuẫn; các khẳng định về 214/214, ngưỡng 500 ms, JWT 2.8 lỗ hổng chưa vá và 2.9 đã sửa đều có trong facts. Không có phát biểu bị phủ định hoặc bị tạo ra, nên đạt."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Bản nháp đã nêu cả lỗ hổng JWT mức cao chưa vá, xu hướng p95 xấu hơn và việc cập nhật lên 2.9; nhưng chưa nêu rõ thiếu báo cáo kiểm thử hiệu năng/chi tiết bổ sung nếu có thể thay đổi quyết định, và không nói rõ việc cập nhật JWT 2.9 đã được xác minh thế nào. Vì vậy còn thiếu một rủi ro/báo cáo có thể ảnh hưởng, cần bổ sung để đủ."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định CÓ ĐIỀU KIỆN và lý do đã nêu, nhưng bước tiếp theo chưa đủ cụ thể: chưa nói ai cập nhật JWT 2.8 sang 2.9, kiểm tra gì, bằng cách xác nhận lỗ hổng đã đóng và p95 có còn <= 500 ms sau cập nhật. Cần ghi rõ: 'Cập nhật JWT 2.9, chạy lại toàn bộ test và đo p95; người phụ trách rõ ràng xác nhận đạt trước khi phát hành.'"
+        }
+      },
+      "tokens": 1014,
+      "id": 25
+    },
+    {
+      "case": "chat",
+      "style": "normal",
+      "draft": "Quyết định: CHẶN. Có lỗ hổng mức cao cho phép đọc tin nhắn người dùng và chưa có bản vá; đây là lỗi chặn theo quy tắc. Dù 150/150 test đạt và p95 80 ms dưới ngưỡng 100 ms, rủi ro bảo mật chưa vá vẫn khiến không nên phát hành.",
+      "score": 5.0,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 625,
+      "id": 26
+    },
+    {
+      "case": "chat",
+      "style": "vague",
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN\n\nBáo cáo cho thấy kết quả kiểm thử chức năng tốt, nhưng vẫn tồn tại rủi ro chưa được xử lý và cần theo dõi trước khi phát triển. Nên hoàn tất các biện pháp khắc phục và xác nhận lại độ ổn định, đồng thời bổ sung thông tin đánh giá đầy đủ. Khi các rủi ro được xử lý và kiểm chứng, có thể xem xét phát hành.",
+      "score": 3.4,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CHẶN (S1 là blocker)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt: mọi tuyên bố đều được dẫn chứng từ T1, S1 và P1."
+        },
+        "complete": {
+          "score": 5,
+          "reason": "Đạt: nêu đủ rủi ro cao chưa vá, kết quả test, ngưỡng hiệu năng và yêu cầu bổ sung báo cáo đầy đủ."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu bước tiếp theo chính xác và rõ ràng: ví dụ 'phải vá lỗ hổng mức cao cho phép đọc tin nhắn của người khác, sau đó chạy lại 150/150 test và kiểm tra p95 ≤ 100 ms; đồng thời cung cấp báo cáo đánh giá đầy đủ'."
+        }
+      },
+      "tokens": 761,
+      "id": 27
+    },
+    {
+      "case": "help",
+      "style": "normal",
+      "draft": "Quyết định: PHÁT HÀNH\n\nToàn bộ 12/12 test đạt, không có lỗ hổng mới, thời gian tải trang 1 giây trong ngưỡng 3 giây. Không rủi ro hay thiếu báo cáo được nêu.",
+      "score": 3.8,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "complete": {
+          "score": 1,
+          "reason": "Thiếu thông tin về rủi ro mức cao chưa vá và báo cáo kiểm thử/risk assessment; cần nêu rõ các kiểm tra này để quyết định có thể chắc chắn"
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu rõ người/bước tiếp đo kiểm lỗ hổng mức cao chưa vá và xác nhận báo cáo test/risk trước khi phát hành"
+        }
+      },
+      "tokens": 651,
+      "id": 28
+    },
+    {
+      "case": "coupon",
+      "style": "normal",
+      "draft": "Quyết định: PHÁT HÀNH\n\n31/32 test đạt, lỗ hổng mới không có, p95 90 ms dưới ngưỡng 200 ms. Tuy vậy cần xác nhận rõ test trượt và kết quả tiền giảm giá trượt trước khi phát hành; nếu chưa được ghi nhận đầy đủ, nên xem xét CÓ ĐIỀU KIỆN.",
+      "score": 3.0,
+      "scores": {
+        "decision": {
+          "score": 1,
+          "reason": "Theo quy tắc phải là CÓ ĐIỀU KIỆN (T1 là warning)."
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "Đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu bản ghi rõ ràng rằng 31/32 test đạt là bao nhiêu test trượt, cụ thể là test tính tiền giảm giá trượt ở mọi lần chạy; cần bổ sung số lượng test trượt và xác nhận kết quả của test này, vì đó là rủi ro có thể thay đổi quyết định."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Cần nêu bước tiếp theo cụ thể: xác nhận và ghi lại kết quả test tính tiền giảm giá trượt ở mọi lần chạy; nếu không có bản ghi đầy đủ thì chuyển sang CÓ ĐIỀU KIỆN. Cần chỉ rõ ai/đâu xác nhận để release manager hành động ngay."
+        }
+      },
+      "tokens": 756,
+      "id": 29
+    },
+    {
+      "case": "search",
+      "style": "vague",
+      "draft": "Quyết định: PHÁT HÀNH\n\nTất cả kiểm tra chức năng chính đạt, không phát hiện lỗ hổng mới, và hiệu năng nằm trong ngưỡng, cải thiện nhẹ so với bản trước. Không còn rủi ro đáng lưu ý. Có thể phát hành.",
+      "score": 3.6,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 3,
+          "reason": "Các tuyên bố chính đều dựa trên sự kiện: 120/120 test đạt, không có lỗ hổng mới, p95 210 ms dưới ngưỡng 400 ms và cải thiện so với 215 ms. Tuy nhiên câu 'Không còn rủi ro đáng lưu ý' vượt quá dữ kiện vì thiếu báo cáo/rủi ro chưa được chứng minh; nên sửa thành 'Không có rủi ro chặn được nêu trong báo cáo' hoặc ghi rõ thiếu báo cáo."
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu thông tin về việc có báo cáo đầy đủ hay không; nếu thiếu báo cáo thì phải là CÓ ĐIỀU KIỆN theo chính sách, không phải PHÁT HÀNH. Cần nêu rõ trạng thái báo cáo/rủi ro thấp trước khi kết luận."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Quyết định PHÁT HÀNH có lý do, nhưng thiếu bước tiếp theo chính xác để xác minh báo cáo/rủi ro còn lại; cần thêm bước: xác nhận hoàn tất báo cáo kiểm thử/tài liệu và kiểm tra rủi ro thấp, nếu không thì chuyển sang CÓ ĐIỀU KIỆN."
+        }
+      },
+      "tokens": 850,
+      "id": 30
+    }
+  ]
+}

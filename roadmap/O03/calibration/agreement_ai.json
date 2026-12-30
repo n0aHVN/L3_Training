@@ -1,0 +1,9 @@
+{
+  "rated_by": "ai",
+  "texts": 30,
+  "within_one_point": 0.33,
+  "same_pass_or_fail": 0.77,
+  "kappa": 0.44,
+  "evaluator_minus_rater": 1.52,
+  "passed_by_evaluator_only": 2
+}

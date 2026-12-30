@@ -1,0 +1,2 @@
+addTax | 2 | The rate parameter is a fraction (0.1) instead of a percentage from 0 to 100.
+total | 4 | Returns None when prices is empty, but a number-returning function must not return None.

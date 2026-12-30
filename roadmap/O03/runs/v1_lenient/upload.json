@@ -1,0 +1,33 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "case": "upload",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CÓ ĐIỀU KIỆN. Đạt 73/73 test [T1], nhưng tải 50 MB mất 42 giây vượt ngưỡng 30 giây [P1]. Khoá API thử hết hạn sau 5 ngày cũng cần xử lý [S1]. Việc cần làm: tối ưu tải và gia hạn/khóa API trước khi phát hành.",
+  "tokens": 1013,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. Đạt 73/73 test [T1], nhưng tải 50 MB mất 42 giây vượt ngưỡng 30 giây [P1]. Khoá API thử hết hạn sau 5 ngày cũng cần xử lý [S1]. Việc cần làm: tối ưu tải và gia hạn/khóa API trước khi phát hành.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1013,
+      "feedback": ""
+    }
+  ]
+}

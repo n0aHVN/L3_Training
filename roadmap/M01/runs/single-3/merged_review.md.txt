@@ -1,0 +1,4 @@
+discount | 2 | percent is supposed to be a number from 0 to 100, but a non-numeric percent (e.g. a string) raises TypeError instead of being validated per rule 2.
+addTax | 2 | rate is a fraction (default 0.1), but rule 2 requires percentages to be numbers from 0 to 100, never fractions.
+addTax | 3 | negative amount does not raise ValueError; the function performs no validation of invalid numbers.
+total | 4 | total returns None for an empty input, but rule 4 says a function that returns a number never returns None.

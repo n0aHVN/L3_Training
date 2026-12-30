@@ -1,0 +1,163 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "max_quality": 13,
+  "mean": {
+    "parallel": {
+      "quality": 9.33,
+      "tokens": 15912,
+      "seconds": 12.2
+    },
+    "single": {
+      "quality": 9.67,
+      "tokens": 9364,
+      "seconds": 14.5
+    }
+  },
+  "token_multiple": 1.7,
+  "runs": [
+    {
+      "run": "parallel-1",
+      "quality": {
+        "tests": 5,
+        "docs": 4,
+        "review": 2,
+        "total": 11
+      },
+      "tokens": 10721,
+      "seconds": 9.9,
+      "changed": {
+        "tests": [
+          "test_price.py"
+        ],
+        "docs": [
+          "docs.md"
+        ],
+        "review": [
+          "review.md"
+        ]
+      },
+      "collisions": [],
+      "outside": {},
+      "merged": true,
+      "shared_tests": true
+    },
+    {
+      "run": "single-1",
+      "quality": {
+        "tests": 0,
+        "docs": 4,
+        "review": 2,
+        "total": 6
+      },
+      "tokens": 7211,
+      "seconds": 17.0,
+      "changed": {
+        "single": [
+          "docs.md",
+          "review.md",
+          "test_price.py"
+        ]
+      },
+      "collisions": [],
+      "outside": {},
+      "merged": true,
+      "shared_tests": true
+    },
+    {
+      "run": "parallel-2",
+      "quality": {
+        "tests": 0,
+        "docs": 4,
+        "review": 2,
+        "total": 6
+      },
+      "tokens": 25271,
+      "seconds": 16.6,
+      "changed": {
+        "tests": [
+          "test_price.py"
+        ],
+        "docs": [
+          "docs.md"
+        ],
+        "review": [
+          "review.md"
+        ]
+      },
+      "collisions": [],
+      "outside": {},
+      "merged": true,
+      "shared_tests": true
+    },
+    {
+      "run": "single-2",
+      "quality": {
+        "tests": 5,
+        "docs": 4,
+        "review": 3,
+        "total": 12
+      },
+      "tokens": 9035,
+      "seconds": 12.2,
+      "changed": {
+        "single": [
+          "docs.md",
+          "review.md",
+          "test_price.py"
+        ]
+      },
+      "collisions": [],
+      "outside": {},
+      "merged": true,
+      "shared_tests": true
+    },
+    {
+      "run": "parallel-3",
+      "quality": {
+        "tests": 5,
+        "docs": 4,
+        "review": 2,
+        "total": 11
+      },
+      "tokens": 11745,
+      "seconds": 10.2,
+      "changed": {
+        "tests": [
+          "test_price.py"
+        ],
+        "docs": [
+          "docs.md"
+        ],
+        "review": [
+          "review.md"
+        ]
+      },
+      "collisions": [],
+      "outside": {},
+      "merged": true,
+      "shared_tests": true
+    },
+    {
+      "run": "single-3",
+      "quality": {
+        "tests": 5,
+        "docs": 4,
+        "review": 2,
+        "total": 11
+      },
+      "tokens": 11847,
+      "seconds": 14.2,
+      "changed": {
+        "single": [
+          "docs.md",
+          "review.md",
+          "test_price.py"
+        ]
+      },
+      "collisions": [],
+      "outside": {},
+      "merged": true,
+      "shared_tests": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{"event": "start", "model": "upstage/solar-mini-4-5", "way": "chosen", "report": "Có khách mất giỏ hàng, có khách không nhận được email. Tìm mọi hệ con có lỗi."}
+{"event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 125, "agent": "router"}
+{"event": "stop", "status": "model_done", "turns": 1, "tokens": 125, "seconds": 0.6, "text": "{\"route\": \"complex\"}", "agent": "router"}
+{"event": "route", "route": "complex"}
+{"event": "model", "turn": 1, "stop_reason": "end_turn", "tokens_used": 255, "agent": "lead"}
+{"event": "stop", "status": "model_done", "turns": 1, "tokens": 255, "seconds": 1.6, "text": "{\"tasks\": [{\"subsystem\": \"cart\", \"objective\": \"Determine whether lost cart contents result from cart service failures or upstream issues.\"}, {\"subsystem\": \"mail\", \"objective\": \"Determine whether missing customer emails are caused by mail service failure or upstream data issues.\"}, {\"subsystem\": \"auth\", \"objective\": \"Check authentication for failures that could prevent cart recovery or email delivery.\"}, {\"subsystem\": \"db\", \"objective\": \"Check database health and data integrity as a possible hidden cause of cart, payment, or mail failures.\"}]}", "agent": "lead"}
+{"event": "plan", "tasks": {"cart": "Determine whether lost cart contents result from cart service failures or upstream issues.", "mail": "Determine whether missing customer emails are caused by mail service failure or upstream data issues.", "auth": "Check authentication for failures that could prevent cart recovery or email delivery.", "db": "Check database health and data integrity as a possible hidden cause of cart, payment, or mail failures."}}
+{"event": "delegate", "worker": "cart", "objective": "Determine whether lost cart contents result from cart service failures or upstream issues."}
+{"event": "delegate", "worker": "mail", "objective": "Determine whether missing customer emails are caused by mail service failure or upstream data issues."}
+{"event": "delegate", "worker": "auth", "objective": "Check authentication for failures that could prevent cart recovery or email delivery."}
+{"event": "delegate", "worker": "db", "objective": "Check database health and data integrity as a possible hidden cause of cart, payment, or mail failures."}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 387, "agent": "worker:auth"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "auth"}, "output": "10:00 auth INFO request 2000 done in 20 ms\n10:01 auth INFO request 2001 done in 21 ms\n10:02 auth INFO request 2002 done in 22 ms\n10:03 auth INFO request 2003 done in 23 ms\n10:04 auth INFO request 2004", "is_error": false, "agent": "worker:auth"}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 390, "agent": "worker:mail"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "mail"}, "output": "10:00 mail INFO request 2000 done in 20 ms\n10:01 mail INFO request 2001 done in 21 ms\n10:02 mail INFO request 2002 done in 22 ms\n10:03 mail INFO request 2003 done in 23 ms\n10:04 mail INFO request 2004", "is_error": false, "agent": "worker:mail"}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 388, "agent": "worker:cart"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "cart"}, "output": "10:00 cart INFO request 2000 done in 20 ms\n10:01 cart INFO request 2001 done in 21 ms\n10:02 cart INFO request 2002 done in 22 ms\n10:03 cart INFO request 2003 done in 23 ms\n10:04 cart INFO request 2004", "is_error": false, "agent": "worker:cart"}
+{"event": "model", "turn": 1, "stop_reason": "tool_use", "tokens_used": 394, "agent": "worker:db"}
+{"event": "tool", "turn": 1, "name": "read_log", "input": {"subsystem": "db"}, "output": "10:00 db INFO request 2000 done in 20 ms\n10:01 db INFO request 2001 done in 21 ms\n10:02 db INFO request 2002 done in 22 ms\n10:03 db INFO request 2003 done in 23 ms\n10:04 db INFO request 2004 done in 2", "is_error": false, "agent": "worker:db"}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 2024, "agent": "worker:mail"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 2024, "seconds": 1.3, "text": "{\"findings\": [{\"code\": \"MAIL-550\", \"quote\": \"10:37 mail ERROR MAIL-550 sender address rejected\"}]}", "agent": "worker:mail"}
+{"event": "returned", "worker": "mail", "ok": true, "findings": [{"code": "MAIL-550", "quote": "10:37 mail ERROR MAIL-550 sender address rejected"}]}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 1989, "agent": "worker:auth"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 1989, "seconds": 1.4, "text": "{\"findings\": []}", "agent": "worker:auth"}
+{"event": "returned", "worker": "auth", "ok": true, "findings": []}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 2014, "agent": "worker:cart"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 2014, "seconds": 1.4, "text": "{\"findings\": [{\"code\": \"CART-12\", \"quote\": \"10:37 cart ERROR CART-12 session store full\"}]}", "agent": "worker:cart"}
+{"event": "returned", "worker": "cart", "ok": true, "findings": [{"code": "CART-12", "quote": "10:37 cart ERROR CART-12 session store full"}]}
+{"event": "model", "turn": 2, "stop_reason": "end_turn", "tokens_used": 2003, "agent": "worker:db"}
+{"event": "stop", "status": "model_done", "turns": 2, "tokens": 2003, "seconds": 2.3, "text": "{\"findings\": []}", "agent": "worker:db"}
+{"event": "returned", "worker": "db", "ok": true, "findings": []}
+{"event": "result", "findings": [{"code": "CART-12", "quote": "10:37 cart ERROR CART-12 session store full", "from": "cart"}, {"code": "MAIL-550", "quote": "10:37 mail ERROR MAIL-550 sender address rejected", "from": "mail"}], "way": "chosen", "case": "no_order_mail", "codes": ["CART-12", "MAIL-550"], "correct": true, "tokens": 8410, "workers": 4, "seconds": 4.5}

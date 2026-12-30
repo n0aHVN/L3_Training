@@ -1,0 +1,55 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "evaluator_labels": {
+    "T1": "ok",
+    "S1": "ok",
+    "P1": "ok"
+  },
+  "case": "help",
+  "status": "no_improvement",
+  "needs_person": true,
+  "best_round": 1,
+  "best": "Quyết định: PHÁT HÀNH\n\nLý do: 12/12 test đạt [T1], không có lỗ hổng mới [S1], thời trang 1 giây dưới ngưỡng 3 giây [P1].\n\nViệc cần làm: tiếp tục theo dõi sau phát hành.",
+  "tokens": 1889,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: PHÁT HÀNH\n\nLý do: 12/12 test đạt [T1], không có lỗ hổng mới [S1], thời trang 1 giây dưới ngưỡng 3 giây [P1].\n\nViệc cần làm: tiếp tục theo dõi sau phát hành.",
+      "problems": [],
+      "score": 4.2,
+      "scores": {
+        "decision": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 3,
+          "reason": "Thiếu báo cáo/ rủi ro chưa được nêu; cần bổ sung bằng chứng về việc không có lỗ hổng mức cao chưa vá và thiếu báo cáo nếu có, để quyết định không bị che khuất."
+        },
+        "clear": {
+          "score": 3,
+          "reason": "Có quyết định và lý do, nhưng bước tiếp theo không cụ thể ai làm gì; cần nêu rõ: 'Người phụ trách release sẽ [hành động chính xác] trước [thời điểm]'."
+        }
+      },
+      "tokens": 1040,
+      "feedback": "complete: Thiếu báo cáo/ rủi ro chưa được nêu; cần bổ sung bằng chứng về việc không có lỗ hổng mức cao chưa vá và thiếu báo cáo nếu có, để quyết định không bị che khuất.\nclear: Có quyết định và lý do, nhưng bước tiếp theo không cụ thể ai làm gì; cần nêu rõ: 'Người phụ trách release sẽ [hành động chính xác] trước [thời điểm]'.",
+      "draft_tokens": 361
+    },
+    {
+      "round": 2,
+      "draft": "Quyết định: PHÁT HÀNH\n\nLý do: 12/12 test đạt [T1], không có lỗ hổng mới [S1], thời trang 1 giây dưới ngưỡng 3 giây [P1].\n\nViệc cần làm: Người phụ trách release sẽ ghi nhận kết quả kiểm tra rủi ro thấp/ghi nhận rủi ro mới trong nhật ký phát hành trước 24 giờ.",
+      "problems": [
+        "Con số không có trong báo cáo: 24."
+      ],
+      "score": 0,
+      "scores": {},
+      "tokens": 570,
+      "feedback": "Con số không có trong báo cáo: 24.",
+      "draft_tokens": 570
+    }
+  ]
+}

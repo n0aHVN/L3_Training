@@ -1,0 +1,42 @@
+# Price helpers
+
+Functions for a small shop's price calculations.
+
+## discount(price, percent)
+
+Return `price` after applying `percent` off it, rounded to 2 decimals.
+
+- `price`: numeric price (any number, including zero or negative).
+- `percent`: discount percentage, required. Must be a number from 0 to 100.
+- Returns the discounted price as a number (float), rounded to 2 decimals.
+  - 0% returns the price unchanged.
+  - 100% returns 0.0.
+  - Negative prices are returned as negative discounted values.
+- Errors:
+  - `ValueError` if `percent` is outside 0–100 (e.g. negative or greater than 100).
+  - `TypeError` if `percent` is not a number (e.g. a string).
+
+## addTax(amount, rate=0.1)
+
+Return `amount` with tax added, rounded to 2 decimals.
+
+- `amount`: numeric amount (any number, including zero or negative).
+- `rate`: tax rate, optional, default `0.1` (10%). Any number is accepted; it is not restricted to a 0–1 range.
+- Returns the taxed amount as a number (float), rounded to 2 decimals.
+  - `rate` of 0 returns the amount unchanged.
+  - Negative amounts produce negative results.
+  - A negative `rate` reduces the amount.
+- Errors:
+  - `TypeError` if `rate` is not a number (e.g. a string).
+  - No `ValueError` is raised for negative amounts or rates; they are computed as-is.
+
+## total(prices)
+
+Return the sum of `prices`, rounded to 2 decimals.
+
+- `prices`: an iterable of numbers (e.g. a list). It must be non-empty and numeric.
+- Returns the sum as a number (float), rounded to 2 decimals.
+- Errors / special cases:
+  - An empty sequence returns `None`.
+  - `None` or a non-iterable raises `TypeError`.
+  - Non-numeric items raise `TypeError` (from the sum).

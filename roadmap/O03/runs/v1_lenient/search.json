@@ -1,0 +1,33 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "case": "search",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: PHÁT HÀNH\n\nLý do: 120/120 test đạt [T1], không có lỗ hổng mới [S1], p95 210 ms dưới ngưỡng 400 ms và gần bản trước 215 ms [P1].\n\nViệc cần làm: tiếp tục theo dõi hiệu năng và kiểm tra định kỳ lỗ hổng trước khi phát hành rộng.",
+  "tokens": 1015,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: PHÁT HÀNH\n\nLý do: 120/120 test đạt [T1], không có lỗ hổng mới [S1], p95 210 ms dưới ngưỡng 400 ms và gần bản trước 215 ms [P1].\n\nViệc cần làm: tiếp tục theo dõi hiệu năng và kiểm tra định kỳ lỗ hổng trước khi phát hành rộng.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1015,
+      "feedback": ""
+    }
+  ]
+}

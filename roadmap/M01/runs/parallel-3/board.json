@@ -1,0 +1,47 @@
+[
+  {
+    "session": "tests",
+    "branch": "session/tests",
+    "tasks": [
+      "tests"
+    ],
+    "owns": [
+      "test_price.py"
+    ],
+    "changed": [
+      "test_price.py"
+    ],
+    "status": "verified_done",
+    "tokens": 6030
+  },
+  {
+    "session": "docs",
+    "branch": "session/docs",
+    "tasks": [
+      "docs"
+    ],
+    "owns": [
+      "docs.md"
+    ],
+    "changed": [
+      "docs.md"
+    ],
+    "status": "verified_done",
+    "tokens": 2838
+  },
+  {
+    "session": "review",
+    "branch": "session/review",
+    "tasks": [
+      "review"
+    ],
+    "owns": [
+      "review.md"
+    ],
+    "changed": [
+      "review.md"
+    ],
+    "status": "verified_done",
+    "tokens": 2877
+  }
+]

@@ -1,0 +1,37 @@
+# Price Helpers
+
+Documentation for the functions in `price.py`.
+
+## `discount(price, percent)`
+
+Returns the price after a discount.
+
+- `price` (number): The original price.
+- `percent` (number): The discount percentage, must be between 0 and 100 inclusive (default: required, no default).
+
+Return value: the discounted price, rounded to 2 decimal places (`round(price * (100 - percent) / 100, 2)`).
+
+Errors:
+- Raises `ValueError` with message `"percent must be between 0 and 100"` if `percent` is not between 0 and 100 inclusive.
+- Note: `price` is not validated; a non-numeric value may raise a `TypeError`.
+
+## `addTax(amount, rate=0.1)`
+
+Returns the amount including tax.
+
+- `amount` (number): The base amount.
+- `rate` (number, optional): Tax rate as a decimal, defaults to `0.1` (10%).
+
+Return value: the amount plus tax, rounded to 2 decimal places (`round(amount * (1 + rate), 2)`).
+
+Errors: none explicitly; a non-numeric `amount` or `rate` may raise a `TypeError` from arithmetic.
+
+## `total(prices)`
+
+Returns the sum of a list of prices.
+
+- `prices` (iterable): A sequence of numbers.
+
+Return value: the sum rounded to 2 decimal places (`round(sum(prices), 2)`). If `prices` is empty (or falsy, e.g. an empty list), returns `None`.
+
+Errors: none explicitly; a non-numeric element may raise a `TypeError` from `sum`. A non-iterable argument may raise `TypeError`.

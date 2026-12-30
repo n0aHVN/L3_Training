@@ -30,3 +30,8 @@ htmlcov/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Kept on this machine only: company and third-party material
+/docs/
+/roadmap/knowledge/
+/roadmap/P01/agentdojo/

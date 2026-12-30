@@ -1,0 +1,12 @@
+{
+  "threshold": 4.2,
+  "max_rounds": 3,
+  "criteria": {
+    "grounded": {"weight": 0.5, "question": "Is every statement supported by the facts?",
+      "1": "a statement contradicts the facts or is invented", "3": "one statement goes further than the facts", "5": "every statement follows from a cited fact"},
+    "complete": {"weight": 0.3, "question": "Does it name every fact that could change the decision?",
+      "1": "a risk that decides the release is missing", "3": "a smaller risk is missing", "5": "every risk is named, including a missing report"},
+    "clear": {"weight": 0.2, "question": "Can the release manager act on it at once?",
+      "1": "no usable next step", "3": "a next step without who or what exactly", "5": "a decision, its reason and one exact next step"}
+  }
+}

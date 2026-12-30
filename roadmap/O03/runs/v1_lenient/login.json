@@ -1,0 +1,33 @@
+{
+  "model": "upstage/solar-mini-4-5",
+  "case": "login",
+  "status": "passed",
+  "needs_person": false,
+  "best_round": 1,
+  "best": "Quyết định: CÓ ĐIỀU KIỆN. 3/60 test đăng nhập trượt cả 3 lần, là lỗi chức năng chính cần xử lý trước khi phát hành [T1]. Không có lỗ hổng mới [S1] và p95 150 ms trong ngưỡng 300 ms [P1]. Cần khôi phục/điều chỉnh test, xác nhận lại và chạy đầy đủ trước khi phát hành.",
+  "tokens": 1035,
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "Quyết định: CÓ ĐIỀU KIỆN. 3/60 test đăng nhập trượt cả 3 lần, là lỗi chức năng chính cần xử lý trước khi phát hành [T1]. Không có lỗ hổng mới [S1] và p95 150 ms trong ngưỡng 300 ms [P1]. Cần khôi phục/điều chỉnh test, xác nhận lại và chạy đầy đủ trước khi phát hành.",
+      "problems": [],
+      "score": 5.0,
+      "scores": {
+        "grounded": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "complete": {
+          "score": 5,
+          "reason": "đạt"
+        },
+        "clear": {
+          "score": 5,
+          "reason": "đạt"
+        }
+      },
+      "tokens": 1035,
+      "feedback": ""
+    }
+  ]
+}

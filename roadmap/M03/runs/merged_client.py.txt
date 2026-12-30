@@ -1,0 +1,6 @@
+from decimal import Decimal
+
+def show_price(response):
+    cents = Decimal(response["amount"])
+    dollars = cents / Decimal(100)
+    return f"${dollars:,.2f}"

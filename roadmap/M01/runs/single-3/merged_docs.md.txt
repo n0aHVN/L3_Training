@@ -1,0 +1,35 @@
+# Price helpers
+
+`price.py` provides three helpers for prices.
+
+## discount(price, percent)
+
+Return the price after applying `percent`.
+
+- `price`: the original price (number).
+- `percent`: discount percentage, a number from 0 to 100 inclusive (not a fraction).
+- Returns `round(price * (100 - percent) / 100, 2)`.
+  - `percent = 0` returns `price` unchanged.
+  - `percent = 100` returns `0`.
+- Errors: raises `ValueError` if `percent` is outside 0–100 (including negative or above 100). Raises `TypeError` if `percent` is not a number (e.g. a string). A negative `price` is allowed and yields a negative result.
+
+## addTax(amount, rate=0.1)
+
+Return the amount including tax.
+
+- `amount`: the base amount (number).
+- `rate`: tax rate, a number (default `0.1`, i.e. 10%). Note it is used as a fraction, not a percentage.
+- Returns `round(amount * (1 + rate), 2)`.
+  - Default `rate` gives 110% of `amount`.
+  - `rate = 0` returns `amount` unchanged.
+- Errors: none. Negative `amount` is allowed and yields a negative result. Non-numeric inputs fail with `TypeError`.
+
+## total(prices)
+
+Return the sum of a sequence of prices.
+
+- `prices`: an iterable/sequence of numbers.
+- Returns `round(sum(prices), 2)`.
+  - Empty input returns `None`.
+  - A negative or mixed-sign sequence is summed normally.
+- Errors: none for numeric inputs; non-numeric items fail with `TypeError`.

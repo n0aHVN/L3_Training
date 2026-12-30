@@ -1,0 +1,23 @@
+[
+  {
+    "session": "single",
+    "branch": "session/single",
+    "tasks": [
+      "tests",
+      "docs",
+      "review"
+    ],
+    "owns": [
+      "test_price.py",
+      "docs.md",
+      "review.md"
+    ],
+    "changed": [
+      "docs.md",
+      "review.md",
+      "test_price.py"
+    ],
+    "status": "verified_done",
+    "tokens": 11847
+  }
+]

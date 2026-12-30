@@ -1,0 +1,2 @@
+addTax | rule 2 | rate is a tax fraction (0.1) instead of a percentage number from 0 to 100.
+total | rule 4 | returns None when the prices list is empty, although it returns a number otherwise.
