@@ -10,7 +10,7 @@ Gộp báo cáo của ba worker (test, bảo mật, hiệu năng) thành một k
 | Bản trước, bản sau và nhận xét từng vòng | [runs/](runs/), ví dụ [login.json](runs/login.json) |
 | Số đo | [results.json](results.json) |
 | Lần chạy đầu, khi bộ chấm còn quá dễ dãi | [runs/v1_lenient/](runs/v1_lenient/) |
-| **Bộ hiệu chuẩn, người mới chấm 10 trên 30 bài** | [to_rate.md](calibration/to_rate.md), [human_ratings.csv](calibration/human_ratings.csv), [calibrate.py](calibrate.py) |
+| **Hiệu chuẩn với 30 điểm của người** | [agreement_human.json](calibration/agreement_human.json), [human_ratings.csv](calibration/human_ratings.csv), [to_rate.md](calibration/to_rate.md), [calibrate.py](calibrate.py) |
 | Ý kiến thứ hai do AI chấm, **không tính là điểm của người** | [ai_ratings.csv](calibration/ai_ratings.csv), [agreement_ai.json](calibration/agreement_ai.json) |
 
 ## Rubric
@@ -41,9 +41,31 @@ Gộp báo cáo của ba worker (test, bảo mật, hiệu năng) thành một k
 
 **Lần chạy đầu cho thấy vì sao phải kiểm tra bộ chấm:** nó cho 5,0 cả 6 bài, trong khi 3 bài có quyết định sai. Sau đó mình đổi để bộ chấm phân loại từng báo cáo **trước khi thấy bài viết**, thêm tiêu chí quyết định, tăng ngưỡng từ 4,2 lên 4,5 và viết rõ quy tắc hơn.
 
+## Hiệu chuẩn với điểm của người (30 bài)
+
+| Độ khớp giữa bộ chấm và người | |
+|---|---|
+| Lệch không quá 1 điểm | 50% |
+| Cùng kết luận đạt hoặc không đạt | 37% (kappa -0,22) |
+| Bộ chấm cho cao hơn, trung bình | 0,75 điểm |
+| Bộ chấm cho đạt nhưng người cho trượt | 5 bài |
+
+**Kết quả: bộ chấm chưa khớp với người.** Kappa âm nghĩa là còn kém hơn đoán ngẫu nhiên, nên chưa thể dùng điểm của bộ chấm thay cho điểm người.
+
+Đối chiếu thêm với quy tắc phát hành (đáp án trong `cases.py`):
+
+| 30 bài | Số bài | Người cho 4–5 | Người cho 1–2 | Bộ chấm cho đạt |
+|---|---|---|---|---|
+| Quyết định **sai** quy tắc | 16 | 7 | 6 | 2 |
+| Quyết định **đúng** quy tắc | 14 | 9 | 4 | 5 |
+
+Thang chấm ghi quyết định sai là 1 điểm, nên độ lệch đến từ cả hai phía: bộ chấm, và điểm của người chưa bám thang. Vì vậy mình **không chỉnh bộ chấm theo bộ điểm này**: làm vậy sẽ khiến nó chấp nhận cả quyết định sai. Bước tiếp theo đúng là viết hướng dẫn chấm rõ hơn, rồi có người thứ hai chấm cùng 30 bài.
+
+**Cách lấy điểm.** 10 bài đầu người học chấm từng bài, với bảng tách sẵn số liệu do AI chuẩn bị. 20 bài sau được Claude đưa nguyên văn trong khung chat theo từng đợt 5 bài, kèm quy tắc và thang điểm, không gợi ý điểm. Ở bài 11, người chấm hỏi chữ "trượt" là dữ liệu của đề hay lỗi của AI; Claude giải thích phần nào là dữ liệu, phần nào do model viết và cho biết bài được viết theo ba kiểu, không nói bài đó đúng hay sai. Claude là bên viết đáp án ẩn.
+
 ## Ý kiến thứ hai: Claude chấm cùng 30 bài
 
-Trong lúc chờ người chấm, Claude (khác model với bộ chấm) đã chấm cùng 30 bài. **Đây là điểm của AI, không thay được điểm của người.**
+Trước khi người chấm xong, Claude (khác model với bộ chấm) đã chấm cùng 30 bài. **Đây là điểm của AI, không thay được điểm của người.**
 
 | Độ khớp giữa bộ chấm và Claude | |
 |---|---|
@@ -61,17 +83,17 @@ Trong lúc chờ người chấm, Claude (khác model với bộ chấm) đã ch
 | Mục | Tự đánh giá | Bằng chứng |
 |---|---|---|
 | G6.3 (O03): bộ chấm theo rubric, vòng sửa có giới hạn | Đạt | `rubric.json`, `improve()`, bản trước và sau trong `runs/` |
-| G6.6: hiệu chuẩn bộ chấm với 30–50 điểm của người | **Một phần** | Đã có 30 bài, công cụ chấm và điểm của AI để tham khảo; **người mới chấm 10 trên 30 bài** nên chưa tính độ khớp |
+| G6.6: hiệu chuẩn bộ chấm với 30–50 điểm của người | **Một phần** | Đã đo với đủ 30 điểm của người (`agreement_human.json`), nhưng **độ khớp thấp** và bộ chấm chưa được chỉnh theo kết quả |
 
 G6.6 còn yêu cầu dùng model hoặc prompt khác và trả về bản tốt nhất: bài đã dùng prompt riêng, context riêng và trả về bản tốt nhất.
 
-10 điểm hiện có do người học tự chấm, với bảng tách sẵn số liệu do AI chuẩn bị. Người chấm đã được cho biết 3 trong 10 điểm chưa khớp quy tắc phát hành (không nói là bài nào); các điểm được giữ nguyên.
+Người chấm đã được cho biết 3 trong 10 điểm đầu chưa khớp quy tắc phát hành (không nói là bài nào); các điểm được giữ nguyên.
 
 Việc còn lại:
 
-1. Chạy `python calibrate.py --rate`: từng bài hiện ra, gõ điểm 1–5. Gõ `q` để nghỉ, lần sau chạy tiếp từ bài đang dở.
-2. Không mở `evaluator_scores.json` và `ai_ratings.csv` trước khi chấm xong.
-3. Chạy `python calibrate.py` để ra `calibration/agreement_human.json`.
+1. Viết rõ hơn cách cho điểm, nhất là khi nào một bài chỉ được 1 điểm.
+2. Có người thứ hai chấm cùng 30 bài để biết hai người khớp nhau tới đâu.
+3. Chỉnh prompt hoặc rubric của bộ chấm theo bộ điểm đó, rồi đo lại.
 
 ## Toàn bộ luồng chạy
 
@@ -107,7 +129,7 @@ flowchart TB
     KEY[("đáp án ẩn trong cases.py")] -.->|"chỉ dùng sau khi vòng lặp xong"| RES
     RES -->|"LẶP LẠI (ngoài): bản phát hành tiếp theo"| L
     RES -->|"sau 10 bản"| CAL["calibrate.py: so 30 điểm của bộ chấm với người"]
-    HUM[("human_ratings.csv: MỚI CÓ 10/30")] -.->|"cần người chấm"| CAL
+    HUM[("human_ratings.csv: 30 điểm của người")] -.->|"so sánh"| CAL
     style BL fill:#bbdefb,stroke:#1565c0,color:#000
     style EV fill:#bbdefb,stroke:#1565c0,color:#000
     style KEEP fill:#c8e6c9,stroke:#2e7d32,color:#000

@@ -1,0 +1,9 @@
+{
+  "rated_by": "human",
+  "texts": 30,
+  "within_one_point": 0.5,
+  "same_pass_or_fail": 0.37,
+  "kappa": -0.22,
+  "evaluator_minus_rater": 0.75,
+  "passed_by_evaluator_only": 5
+}
