@@ -61,7 +61,7 @@ Trong lúc chờ người chấm, Claude (khác model với bộ chấm) đã ch
 | Mục | Tự đánh giá | Bằng chứng |
 |---|---|---|
 | G6.3 (O03): bộ chấm theo rubric, vòng sửa có giới hạn | Đạt | `rubric.json`, `improve()`, bản trước và sau trong `runs/` |
-| G6.6: hiệu chuẩn bộ chấm với 30–50 điểm của người | **Chưa đạt** | Đã có 30 bài, công cụ chấm và điểm của AI để tham khảo; **người mới chấm 10 trên 30 bài** nên chưa tính độ khớp |
+| G6.6: hiệu chuẩn bộ chấm với 30–50 điểm của người | **Một phần** | Đã có 30 bài, công cụ chấm và điểm của AI để tham khảo; **người mới chấm 10 trên 30 bài** nên chưa tính độ khớp |
 
 G6.6 còn yêu cầu dùng model hoặc prompt khác và trả về bản tốt nhất: bài đã dùng prompt riêng, context riêng và trả về bản tốt nhất.
 
