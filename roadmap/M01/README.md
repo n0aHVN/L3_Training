@@ -27,7 +27,7 @@ Ba phiên agent chạy song song: viết test, viết tài liệu, review API ch
 | Mục | Tự đánh giá | Bằng chứng |
 |---|---|---|
 | G5.1 (M01): 2–4 phiên song song, không đụng file | Đạt | 3 worktree, `check_owners()`, `integrate()`, `history.txt` |
-| G5.4: chất lượng so với một agent và chi phí token thêm | Một phần | Đã đo cả hai; **không có** phần chất lượng tăng thêm để chứng minh |
+| G5.4: chất lượng so với một agent và chi phí token thêm | Đạt | Đã đo cả hai: chất lượng **không tăng** (9,33 so với 9,67/13), token gấp 1,7 lần |
 | G5.5: chọn topology bằng văn bản, có dự đoán bội số token | Đạt | `TOPOLOGY.md`, bảng so với dự đoán ở trên |
 
 ## Toàn bộ luồng chạy

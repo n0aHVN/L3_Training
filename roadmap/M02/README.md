@@ -59,7 +59,7 @@ Bài này **không dùng giao thức nào**: cha và worker cùng một tiến t
 |---|---|---|
 | G5.2 (M02): brief có phạm vi, tool, output, ngân sách | Đạt | `Brief`, sự kiện `brief` trong `runs/workers-1.jsonl` |
 | G5.6: giải thích MCP và A2A, coi tin nhắn từ agent là không đáng tin | Đạt | Bảng ở trên, `accept()`, test với kết quả chứa mệnh lệnh |
-| G5.4: chất lượng so với một agent và token thêm | Một phần | Đã đo, nhưng nhiều agent **không** cho chất lượng cao hơn |
+| G5.4: chất lượng so với một agent và token thêm | Đạt | Đã đo cả hai: chất lượng **không tăng** (tìm được 7,33 so với 8 lỗi), token gấp 1,7 lần |
 
 ## Toàn bộ luồng chạy
 
